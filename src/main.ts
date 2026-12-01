@@ -1124,7 +1124,7 @@ const buyerIntentAnswerPages: BuyerIntentAnswerPage[] = [
     corridorKeys: ["north-flagler", "south-flagler", "downtown"],
     tableRows: [
       { label: "Completed now", bestUse: "Buyers who want a delivery date of today, not a target.", links: ["/projects/alba-palm-beach/", "/projects/forte-on-flagler/", "/projects/la-clara/"], verify: "Confirm specific residence availability — completed inventory moves, and confirm developer and resale options for Forté/La Clara." },
-      { label: "Under construction — dated targets", bestUse: "Buyers comparing the large active programs on schedule and scale.", links: ["/projects/olara/", "/projects/ritz-carlton-wpb/", "/projects/shorecrest/", "/projects/south-flagler-house/"], verify: "Olara and Ritz-Carlton publish qualified 2028 guidance; Shorecrest and South Flagler House publish qualified 2027 guidance. Confirm the current schedule for the specific residence." },
+      { label: "Under construction — dated targets", bestUse: "Buyers comparing the large active programs on schedule and scale.", links: ["/projects/olara/", "/projects/ritz-carlton-wpb/", "/projects/shorecrest/", "/projects/south-flagler-house/"], verify: "Olara and Ritz-Carlton publish qualified 2028 guidance; Shorecrest publishes qualified 2027 guidance. Related Ross expects South Flagler House construction completion in early 2027 per its September 21, 2026 announcement; occupancy and handover are unconfirmed. Confirm the current schedule for the specific residence." },
       { label: "Pre-construction and pipeline", bestUse: "Buyers tracking later timelines for future decisions.", links: ["/projects/maison-dor/", "/projects/mr-c/"], verify: "Request current primary delivery guidance for Maison d'Or and confirm Mr. C's current construction schedule." },
     ],
     faqs: [
@@ -6507,7 +6507,7 @@ function renderFloorplanPlanDetail(plan: FloorplanPlanPage) {
       </section>
       <section>
         <h2>About this building</h2>
-        ${plan.projectId === "maison-dor" ? `<p>Project status: ${escapeHtml(plan.status)}. ${escapeHtml(plan.delivery)}.</p>` : ""}
+        ${["maison-dor", "south-flagler-house"].includes(plan.projectId) ? `<p>Project status: ${escapeHtml(plan.status)}. ${escapeHtml(plan.delivery)}.</p>` : ""}
         <p>${escapeHtml(plan.planTitle)} is a released floor plan at <a href="/projects/${escapeHtml(plan.projectId)}/">${escapeHtml(plan.projectName)}</a>. Compare it against the full <a href="/floorplans/#floorplans-${escapeHtml(plan.projectId)}">${escapeHtml(plan.projectName)} plan set</a>${corridorSection ? ` and the <a href="${escapeHtml(corridorHref)}">${escapeHtml(corridorLabel)} corridor</a>` : ""}.</p>
         <p><a href="/inquire/" data-per-plan-availability>Request current availability and pricing</a> for this plan, or <a href="/compare/">compare buildings</a> across corridors.</p>
       </section>

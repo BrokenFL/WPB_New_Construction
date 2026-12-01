@@ -1809,7 +1809,7 @@
     "repoProjectId": "south-flagler-house",
     "heroHeadline": "The Flagship South Flagler Waterfront Address",
     "heroSubheadline": "South Flagler House pairs RAMSA architecture with Pembrooke & Ives interiors in two waterfront towers facing Palm Beach. Its residence tiers and loggias make the individual floor plan central to the decision. The official site advertises Signature Residences from $7.98M; that is published tier guidance checked September 23, 2026, not confirmation that a particular home is available.",
-    "overview": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; request current construction and delivery guidance.",
+    "overview": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; Related Ross’s September 21, 2026 announcement expects construction completion in early 2027; this does not confirm residence occupancy or handover. The same announcement separately targets Tutto Caffe for fall 2027.",
     "quickFacts": [
       {
         "label": "Address",
@@ -1849,7 +1849,7 @@
       },
       {
         "label": "Delivery",
-        "value": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule"
+        "value": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed"
       },
       {
         "label": "Size Range",
@@ -1913,9 +1913,11 @@
       "Guest suites are restricted to residence owners. The current official amenity page includes a residents-only restaurant; a private-marina entitlement was not verified and is not promised.",
       "Current HOA budget, deposits, parking, lease/pet restrictions, service charges and final residence drawings require written confirmation.",
       "RAMSA announcement dated 2025-11-25 confirms topping out. Its historical 109-unit count is not used to resolve the current project-site/Related-Ross count disagreement.",
-      "2026-10-09 field-specific official-source audit. These summary fields distinguish marketing offerings, municipal programs and dated targets; unresolved totals/approval/identity remain held from schema. See docs/BUILDING_OFFICIAL_SOURCE_AUDIT_2026_10_09.md."
+      "2026-10-09 field-specific official-source audit. These summary fields distinguish marketing offerings, municipal programs and dated targets; unresolved totals/approval/identity remain held from schema. See docs/BUILDING_OFFICIAL_SOURCE_AUDIT_2026_10_09.md.",
+      "December 1, 2026 completion-guidance review: Related Ross’s September 21, 2026 announcement expects construction completion in early 2027; this does not confirm residence occupancy or handover. The same announcement separately targets Tutto Caffe for fall 2027. This refines the June 11, 2025 sponsor guidance of completion and delivery in 2027; it is not a December 1 milestone or evidence of an achieved completion, certificate of occupancy, closing or firm delivery date. No later contrary authoritative schedule was found in the bounded sponsor-site/release search and current linked factsheet review. The current factsheet contains no completion/delivery date. Preserve 105 marketed residences and its municipal-count qualification, 1355 S Flagler Drive, 615 S Rosemary Avenue and Signature-tier pricing scope. Source: https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach"
     ],
     "sourceUrls": [
+      "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
       "https://www.southflaglerhouse.com/contact",
       "https://www.southflaglerhouse.com/residences",
       "https://www.southflaglerhouse.com/amenities",
@@ -1924,7 +1926,7 @@
       "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
       "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
     ],
-    "lastCopyResearchDate": "2026-10-09",
+    "lastCopyResearchDate": "2026-12-01",
     "copyConfidence": "medium",
     "pageTemplate": "editorial-showcase",
     "showcase": {
@@ -1936,7 +1938,7 @@
         "label": "South Flagler Waterfront",
         "alt": "South Flagler House twin waterfront towers at dusk on South Flagler Drive"
       },
-      "intro": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; request current construction and delivery guidance.",
+      "intro": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; Related Ross’s September 21, 2026 announcement expects construction completion in early 2027; this does not confirm residence occupancy or handover. The same announcement separately targets Tutto Caffe for fall 2027.",
       "heroTags": [
         {
           "label": "Status",

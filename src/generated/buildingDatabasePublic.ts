@@ -1057,7 +1057,7 @@ export const publicBuildingDatabaseItems: PublicBuildingDatabaseItem[] = [
     "tower_count": "2",
     "floor_count": "28",
     "building_type": "Ultra-luxury waterfront condominium; trophy-tier large-format residences and penthouses",
-    "completion_or_delivery": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule",
+    "completion_or_delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "construction_status": "Under Construction",
     "price_display": "Signature residences advertised from $7.98M; request current project pricing",
     "price_range_min": "$7.98M advertised",

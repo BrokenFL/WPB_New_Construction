@@ -129,13 +129,15 @@ function loadFloorplanPlanPageRoutes() {
   const dataPath = path.join(workspace, "src/data/floorplanPlanPages.ts");
   const source = fsSync.readFileSync(dataPath, "utf8");
   const pages = readTsArray(source, "floorplanPlanPages");
-  // Maison's layout records retain their original snapshot metadata. Current
-  // delivery copy must follow the reviewed canonical guidance, not that cache.
-  const maison = readPublicProjectModel().projects.find((project) => project.publicSlug === "maison-dor");
-  if (pages.some((page) => page.projectId === "maison-dor") && !maison?.delivery) {
-    throw new Error("Missing reviewed Maison d'Or delivery guidance");
-  }
-  return pages.map((page) => page.projectId === "maison-dor" ? { ...page, delivery: maison.delivery } : page);
+  // Layout snapshots are not current delivery authority for these reviewed projects.
+  const currentDeliveryProjects = new Set(["maison-dor", "south-flagler-house"]);
+  const projects = new Map(readPublicProjectModel().projects.map((project) => [project.publicSlug, project]));
+  return pages.map((page) => {
+    if (!currentDeliveryProjects.has(page.projectId)) return page;
+    const delivery = projects.get(page.projectId)?.delivery;
+    if (!delivery) throw new Error(`Missing reviewed delivery guidance for ${page.projectId}`);
+    return { ...page, delivery };
+  });
 }
 
 function loadBuyerIntentAnswerRoutes() {
@@ -281,7 +283,7 @@ const answerBlocks = [
     shortLabel: "Ready dates",
     question: "When will the main West Palm Beach new-construction condos be ready?",
     answer:
-      "Alba Palm Beach's developer reported construction completion in June 2026 and advertised immediate occupancy in September 2026; confirm readiness and availability for a particular residence. Shorecrest and South Flagler House are positioned around 2027. Ritz-Carlton Residences West Palm Beach is expected in 2028. Olara's current official/download material points to 2028, though some third-party coverage has used earlier timing. Request current primary delivery guidance for NORA House. Mandarin Oriental's February 2026 brand announcement anticipates opening in 2031; confirm the current schedule. Treat every future date as a planning window until the sales team confirms it in writing.",
+      "Alba Palm Beach's developer reported construction completion in June 2026 and advertised immediate occupancy in September 2026; confirm readiness and availability for a particular residence. Shorecrest is positioned around 2027. Related Ross's September 21, 2026 announcement expects South Flagler House construction completion in early 2027; occupancy and handover are unconfirmed. Ritz-Carlton Residences West Palm Beach is expected in 2028. Olara's current official/download material points to 2028, though some third-party coverage has used earlier timing. Request current primary delivery guidance for NORA House. Mandarin Oriental's February 2026 brand announcement anticipates opening in 2031; confirm the current schedule. Treat every future date as a planning window until the sales team confirms it in writing.",
     concept: "Delivery timing",
     relatedProjectIds: ["alba-palm-beach", "shorecrest", "south-flagler-house", "ritz-carlton-wpb", "olara"],
     sources: ["official project sites", "Florida YIMBY", "World Red Eye", "project-source-catalog"],

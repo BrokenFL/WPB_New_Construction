@@ -1,0 +1,71 @@
+{
+  "projectSlug": "south-flagler-house",
+  "reviewedAt": "2026-12-01T18:19:05.202Z",
+  "reviewedBy": "Codex under standing building-fact maintenance authorization",
+  "scope": "Qualified sponsor construction-completion guidance and dependent current surfaces/schema only",
+  "sourceUrl": "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
+  "sourcePublicationDate": "2026-09-21",
+  "buildingTarget": "early 2027 expected construction completion",
+  "cafeTarget": "fall 2027, separate Tutto Caffe opening target",
+  "firmOccupancyOrHandoverDate": null,
+  "priorWinningValue": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule",
+  "currentValue": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
+  "sourceRetrievals": [
+    {
+      "name": "sponsor-announcement",
+      "url": "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
+      "resolvedUrl": "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
+      "retrievedAt": "2026-12-01T18:16:09.695316+00:00",
+      "status": 200,
+      "sha256": "cb73bf8d32ff210e3de5512db7aa5526f3fd1506880c8d1b362ec7ec28239753"
+    },
+    {
+      "name": "current-project-site",
+      "url": "https://www.southflaglerhouse.com/",
+      "resolvedUrl": "https://www.southflaglerhouse.com/",
+      "retrievedAt": "2026-12-01T18:16:09.984890+00:00",
+      "status": 200,
+      "sha256": "a20fadef9d28683d429709f56bd73fc9dc15f89f7c6718bc9950d65550113ff0"
+    },
+    {
+      "name": "prior-june-release",
+      "url": "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+      "resolvedUrl": "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+      "retrievedAt": "2026-12-01T18:16:10.112424+00:00",
+      "status": 200,
+      "sha256": "87aee1a548c8eb266f3e32504525cfd6a32c7a8094bc82f86aa3599be4358061"
+    }
+  ],
+  "factsheetReview": {
+    "url": "https://related.widen.net/content/kn6qumlshz/original/SFH_Fact-Sheet_0625.pdf?download=true&u=dbj25s",
+    "retrievedAt": "2026-12-01T18:17:37.451640+00:00",
+    "status": 200,
+    "sha256": "270c9d54f236a1b5c0606db7f1463436efd3bf62467b4fa1f3f3726c7403c07d",
+    "dateBasis": "File labelled 0625; no later authoritative schedule established by filename alone",
+    "timingLines": []
+  },
+  "laterSourceCheck": {
+    "checkedAt": "2026-12-01T18:19:05.202Z",
+    "scope": [
+      "Related Ross dated release search after September 21 through December 1, 2026",
+      "Current South Flagler House homepage and its linked factsheet",
+      "Current Related Ross property page"
+    ],
+    "result": "No later authoritative construction-completion schedule found. Property page has no schedule; site-linked 0625 factsheet has no completion/delivery date. Search is bounded, not a claim that no later private guidance exists."
+  },
+  "existingWorkCheck": "No existing scoped delivery repair found in current refs or pending release handoffs. Two existing Maison/Forté comparison articles already use expected early-2027 completion and remain unchanged.",
+  "schemaDecision": "Keep the existing schemaSafe:true authority for qualified Delivery guidance text. Do not introduce completionDate, occupancy/availability, an Offer or an exact date.",
+  "preserved": [
+    "105 marketed residences; municipal count differs",
+    "1355 S Flagler Drive building address",
+    "615 S Rosemary Avenue gallery",
+    "Signature residences advertised from $7.98M; tier scope unchanged",
+    "All status, fees, unit/plan data, other buildings and historical reporting",
+    "Manual safety guards, infrastructure and schedules"
+  ],
+  "unresolved": [
+    "Residence-specific occupancy, contractual delivery and closing dates unconfirmed",
+    "Separate café opening is a target, not an operating amenity guarantee",
+    "Existing municipal-count conflict and pricing/availability holds remain in force"
+  ]
+}

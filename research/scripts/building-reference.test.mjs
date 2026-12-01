@@ -481,7 +481,10 @@ test("Maison per-plan delivery follows reviewed guidance without changing layout
   for (const page of generated) {
     const source = cached.find(p => p.projectId === page.projectId && p.planSlug === page.planSlug);
     assert.ok(source);
-    if (page.projectId !== maison.publicSlug) { assert.deepEqual(page, source); continue; }
+    if (page.projectId !== maison.publicSlug) {
+      if (page.projectId !== "south-flagler-house") assert.deepEqual(page, source);
+      continue;
+    }
     assert.deepEqual(page, { ...source, delivery: maison.delivery });
     const html = await fs.readFile(`dist/floorplans/maison-dor/${page.planSlug}/index.html`, "utf8");
     assert.match(html, /currently pre-construction sales/);
@@ -510,4 +513,41 @@ test("Berkeley carries its canonical landscape credit once and retains the corre
   }
   const graphs = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
   assert.doesNotMatch(JSON.stringify(graphs), /"offers"|"availability"|landscapeArchitect|numberOfBedrooms/);
+});
+
+
+test("South Flagler House completion guidance separates construction, occupancy and café timing", async () => {
+  const project = model.find(p => p.publicSlug === "south-flagler-house");
+  const copy = copies.find(p => p.repoProjectId === project.publicSlug);
+  const guidance = "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed";
+  assert.equal(project.delivery, guidance);
+  assert.equal(copy.quickFacts.find(p => p.label === "Delivery").value, guidance);
+  assert.equal(overrides[project.publicSlug].deliveryTiming.schemaSafe, true);
+  assert.equal(safeProjects.find(p => p.identity.slug === project.publicSlug).safeFields.delivery, guidance);
+  assert.equal(project.residences, "105 marketed residences; municipal count differs");
+  assert.equal(project.facts.projectAddress, "1355 S Flagler Drive, West Palm Beach, FL 33401");
+  assert.equal(project.facts.salesGalleryAddress, "615 S Rosemary Avenue, West Palm Beach, FL 33401; by appointment");
+  assert.equal(project.price, "Signature residences advertised from $7.98M; request current project pricing");
+  assert.match(copy.overview, /September 21, 2026 announcement expects construction completion in early 2027/);
+  assert.match(copy.overview, /does not confirm residence occupancy or handover/);
+  assert.match(copy.overview, /separately targets Tutto Caffe for fall 2027/);
+  assert.equal(copy.showcase.intro, copy.overview);
+  const { readTsArray } = await import("./article-market-note-utils.mjs");
+  const cached = readTsArray(await fs.readFile("src/data/floorplanPlanPages.ts", "utf8"), "floorplanPlanPages");
+  const pages = readTsArray(await fs.readFile("src/generated/siteData.ts", "utf8"), "floorplanPlanPages").filter(p => p.projectId === project.publicSlug);
+  assert.equal(pages.length, 8);
+  for (const page of pages) {
+    const source = cached.find(p => p.projectId === page.projectId && p.planSlug === page.planSlug);
+    assert.deepEqual(page, { ...source, delivery: guidance });
+    const html = await fs.readFile(`dist/floorplans/${page.projectId}/${page.planSlug}/index.html`, "utf8");
+    assert.ok(html.includes(guidance));
+    assert.doesNotMatch(html, /2027 scheduled delivery \(Jun 2025/);
+  }
+  const html = await fs.readFile("dist/projects/south-flagler-house/index.html", "utf8");
+  const graph = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []);
+  const entity = graph.find(n => n["@id"]?.endsWith("#project"));
+  assert.equal(entity.additionalProperty.find(p => p.name === "Delivery guidance").value, guidance);
+  for (const key of ["completionDate", "occupancyDate", "offers", "availability", "numberOfAvailableAccommodationUnits"]) assert.equal(entity[key], undefined);
+  const faq = await readJson("public/data/answer-engine-faq.json");
+  assert.match(JSON.stringify(faq), /South Flagler House construction completion in early 2027; occupancy and handover are unconfirmed/);
 });

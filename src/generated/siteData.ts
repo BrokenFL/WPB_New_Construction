@@ -2002,7 +2002,7 @@ export const answerEngineFaq = [
     "id": "when-will-projects-be-ready",
     "shortLabel": "Ready dates",
     "question": "When will the main West Palm Beach new-construction condos be ready?",
-    "answer": "Alba Palm Beach's project sponsor reported construction completion in June 2026 and advertised immediate occupancy in September 2026; confirm readiness and availability for a particular residence. Shorecrest and South Flagler House are positioned around 2027. Ritz-Carlton Residences West Palm Beach is expected in 2028. Olara's current official/download material points to 2028, though some third-party coverage has used earlier timing. Request current primary delivery guidance for NORA House. Mandarin Oriental's February 2026 brand announcement anticipates opening in 2031; confirm the current schedule. Treat every future date as a planning window until the sales team confirms it in writing.",
+    "answer": "Alba Palm Beach's project sponsor reported construction completion in June 2026 and advertised immediate occupancy in September 2026; confirm readiness and availability for a particular residence. Shorecrest is positioned around 2027. Related Ross's September 21, 2026 announcement expects South Flagler House construction completion in early 2027; occupancy and handover are unconfirmed. Ritz-Carlton Residences West Palm Beach is expected in 2028. Olara's current official/download material points to 2028, though some third-party coverage has used earlier timing. Request current primary delivery guidance for NORA House. Mandarin Oriental's February 2026 brand announcement anticipates opening in 2031; confirm the current schedule. Treat every future date as a planning window until the sales team confirms it in writing.",
     "concept": "Delivery timing",
     "relatedProjectIds": [
       "alba-palm-beach",
@@ -4020,7 +4020,7 @@ export const projectFacts = [
       "status": "Under Construction",
       "residences": "105 marketed residences; municipal count differs",
       "stories": "28",
-      "completion": "2027 scheduled delivery (Jun 2025 project sponsor target); confirm current schedule",
+      "completion": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
       "pricing": "Signature residences advertised from $7.98M; request current project pricing",
       "team": "Related Ross; Robert A.M. Stern Architects; Pembrooke & Ives; Rogers by Related Ross; Rogers General Contracting",
       "amenities": "The official program includes lakefront and lap pools, wellness and fitness spaces, pickleball, a golf simulator, private dining, a residents-only indoor/outdoor restaurant and business and social rooms. Guest suites are reserved for residence owners. Confirm operating arrangements, included services and any additional charges.",
@@ -4032,9 +4032,12 @@ export const projectFacts = [
         "Full-floor and duplex penthouse options"
       ],
       "neighborhoodContext": "South Flagler waterfront",
-      "effectiveDate": "2026-09-01"
+      "effectiveDate": "2026-12-01"
     },
     "sources": [
+      {
+        "url": "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach"
+      },
       {
         "url": "https://www.southflaglerhouse.com/contact"
       },
@@ -5071,7 +5074,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-1-n-residence",
     "planTitle": "Tier 1 N Residence",
     "planDetail": "Floors 6-9",
@@ -5091,7 +5094,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-1-s-residence",
     "planTitle": "Tier 1 S Residence",
     "planDetail": "Floors 6-9",
@@ -5111,7 +5114,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-1-w-residence",
     "planTitle": "Tier 1 W Residence",
     "planDetail": "Floors 7-8",
@@ -5131,7 +5134,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-2-n-residence",
     "planTitle": "Tier 2 N Residence",
     "planDetail": "Floors 12-18",
@@ -5151,7 +5154,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-2-s-residence",
     "planTitle": "Tier 2 S Residence",
     "planDetail": "Floors 12-18",
@@ -5171,7 +5174,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-2-w-residence",
     "planTitle": "Tier 2 W Residence",
     "planDetail": "Floors 12-18",
@@ -5191,7 +5194,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-3-n-residence",
     "planTitle": "Tier 3 N Residence",
     "planDetail": "Floors 21-24",
@@ -5211,7 +5214,7 @@ export const floorplanPlanPages = [
     "corridor": "South Flagler",
     "corridorSlug": "south-flagler",
     "status": "Under Construction",
-    "delivery": "Request current delivery guidance",
+    "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
     "planSlug": "tier-3-s-residence",
     "planTitle": "Tier 3 S Residence",
     "planDetail": "Floors 21-24",

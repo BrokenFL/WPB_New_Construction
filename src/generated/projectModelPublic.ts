@@ -529,12 +529,12 @@ export const publicProjectModel = {
       "displayName": "South Flagler House",
       "projectType": "condo-active-sales",
       "status": "Under Construction",
-      "delivery": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule",
+      "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
       "residences": "105 marketed residences; municipal count differs",
       "price": "Signature residences advertised from $7.98M; request current project pricing",
       "reviewedFields": {
         "status": "Under Construction",
-        "delivery": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule",
+        "delivery": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
         "residences": "105 marketed residences; municipal count differs",
         "price": "Signature residences advertised from $7.98M; request current project pricing"
       },
@@ -545,7 +545,7 @@ export const publicProjectModel = {
         "planningParcelAddress": "",
         "canonicalResidenceCount": "105 marketed residences; municipal count differs",
         "historicalResidenceCounts": [],
-        "expectedDeliveryCurrent": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule",
+        "expectedDeliveryCurrent": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
         "priorDeliveryGuidance": [],
         "stories": "28",
         "projectTeam": [
@@ -564,7 +564,7 @@ export const publicProjectModel = {
           "Full-floor and duplex penthouse options"
         ],
         "neighborhoodContext": "South Flagler waterfront",
-        "factEffectiveDate": "2026-09-01",
+        "factEffectiveDate": "2026-12-01",
         "lastVerifiedDate": "2026-09-01",
         "sourcePriority": {
           "displayName": "canonical",
@@ -576,6 +576,7 @@ export const publicProjectModel = {
         }
       },
       "sourceUrls": [
+        "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
         "https://www.southflaglerhouse.com/contact",
         "https://www.southflaglerhouse.com/residences",
         "https://www.southflaglerhouse.com/amenities",

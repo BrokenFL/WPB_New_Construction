@@ -1708,7 +1708,7 @@
         "label": "South Flagler Waterfront",
         "alt": "South Flagler House twin waterfront towers at dusk on South Flagler Drive"
       },
-      "intro": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; request current construction and delivery guidance.",
+      "intro": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; Related Ross’s September 21, 2026 announcement expects construction completion in early 2027; this does not confirm residence occupancy or handover. The same announcement separately targets Tutto Caffe for fall 2027.",
       "heroTags": [
         {
           "label": "Status",
@@ -1890,7 +1890,7 @@
     },
     "heroHeadline": "The Flagship South Flagler Waterfront Address",
     "heroSubheadline": "South Flagler House pairs RAMSA architecture with Pembrooke & Ives interiors in two waterfront towers facing Palm Beach. Its residence tiers and loggias make the individual floor plan central to the decision. The official site advertises Signature Residences from $7.98M; that is published tier guidance checked September 23, 2026, not confirmation that a particular home is available.",
-    "overview": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; request current construction and delivery guidance.",
+    "overview": "South Flagler House is a waterfront condominium in West Palm Beach with two towers by RAMSA and interiors by Pembrooke & Ives. Compare the released residence tiers, loggias and private-club amenities, then request current residence pricing and availability. RAMSA reported that the project topped out in November 2025; Related Ross’s September 21, 2026 announcement expects construction completion in early 2027; this does not confirm residence occupancy or handover. The same announcement separately targets Tutto Caffe for fall 2027.",
     "quickFacts": [
       {
         "label": "Address",
@@ -1930,7 +1930,7 @@
       },
       {
         "label": "Delivery",
-        "value": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule"
+        "value": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed"
       },
       {
         "label": "Size Range",
@@ -1979,6 +1979,7 @@
     "locationNarrative": "The waterfront residences are at 1355 S Flagler Drive on the West Palm Beach side of the Intracoastal. Private sales-gallery tours are arranged separately at 615 S Rosemary Avenue. Evaluate the building setting, bridge route and specific residence outlook rather than using the gallery location as a proxy.",
     "projectTeamNarrative": "Developer: Related Ross. Architect: Robert A.M. Stern Architects. Interior Designer: Pembrooke & Ives. Landscape Architect: SMI Landscape Architecture.",
     "sourceUrls": [
+      "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
       "https://www.southflaglerhouse.com/contact",
       "https://www.southflaglerhouse.com/residences",
       "https://www.southflaglerhouse.com/amenities",
@@ -1987,7 +1988,7 @@
       "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
       "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
     ],
-    "lastCopyResearchDate": "2026-10-09"
+    "lastCopyResearchDate": "2026-12-01"
   },
   {
     "slug": "mr-c-residences-west-palm-beach",

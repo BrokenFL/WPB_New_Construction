@@ -596,7 +596,7 @@
       ],
       "price_display": "From $7.98M advertised; request current pricing",
       "maintenance_display": "Request current association budget",
-      "delivery_display": "Request current delivery guidance",
+      "delivery_display": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
       "size_range_display": "Varies by residence tier; guest suites are separate owner-only offerings",
       "bedroom_range_display": "2–5-bedroom residences; guest suites restricted to owners",
       "parking_summary": "Porte-cochère and valet",
@@ -629,6 +629,7 @@
         "RAMSA reported topping out on November 25, 2025. That historic milestone does not confirm occupancy or closing. Older 2027/first-quarter estimates are not retained as current delivery commitments."
       ],
       "source_urls": [
+        "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
         "https://www.southflaglerhouse.com/contact",
         "https://www.southflaglerhouse.com/residences",
         "https://www.southflaglerhouse.com/amenities",
@@ -669,7 +670,8 @@
           "Guest suites are restricted to residence owners. The current official amenity page includes a residents-only restaurant; a private-marina entitlement was not verified and is not promised.",
           "Current HOA budget, deposits, parking, lease/pet restrictions, service charges and final residence drawings require written confirmation."
         ]
-      }
+      },
+      "fact_revision_date": "2026-12-01"
     },
     {
       "include_on_site": true,

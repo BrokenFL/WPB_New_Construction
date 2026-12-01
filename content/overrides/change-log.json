@@ -2,6 +2,35 @@
   "version": 1,
   "entries": [
     {
+      "at": "2026-12-01T18:19:05.202Z",
+      "action": "project-fact-override",
+      "detail": {
+        "projectSlug": "south-flagler-house",
+        "field": "deliveryTiming",
+        "priorOverride": {
+          "value": "2027 scheduled delivery (Jun 2025 developer target); confirm current schedule",
+          "source": "manual_review",
+          "preferredFrom": "custom",
+          "reviewedBy": "Codex — Brooke-authorized full schema review",
+          "reviewedAt": "2026-10-09T02:03:11.226Z",
+          "note": "Supported qualified official-source statement; existing explicit user authorization covers schema correction. Reviewed 2026-10-09. Sources: https://www.southflaglerhouse.com/residences ; https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+          "schemaSafe": true
+        },
+        "value": "Early 2027 expected construction completion (Related Ross, Sep 21, 2026); occupancy and handover unconfirmed",
+        "schemaSafe": true,
+        "sourceUrls": [
+          "https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach"
+        ],
+        "sourcePublishedDate": "2026-09-21",
+        "observedAt": "2026-12-01T18:19:05.202Z",
+        "completionTarget": "early 2027 construction completion; occupancy/handover unconfirmed",
+        "cafeTarget": "fall 2027; separate opening target",
+        "note": "December 1, 2026 completion-guidance review: Related Ross’s September 21, 2026 announcement expects construction completion in early 2027; this does not confirm residence occupancy or handover. The same announcement separately targets Tutto Caffe for fall 2027. This refines the June 11, 2025 sponsor guidance of completion and delivery in 2027; it is not a December 1 milestone or evidence of an achieved completion, certificate of occupancy, closing or firm delivery date. No later contrary authoritative schedule was found in the bounded sponsor-site/release search and current linked factsheet review. The current factsheet contains no completion/delivery date. Preserve 105 marketed residences and its municipal-count qualification, 1355 S Flagler Drive, 615 S Rosemary Avenue and Signature-tier pricing scope. Source: https://www.relatedross.com/press-releases/2026-09-21/related-ross-bring-tutto-caffe-south-flagler-house-west-palm-beach",
+        "reviewer": "Codex under standing building-fact maintenance authorization",
+        "record": "research/source-material-review/south-flagler-completion-review-2026-12-01.json"
+      }
+    },
+    {
       "at": "2026-11-27T14:03:53.946Z",
       "action": "project-fact-override",
       "detail": {
