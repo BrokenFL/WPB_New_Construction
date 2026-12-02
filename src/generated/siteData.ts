@@ -4482,7 +4482,7 @@ export const projectFacts = [
     "name": "OLIN Palm Beach",
     "area": "Palm Beach",
     "projectType": "condo-pipeline",
-    "summary": "A 32-residence ocean-to-lagoon Palm Beach project listed by OKO Group in pre-construction sales in September 2026. Request current pricing and project information.",
+    "summary": "OLIN Palm Beach launched pre-construction sales December 1, 2026. The developers reported project-wide pricing from $15M to Fortune; Ocean Building pricing remains unconfirmed.",
     "lastReviewedDate": "2026-09-23",
     "facts": {
       "projectAddress": "2720 & 2730 South Ocean Boulevard, Palm Beach, FL",
@@ -4493,9 +4493,9 @@ export const projectFacts = [
       "residences": "32",
       "stories": "5",
       "completion": "Timing not released",
-      "pricing": "Request current pricing",
+      "pricing": "From $15M (project-wide launch guidance); confirm residence pricing",
       "team": "OKO Group; Cain International; OMA; Spina O'Rourke + Partners; GACHOT",
-      "amenities": "Oceanfront and lagoon setting within a landscaped low-rise campus; the full amenity program is not yet public.",
+      "amenities": "The launch announcement describes two planned pools, private beach access, fitness and wellness spaces, and resident hospitality services. Nievera Williams Design leads the landscape design. Confirm final amenities, services and terms in the current offering documents.",
       "residenceFeatures": [
         "32 graciously scaled residences",
         "Architecture by OMA",
@@ -4503,7 +4503,7 @@ export const projectFacts = [
         "Private terraces and landscaped oceanfront grounds"
       ],
       "neighborhoodContext": "Palm Beach South End / Condominium Row",
-      "effectiveDate": "2026-10-10"
+      "effectiveDate": "2026-12-02"
     },
     "sources": [
       {
@@ -4514,6 +4514,12 @@ export const projectFacts = [
       },
       {
         "url": "https://www.okogroup.com/portfolio/olin"
+      },
+      {
+        "url": "https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/"
+      },
+      {
+        "url": "https://mail.e-architect.com/miami/olin-palm-beach-condo"
       }
     ]
   },

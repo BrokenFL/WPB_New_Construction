@@ -723,6 +723,15 @@
         "reviewedAt": "2026-10-09T02:03:11.226Z",
         "note": "Held for evidence or scope uncertainty, not an additional approval requirement. Reviewed 2026-10-09. Sources: https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
         "schemaSafe": false
+      },
+      "priceDisplay": {
+        "value": "From $15M (project-wide launch guidance); confirm residence pricing",
+        "source": "manual_review",
+        "preferredFrom": "custom",
+        "reviewedBy": "Codex under Brooke’s explicit OLIN release approval",
+        "reviewedAt": "2026-12-02T16:11:27.568Z",
+        "note": "OKO Group and Cain told Fortune that sales launched December 1, 2026 with project-wide guidance from $15M. The developer launch statement describes the three named buildings and planned amenities. This is not a unit-level price, available inventory or schema Offer. https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/",
+        "schemaSafe": false
       }
     }
   }

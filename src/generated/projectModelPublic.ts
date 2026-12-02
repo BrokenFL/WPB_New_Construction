@@ -1452,11 +1452,12 @@ export const publicProjectModel = {
       "status": "Pre-Construction Sales",
       "delivery": "Timing not released",
       "residences": "32",
-      "price": "Request current pricing",
+      "price": "From $15M (project-wide launch guidance); confirm residence pricing",
       "reviewedFields": {
         "status": "Pre-Construction Sales",
         "delivery": "Timing not released",
-        "residences": "32"
+        "residences": "32",
+        "price": "From $15M (project-wide launch guidance); confirm residence pricing"
       },
       "facts": {
         "projectAddress": "2720 & 2730 South Ocean Boulevard, Palm Beach, FL",
@@ -1475,7 +1476,7 @@ export const publicProjectModel = {
           "Spina O'Rourke + Partners",
           "GACHOT"
         ],
-        "amenitySummary": "Oceanfront and lagoon setting within a landscaped low-rise campus; the full amenity program is not yet public.",
+        "amenitySummary": "The launch announcement describes two planned pools, private beach access, fitness and wellness spaces, and resident hospitality services. Nievera Williams Design leads the landscape design. Confirm final amenities, services and terms in the current offering documents.",
         "residenceFeatures": [
           "32 graciously scaled residences",
           "Architecture by OMA",
@@ -1483,21 +1484,23 @@ export const publicProjectModel = {
           "Private terraces and landscaped oceanfront grounds"
         ],
         "neighborhoodContext": "Palm Beach South End / Condominium Row",
-        "factEffectiveDate": "2026-10-10",
+        "factEffectiveDate": "2026-12-02",
         "lastVerifiedDate": "2026-09-23",
         "sourcePriority": {
           "displayName": "canonical",
           "status": "reviewed_override",
           "delivery": "reviewed_override",
           "residences": "reviewed_override",
-          "price": "canonical",
+          "price": "reviewed_override",
           "address": "canonical"
         }
       },
       "sourceUrls": [
         "https://olinpalmbeach.com/",
         "https://www.oftmw.com/projects/olin-palm-beach/",
-        "https://www.okogroup.com/portfolio/olin"
+        "https://www.okogroup.com/portfolio/olin",
+        "https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/",
+        "https://mail.e-architect.com/miami/olin-palm-beach-condo"
       ],
       "lookupAliases": [
         "olin-palm-beach",
@@ -1510,7 +1513,7 @@ export const publicProjectModel = {
         "deliveryYear": 9999,
         "longitude": -80.0376,
         "latitude": 26.6229,
-        "summary": "A 32-residence ocean-to-lagoon Palm Beach project listed by OKO Group in pre-construction sales in September 2026. Request current pricing and project information.",
+        "summary": "OLIN Palm Beach launched pre-construction sales December 1, 2026. The developers reported project-wide pricing from $15M to Fortune; Ocean Building pricing remains unconfirmed.",
         "floorplans": false,
         "pageState": "Pre-Construction Sales",
         "image": "/assets/projects/olin-palm-beach/hero/olin-palm-beach-hero-side-exterior-v01.webp",

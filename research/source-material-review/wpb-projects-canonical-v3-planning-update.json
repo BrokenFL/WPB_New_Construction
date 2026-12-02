@@ -1461,13 +1461,15 @@
       "interior_designer": [
         "GACHOT"
       ],
-      "landscape_architect": [],
+      "landscape_architect": [
+        "Nievera Williams Design"
+      ],
       "brand_partner": [],
       "sales_team": [
         "Corcoran Sunshine Marketing Group"
       ],
       "construction_team": [],
-      "price_display": "Request current pricing",
+      "price_display": "From $15M (project-wide launch guidance); confirm residence pricing",
       "maintenance_display": "Not publicly confirmed",
       "delivery_display": "Timing not released",
       "size_range_display": "Estate-scaled and full-floor residences; exact public range not released",
@@ -1476,8 +1478,8 @@
       "ev_summary": "Not publicly confirmed",
       "storage_summary": "Not publicly confirmed",
       "pet_summary": "Not publicly confirmed",
-      "amenity_summary": "Oceanfront and lagoon setting within a landscaped low-rise campus; the full amenity program is not yet public.",
-      "service_summary": "Pre-construction sales listed by OKO Group on 2026-09-23; current inquiry mechanism not publicly verified in the reviewed sources.",
+      "amenity_summary": "The launch announcement describes two planned pools, private beach access, fitness and wellness spaces, and resident hospitality services. Nievera Williams Design leads the landscape design. Confirm final amenities, services and terms in the current offering documents.",
+      "service_summary": "The developers announced public pre-construction sales December 1, 2026. Confirm gallery arrangements before visiting.",
       "residence_features": [
         "32 graciously scaled residences",
         "Architecture by OMA",
@@ -1489,7 +1491,7 @@
         "Buyers seeking low-rise privacy and direct ocean-to-lagoon frontage"
       ],
       "tradeoffs": [
-        "Very early stage; delivery, detailed pricing, maintenance, parking, policies, floor plans, and the full amenity program remain limited"
+        "Residence-specific pricing and availability, Ocean Building layouts, physical sales gallery opening, construction start, delivery and final terms remain unconfirmed."
       ],
       "key_conflicts": [
         "Older planning and reporting referenced 41 residences; the current official project confirms 32."
@@ -1497,7 +1499,9 @@
       "source_urls": [
         "https://olinpalmbeach.com/",
         "https://www.oftmw.com/projects/olin-palm-beach/",
-        "https://www.okogroup.com/portfolio/olin"
+        "https://www.okogroup.com/portfolio/olin",
+        "https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/",
+        "https://mail.e-architect.com/miami/olin-palm-beach-condo"
       ],
       "human_review_required": true,
       "confidence_level": "high",
@@ -1511,8 +1515,8 @@
       "development_stage": "pre_construction_sales",
       "public_address": "2720 & 2730 South Ocean Boulevard, Palm Beach, FL",
       "neighborhood": "Palm Beach South End / Condominium Row",
-      "missing_or_unconfirmed": "Delivery, final pricing, floor plans, maintenance, parking, policies, and the complete amenity program",
-      "fact_revision_date": "2026-10-10"
+      "missing_or_unconfirmed": "Residence-specific pricing and availability, Ocean Building layouts, physical sales gallery opening, construction start, delivery and final terms remain unconfirmed.",
+      "fact_revision_date": "2026-12-02"
     },
     {
       "include_on_site": true,

@@ -1341,7 +1341,7 @@
       "status": "Pre-Construction Sales",
       "delivery": "Timing not released",
       "residences": "32",
-      "price": "Request current pricing",
+      "price": "From $15M (project-wide launch guidance); confirm residence pricing",
       "address": "2720 & 2730 South Ocean Boulevard, Palm Beach, FL",
       "developmentStage": "pre_construction_sales",
       "pageType": "public_watchlist_page",
@@ -1367,24 +1367,27 @@
         "residenceCount"
       ],
       "gaps": [
-        "Delivery, final pricing, floor plans, maintenance, parking, policies, and the complete amenity program"
+        "Residence-specific pricing and availability, Ocean Building layouts, physical sales gallery opening, construction start, delivery and final terms remain unconfirmed."
       ],
       "sourceUrls": [
         "https://olinpalmbeach.com/",
         "https://www.oftmw.com/projects/olin-palm-beach/",
-        "https://www.okogroup.com/portfolio/olin"
+        "https://www.okogroup.com/portfolio/olin",
+        "https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/",
+        "https://mail.e-architect.com/miami/olin-palm-beach-condo"
       ],
       "reviewedFields": {
         "status": "Pre-Construction Sales",
         "delivery": "Timing not released",
-        "residences": "32"
+        "residences": "32",
+        "price": "From $15M (project-wide launch guidance); confirm residence pricing"
       },
       "fieldSources": {
         "displayName": "canonical",
         "status": "reviewed_override",
         "delivery": "reviewed_override",
         "residences": "reviewed_override",
-        "price": "canonical",
+        "price": "reviewed_override",
         "address": "canonical"
       },
       "presentation": {
@@ -1392,7 +1395,7 @@
         "deliveryYear": 9999,
         "longitude": -80.0376,
         "latitude": 26.6229,
-        "summary": "A 32-residence ocean-to-lagoon Palm Beach project listed by OKO Group in pre-construction sales in September 2026. Request current pricing and project information.",
+        "summary": "OLIN Palm Beach launched pre-construction sales December 1, 2026. The developers reported project-wide pricing from $15M to Fortune; Ocean Building pricing remains unconfirmed.",
         "floorplans": false,
         "pageState": "Pre-Construction Sales",
         "image": "/assets/projects/olin-palm-beach/hero/olin-palm-beach-hero-side-exterior-v01.webp",

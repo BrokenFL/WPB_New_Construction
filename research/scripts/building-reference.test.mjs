@@ -297,7 +297,9 @@ test("broader source review excludes marketing Offers and disputed numeric total
   assert.match(JSON.stringify(edge), /\$5\.5M/);
   assert.doesNotMatch(JSON.stringify(edge), /\$2\.5M|1-3 bedrooms|4-5 bedrooms|9 penthouses/);
   const olin = copies.find(p => p.repoProjectId === "olin-palm-beach");
-  assert.equal(olin.quickFacts.find(f => f.label === "Pricing").value, "Request current pricing");
+  assert.equal(olin.quickFacts.find(f => f.label === "Pricing").value, "From $15M (project-wide launch guidance); confirm residence pricing");
+  assert.match(olin.overview, /Sales launched December 1, 2026/);
+  assert.match(olin.overview, /No direct-oceanfront starting price/);
   for (const project of model) {
     const row = rows.find(r => r.project_id === project.compareDatabaseId);
     if (!row) continue;
