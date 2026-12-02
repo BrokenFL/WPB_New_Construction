@@ -1191,11 +1191,20 @@
     "eventDate": "2026-09-21",
     "dateDiscovered": "2026-09-22",
     "freshnessLane": "breaking_14d",
-    "fetchedAt": "2026-09-22T23:31:18.069Z",
+    "fetchedAt": "2026-12-02T14:21:47.863Z",
     "deck": "After more than a year of competing condo buyouts and litigation, Related Ross and Fort Partners traded neighboring West Palm Beach properties for $20 million each, dividing control of one of South Flagler Drive's most valuable remaining redevelopment zones.",
     "description": "Related Ross and Fort Partners completed two $20 million South Flagler property transactions, clarifying control around Harbor Towers and Southbridge.",
     "summary": "A matched pair of $20 million transactions gives Fort Partners near-total control of Harbor Towers and expands Related Ross' position beside Southbridge.",
     "bodySections": [
+      {
+        "heading": "Financing update | December 2, 2026",
+        "body": "Commercial Observer reported on November 23 that mortgage documents showed $99 million in financing from Madison Realty Capital for Fort Partners’ Harbor Towers & Marina at 3901 South Flagler Drive. An unnamed source told the publication that total debt was $95 million. WPB New Construction has not independently verified the recorded mortgage. The financing report does not establish a site plan, development approval or construction start. The city’s December 1 South Flagler Overlay District meeting was for public input, not an approval vote.",
+        "image": "/assets/editorial/related-ross-fort-partners-south-flagler-property-swap-2026-09-22-body-4.jpg",
+        "imageAlt": "Illustrated view of Harbor Towers and its marina from the Intracoastal.",
+        "imageCaption": "AI-generated editorial illustration inspired by the existing Harbor Towers & Marina. Not a photograph or a proposed redevelopment.",
+        "imageCredit": "AI-generated editorial illustration",
+        "showImageCaption": true
+      },
       {
         "heading": "The deal",
         "body": "A complicated battle for West Palm Beach waterfront land is finally sorting itself out. Related Ross and Fort Partners completed a pair of $20 million transactions involving neighboring properties near the southern end of South Flagler Drive, reshuffling parcels both developers had pursued since 2024.\n\nRelated Ross transferred 21 condominium units at Harbor Towers & Marina, 3901 South Flagler Drive, to an affiliate of Fort Partners. The acquisition brings Fort Partners' ownership to 60 of the 61 units in the two-building waterfront complex. At the same time, Related Ross acquired from Fort Partners the 25-unit apartment properties at 3906 Washington Road and 3907 South Flagler Drive, which Fort bought for $20 million in late 2024.\n\nOn paper, it is a pair of equal-value transactions. On the map, the exchange is more significant: each company now has a much clearer development position."
@@ -1291,6 +1300,16 @@
         "label": "City of West Palm Beach: Downtown Master Plan update",
         "url": "https://www.wpb.org/Departments/Development-Services/Planning-Division/Downtown-Master-Plan",
         "type": "official planning context"
+      },
+      {
+        "label": "Commercial Observer: Harbor Towers financing report, November 23, 2026",
+        "url": "https://commercialobserver.com/2026/11/fort-partners-west-palm-beach-harbor-towers-marina-florida-madison-realty-trump-mar-a-lago/",
+        "type": "dated financing reporting; mortgage not independently verified"
+      },
+      {
+        "label": "City of West Palm Beach: meetings and agendas, December 1 public outreach context",
+        "url": "https://www.wpb.org/Our-City/Meetings-Agendas",
+        "type": "official public meeting context"
       }
     ],
     "paywallStatus": "free",

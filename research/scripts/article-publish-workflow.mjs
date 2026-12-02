@@ -681,6 +681,7 @@ function normalizeSection(section, index, bodyImages, warnings, hasExplicitImage
       imageAlt: image.alt,
       imageCaption: image.caption,
       imageCredit: image.credit,
+      ...(section.showImageCaption === true ? { showImageCaption: true } : {}),
     } : {}),
   };
 }
@@ -691,6 +692,7 @@ function parseSectionInput({ input, existing, bodySectionsInput, bodyText, warni
       heading: clean(section.heading || section.title || defaultHeading(index)),
       body: clean(section.body || section.text || section.copy || ""),
       imageKey: clean(section.imageKey || section.imageId || section.image || ""),
+      ...(section.showImageCaption === true ? { showImageCaption: true } : {}),
       bullets: Array.isArray(section.bullets) ? section.bullets.map((bullet) => clean(bullet)).filter(Boolean) : [],
     })).filter((section) => section.body || section.imageKey || (section.bullets?.length ?? 0));
   }
@@ -699,6 +701,7 @@ function parseSectionInput({ input, existing, bodySectionsInput, bodyText, warni
       heading: clean(section.heading || section.title || defaultHeading(index)),
       body: clean(section.body || section.text || section.copy || ""),
       imageKey: clean(section.imageKey || section.imageId || section.image || ""),
+      ...(section.showImageCaption === true ? { showImageCaption: true } : {}),
       bullets: Array.isArray(section.bullets) ? section.bullets.map((bullet) => clean(bullet)).filter(Boolean) : [],
     }));
   }
