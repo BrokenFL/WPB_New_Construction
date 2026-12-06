@@ -4122,22 +4122,24 @@ export const projectFacts = [
     "area": "South Flagler",
     "projectType": "condo-active-sales",
     "summary": "A 39-residence South Flagler condominium in pre-construction sales, with released plans and published pricing guidance from $5.7M. Request current delivery guidance and residence-specific terms.",
-    "lastReviewedDate": "2026-09-23",
+    "lastReviewedDate": "2026-12-06",
     "facts": {
-      "projectAddress": "3773 South Flagler Avenue, West Palm Beach, FL 33405 (project website)",
+      "projectAddress": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)",
       "salesGalleryAddress": "3014 S Dixie Highway, West Palm Beach, FL 33405",
       "mailingAddress": "",
-      "planningParcelAddress": "",
+      "planningParcelAddress": "3705 South Flagler Drive (survey exhibit property/legacy reference; confirm legal parcel address)",
       "status": "Pre-Construction Sales",
       "residences": "39",
       "stories": "19",
       "completion": "Request current delivery guidance",
       "pricing": "From $5.7M (official project guidance); request current pricing",
-      "team": "Kolter Urban; Perko Development; SB Architects / 10 Design; Hirsch Bedner Associates (HBA)",
+      "team": "PK Flagler House LLC (legal developer/seller); Kolter Urban (marketed project team); Perko Development Partners (marketed project team); SB Architects / 10 Design; Hirsch Bedner Associates (HBA)",
       "amenities": "Detailed amenity program not yet verified from official public materials.",
-      "residenceFeatures": [],
+      "residenceFeatures": [
+        "The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory."
+      ],
       "neighborhoodContext": "South Flagler waterfront",
-      "effectiveDate": "2026-09-23"
+      "effectiveDate": "2026-12-06"
     },
     "sources": [
       {
@@ -4148,6 +4150,15 @@ export const projectFacts = [
       },
       {
         "url": "https://www.livemaisondor.com/"
+      },
+      {
+        "url": "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf"
+      },
+      {
+        "url": "https://livemaisondor.com/contact/"
+      },
+      {
+        "url": "https://livemaisondor.com/the-neighborhood/"
       }
     ]
   },

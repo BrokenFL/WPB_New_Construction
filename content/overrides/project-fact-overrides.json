@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:05:31.087Z",
+  "updatedAt": "2026-12-06T18:10:44.643Z",
   "projects": {
     "alba-palm-beach": {
       "address": {
@@ -511,12 +511,12 @@
     },
     "maison-dor": {
       "address": {
-        "value": "3773 South Flagler Avenue, West Palm Beach, FL 33405 (project website)",
+        "value": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)",
         "source": "manual_review",
         "preferredFrom": "custom",
-        "reviewedBy": "Codex — Brooke-authorized official-source review",
-        "reviewedAt": "2026-10-09T01:23:53.816Z",
-        "note": "Official contact page explicitly labels this Project Address and separates the 3014 S Dixie gallery. City Flagler House record says 3705 S Flagler. Preserve the official spelling Avenue without silently normalizing it to Drive; legal parcel/permit address is unresolved. Retrieved 2026-10-09; an undated page or the city bulk-update timestamp is not a project event date. Sources: https://livemaisondor.com/contact/ ; https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
+        "reviewedBy": "Codex under standing building-fact maintenance authorization",
+        "reviewedAt": "2026-12-06T18:10:44.643Z",
+        "note": "2026-12-06 scoped offering review. The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway. Sources: https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf ; https://livemaisondor.com/contact/ ; https://livemaisondor.com/the-neighborhood/",
         "schemaSafe": false
       },
       "priceDisplay": {
@@ -532,9 +532,9 @@
         "value": "Request current delivery guidance",
         "source": "manual_review",
         "preferredFrom": "custom",
-        "reviewedBy": "Codex — Brooke-authorized official-source review",
-        "reviewedAt": "2026-10-09T01:23:53.816Z",
-        "note": "Prior late-2028 display relied on reporting. No current primary developer completion target was located in the reviewed project pages; the year is held rather than presented as developer-confirmed. Retrieved 2026-10-09; an undated page or the city bulk-update timestamp is not a project event date. Sources: https://livemaisondor.com/",
+        "reviewedBy": "Codex under standing building-fact maintenance authorization",
+        "reviewedAt": "2026-12-06T18:10:44.643Z",
+        "note": "2026-12-06 scoped offering review. The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence. Sources: https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf ; https://livemaisondor.com/contact/ ; https://livemaisondor.com/the-neighborhood/",
         "schemaSafe": false
       }
     },

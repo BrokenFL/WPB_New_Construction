@@ -1,0 +1,44 @@
+{
+  "projectSlug": "maison-dor",
+  "sourceReviewDate": "2026-12-06",
+  "appliedAt": "2026-12-06T18:10:44.643Z",
+  "scope": "Offering address, legal developer/seller and current timing; no schema promotions",
+  "sourceUrls": [
+    "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
+    "https://livemaisondor.com/contact/",
+    "https://livemaisondor.com/the-neighborhood/"
+  ],
+  "sourcePublishedDate": null,
+  "targetDate": "2028-12-31",
+  "projectEventDate": null,
+  "documentVersion": "Sponsor July offering; 07.01.26 in filename is not an independently established publication date",
+  "findings": [
+    "The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway.",
+    "The sponsor offering and legal disclaimer identify PK Flagler House LLC as legal developer/seller. Kolter Urban and Perko Development Partners are the marketed project team.",
+    "The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory.",
+    "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence."
+  ],
+  "evidenceBasis": {
+    "contactAndDisclaimer": "Opened during December 6 source review: 3773 Avenue, separate 3014 gallery, and PK Flagler House LLC disclaimer",
+    "offering": "Sponsor PDF retrieved and matched to the prior SHA-256. Read the prospectus summary and Exhibit C Section 7 directly and OCR-verified the legacy 3705 address in the survey exhibit. PDF page 8 (summary), page 156 (survey exhibit), page 252 (Exhibit C, Section 7).",
+    "priorTimingRecord": "research/source-material-review/maison-floorplan-delivery-review-2026-11-27.json",
+    "priorPdfSnapshot": {
+      "retrievedAt": "2026-11-27T17:42:53.424744+00:00",
+      "sha256": "768ca5c739b42778aa9e0577f22fd605b045cdcd163e6b6fd08f83ca3e1572eb"
+    }
+  },
+  "preserved": [
+    "39 residential schema count; no 41-residence interpretation",
+    "All address/status/delivery schema holds",
+    "Price tiers and dated penthouse ask",
+    "Coordinates, floor count, gallery, status, plans, fees and other buildings",
+    "Historical articles and source snapshots"
+  ],
+  "unresolved": [
+    "Final legal/parcel/permit address versus approximate condominium address and legacy survey reference",
+    "Contact Avenue versus offering Drive",
+    "Current residence-specific completion estimate, applicability of any extensions, and closing schedule; the July sample estimate is not current delivery guidance",
+    "Current availability, terms and unit-specific costs"
+  ],
+  "targetDateScope": "Approximate substantial completion in July 2026 sample agreement, contingent and not endorsed as current timing."
+}

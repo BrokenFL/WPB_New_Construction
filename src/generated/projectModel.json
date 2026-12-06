@@ -623,7 +623,7 @@
       "delivery": "Request current delivery guidance",
       "residences": "39",
       "price": "From $5.7M (official project guidance); request current pricing",
-      "address": "3773 South Flagler Avenue, West Palm Beach, FL 33405 (project website)",
+      "address": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)",
       "developmentStage": "pre_construction_sales",
       "pageType": "main_building_page_with_caveat",
       "siteGroup": "active_under_construction",
@@ -632,7 +632,7 @@
       ],
       "compareDatabaseId": "maison-dor-south-flagler",
       "compareDatabaseSlug": "maison-dor-south-flagler",
-      "lastVerifiedDate": "2026-09-23",
+      "lastVerifiedDate": "2026-12-06",
       "aliases": [
         "maison-dor",
         "/projects/maison-dor/",
@@ -643,20 +643,23 @@
       "humanReviewRequired": true,
       "confidenceLevel": "medium-high",
       "conflicts": [
-        "Building street number 3705 versus 3773 remains unresolved; public building address intentionally omits the number.",
-        "Late 2028 is a reported target, not a confirmed delivery date."
+        "The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway.",
+        "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence."
       ],
       "schemaBlockedFields": [],
       "gaps": [],
       "sourceUrls": [
         "https://livemaisondor.com/",
         "https://livemaisondor.com/the-team/",
-        "https://www.livemaisondor.com/"
+        "https://www.livemaisondor.com/",
+        "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
+        "https://livemaisondor.com/contact/",
+        "https://livemaisondor.com/the-neighborhood/"
       ],
       "reviewedFields": {
         "delivery": "Request current delivery guidance",
         "price": "From $5.7M (official project guidance); request current pricing",
-        "address": "3773 South Flagler Avenue, West Palm Beach, FL 33405 (project website)"
+        "address": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)"
       },
       "fieldSources": {
         "displayName": "canonical",

@@ -375,7 +375,10 @@ test("buyer-guide supplements cannot revive obsolete price, address, availabilit
     assert.doesNotMatch(current.status.availability, /No developer inventory|resale-driven|95%/i);
     const core = JSON.stringify([current.opening,current.location,current.status,current.verifiedFacts,current.residences]);
     if (record.projectId === "olin-palm-beach") assert.doesNotMatch(core, /\$(?:20|30|40)M|inquiry.*bands/i);
-    if (record.projectId === "maison-dor") assert.doesNotMatch(core, /3705 South Flagler Drive|late 2028|4Q 2028/i);
+    if (record.projectId === "maison-dor") {
+      const scoped = core.replace("The offering survey retains 3705 South Flagler Drive as the property reference.", "");
+      assert.doesNotMatch(scoped, /3705 South Flagler Drive|late 2028|4Q 2028/i);
+    }
     if (record.projectId === "rosewood") assert.doesNotMatch(current.opening, /is an approved|approved 90-residence/i);
   }
   const record = {opening:"fixture"};
@@ -604,4 +607,53 @@ test("Berkeley publishes its attributed construction target without making a del
   const entity = docs.flatMap(d => d["@graph"] || []).find(n => n["@id"]?.endsWith("#project"));
   assert.ok(entity);
   assert.doesNotMatch(JSON.stringify(entity), /2029|Delivery guidance|completionDate|occupancyDate|"offers"|"availability"/);
+});
+
+test("Maison offering address, developer and timing stay scoped in buyer entry points", async () => {
+  const project = model.find(p => p.publicSlug === "maison-dor");
+  const copy = copies.find(p => p.repoProjectId === project.publicSlug);
+  const canonical = (await readJson("research/source-material-review/wpb-projects-canonical-v3-planning-update.json")).projects.find(p => p.project_id === project.publicSlug);
+  const row = rows.find(p => p.project_id === project.compareDatabaseId);
+  assert.match(project.facts.projectAddress, /^Approximately 3773 South Flagler Drive.*offering/i);
+  assert.equal(row.public_address, project.facts.projectAddress);
+  assert.match(project.facts.planningParcelAddress, /3705.*survey.*legacy/i);
+  assert.equal(project.facts.salesGalleryAddress, "3014 S Dixie Highway, West Palm Beach, FL 33405");
+  assert.ok(project.facts.projectTeam.includes("PK Flagler House LLC (legal developer/seller)"));
+  assert.ok(project.facts.projectTeam.includes("Kolter Urban (marketed project team)"));
+  assert.ok(project.facts.projectTeam.includes("Perko Development Partners (marketed project team)"));
+  assert.equal(canonical.delivery_display, "Request current delivery guidance");
+  assert.equal(project.delivery, canonical.delivery_display);
+  assert.equal(project.residences, "39");
+  assert.match(copy.residences, /39 residential and two commercial/);
+  assert.match(copy.confidenceNote, /contact page.*Avenue/);
+  assert.match(copy.faqs.find(f => /developing/.test(f.question)).answer, /PK Flagler House LLC.*legal developer\/seller/);
+  assert.match(copy.faqs.find(f => /completed/.test(f.question)).answer, /purchase agreement.*Section 7.*December 31, 2028.*not a guaranteed/);
+  assert.equal(row.price_display, "From $5.7M (official project guidance); request current pricing");
+  for (const field of ["address", "deliveryTiming"]) assert.equal(overrides[project.publicSlug][field].schemaSafe, false);
+  const safe = safeProjects.find(p => p.identity.slug === project.publicSlug);
+  assert.equal(safe.safeFields.residenceCount, "39");
+  for (const field of ["status", "delivery", "address"]) {
+    assert.equal(safe.safeFields[field], undefined);
+    assert.ok(safe.omittedFields.includes(field));
+  }
+  const template = (await readJson("public/data/project-seo-batch4.json")).find(p => p.projectId === project.publicSlug);
+  assert.doesNotMatch(JSON.stringify(template), /late.?2028|4Q.?2028|PK Flagler LLC/i);
+  assert.match(template.status.construction, /sample purchase agreement.*December 31, 2028/);
+  const guide = projectBuyerGuide(template, copy);
+  assert.match(guide.opening, /PK Flagler House LLC.*legal developer\/seller/);
+  const html = await fs.readFile("dist/projects/maison-dor/index.html", "utf8");
+  assert.match(html, /Approximately 3773 South Flagler Drive/);
+  assert.match(html, /survey retains 3705 South Flagler Drive as the property reference/i);
+  assert.match(html, /39 residential and two commercial/);
+  assert.match(html, /Section 7/);
+  assert.doesNotMatch(html, /(?:delivery|completion)(?: targeted)?(?: for| in)? late.?2028|PK Flagler LLC/i);
+  const graph = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []);
+  const entity = graph.find(n => n["@id"]?.endsWith("#project"));
+  assert.ok(entity);
+  for (const key of ["address", "offers", "availability", "completionDate", "startDate"]) assert.equal(entity[key], undefined);
+  assert.ok((entity.additionalProperty || []).every(p => !["Development status", "Delivery guidance"].includes(p.name)));
+  for (const route of ["south-flagler-new-condos-compared", "west-palm-beach-new-condo-delivery-timeline"]) {
+    const answer = await fs.readFile("dist/answers/" + route + "/index.html", "utf8");
+    assert.doesNotMatch(answer, /Maison d(?:&#0?39;|&apos;|'|’| Or| Or).*?(?:late.?2028|4Q.?2028)/i);
+  }
 });

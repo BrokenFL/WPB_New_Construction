@@ -76,20 +76,20 @@
     "path": "/projects/maison-dor/",
     "canonical": "https://www.wpbnewconstruction.com/projects/maison-dor/",
     "title": "Maison d'Or West Palm Beach | South Flagler Buyer Guide",
-    "description": "Maison d'Or buyer guide: 39 South Flagler waterfront residences from $5.7M — Kolter Urban and Perko, 10 Design, late-2028 delivery. Request current pricing.",
+    "description": "Review Maison d’Or in West Palm Beach: attributed project guidance, source notes and questions to confirm before comparing residences.",
     "h1": "Maison d’Or West Palm Beach Buyer Guide",
     "eyebrow": "South Flagler · Official sales materials available",
-    "opening": "Maison d'Or is a 39-residence boutique waterfront condominium at 3705 South Flagler Drive, developed by Kolter Urban with Perko Development Partners. Its official materials now support a substantive buyer comparison: 10 Design architecture, HBA interiors, two- to four-bedroom flow-through layouts with east-and-west terraces, private elevator entry, and a broad waterfront amenity program. Starting pricing from $5.7M is published marketing, not proof that a particular residence is currently available.",
-    "buyerFit": "Best suited to buyers prioritizing a small residence count, large flow-through layouts, east-and-west outdoor space, and a quieter South Flagler setting over the scale and social energy of larger waterfront towers — and who are comfortable with a targeted late-2028 delivery.",
-    "location": "Maison d'Or is at 3705 South Flagler Drive on the Intracoastal Waterway, across from Palm Beach Island near Southern Boulevard, with sunrise water views and sunset city views. (ZIP omitted: not re-verified against county records in this review.)",
+    "opening": "Maison d'Or is a 19-story, 39-residence boutique waterfront condominium at approximately 3773 South Flagler Drive per the sponsor offering. The offering survey retains 3705 South Flagler Drive as the property reference. The sales gallery is separate, at 3014 S Dixie Highway. The sponsor offering and legal disclaimer identify PK Flagler House LLC as legal developer/seller. Kolter Urban and Perko Development Partners are the marketed project team. The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory. Architecture by 10 Design pairs with Hirsch Bedner Associates interiors and EDSA landscape design in a Mediterranean/Regency-inspired \"House of Gold.\" Residences run two to four bedrooms (about 3,000 sq ft to a 10,190 sq ft full-floor penthouse) with flow-through plans, private elevator entry, and terraces on both east and west exposures. Amenities include a waterfront pool deck and spa, wellness and fitness spaces, private dining, a cocktail bar and wine room, a screening theater, sports simulator, guest suites, a dog spa, and a boat dock. Official marketing prices from $5.7M; a full-floor penthouse was unveiled at $39.7M in August 2026. The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence. Request current pricing and residence-specific terms.",
+    "buyerFit": "Boutique South Flagler buyers; Pre-construction buyers with flexibility around delivery timing; Buyers prioritizing large flow-through plans and dual terraces; Palm Beach buyers seeking new construction without island inventory constraints",
+    "location": "The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway.",
     "status": {
       "marketing": "The official project site is actively marketing a limited collection of 39 residences, currently advertising starting pricing from $5.7M.",
-      "construction": "Groundbreaking is planned for fall 2026 with completion targeted for late 2028 (4Q 2028), per published reports. Timelines on pre-construction projects can shift.",
+      "construction": "Pre-Construction Sales. The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence. This evidence does not establish a construction milestone.",
       "availability": "Official marketing describes the offered collection, but residence-specific availability and current pricing require a current buyer packet."
     },
     "verifiedFacts": [
-      "Developed by Kolter Urban with Perko Development Partners (PK Flagler LLC); architecture by 10 Design, interiors by HBA, landscape by EDSA.",
-      "19 stories with 39 residences; eight floor plans reported, two- to four-bedroom layouts with flow-through plans and east-and-west terraces.",
+      "The sponsor offering and legal disclaimer identify PK Flagler House LLC as legal developer/seller. Kolter Urban and Perko Development Partners are the marketed project team. Architecture by 10 Design; interiors by HBA; landscape by EDSA.",
+      "19 stories and 39 residences in existing marketed guidance. The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory. Eight plans reported; confirm the current offering and individual layout.",
       "Published layouts include private residential elevator-lobby access and Sub-Zero/Wolf appliance packages.",
       "Starting pricing from $5.7M published; four-bedroom estate residences reported from $12.9M; full-floor penthouse unveiled at $39.7M (August 2026). Current residence-specific pricing and availability still require verification."
     ],
@@ -127,7 +127,7 @@
     ],
     "availabilityHref": "/inquire/?project=maison-dor&interest=Request%20current%20availability",
     "packetHref": "/inquire/?project=maison-dor&interest=Pricing%20%2B%20floor-plan%20packet",
-    "reviewedOn": "2026-09-27",
+    "reviewedOn": "2026-12-06",
     "sources": [
       {
         "label": "Maison d’Or official site — building overview",
@@ -148,6 +148,21 @@
         "label": "World Red Eye — $39.7M penthouse unveiling (Aug 2026)",
         "url": "https://worldredeye.com/2026/08/wre-news-39-7m-full-floor-penthouse-unveiled-at-maison-dor-in-west-palm-beach/",
         "kind": "press"
+      },
+      {
+        "label": "Maison d’Or sponsor offering/source",
+        "url": "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
+        "kind": "official"
+      },
+      {
+        "label": "Maison d’Or sponsor offering/source",
+        "url": "https://livemaisondor.com/contact/",
+        "kind": "official"
+      },
+      {
+        "label": "Maison d’Or sponsor offering/source",
+        "url": "https://livemaisondor.com/the-neighborhood/",
+        "kind": "official"
       }
     ]
   },

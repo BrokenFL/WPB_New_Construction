@@ -707,29 +707,32 @@ export const publicProjectModel = {
       "reviewedFields": {
         "delivery": "Request current delivery guidance",
         "price": "From $5.7M (official project guidance); request current pricing",
-        "address": "3773 South Flagler Avenue, West Palm Beach, FL 33405 (project website)"
+        "address": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)"
       },
       "facts": {
-        "projectAddress": "3773 South Flagler Avenue, West Palm Beach, FL 33405 (project website)",
+        "projectAddress": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)",
         "salesGalleryAddress": "3014 S Dixie Highway, West Palm Beach, FL 33405",
         "mailingAddress": "",
-        "planningParcelAddress": "",
+        "planningParcelAddress": "3705 South Flagler Drive (survey exhibit property/legacy reference; confirm legal parcel address)",
         "canonicalResidenceCount": "39",
         "historicalResidenceCounts": [],
         "expectedDeliveryCurrent": "Request current delivery guidance",
         "priorDeliveryGuidance": [],
         "stories": "",
         "projectTeam": [
-          "Kolter Urban",
-          "Perko Development",
+          "PK Flagler House LLC (legal developer/seller)",
+          "Kolter Urban (marketed project team)",
+          "Perko Development Partners (marketed project team)",
           "SB Architects / 10 Design",
           "Hirsch Bedner Associates (HBA)"
         ],
         "amenitySummary": "Detailed amenity program not yet verified from official public materials.",
-        "residenceFeatures": [],
+        "residenceFeatures": [
+          "The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory."
+        ],
         "neighborhoodContext": "South Flagler waterfront",
-        "factEffectiveDate": "2026-09-23",
-        "lastVerifiedDate": "2026-09-23",
+        "factEffectiveDate": "2026-12-06",
+        "lastVerifiedDate": "2026-12-06",
         "sourcePriority": {
           "displayName": "canonical",
           "status": "canonical",
@@ -742,7 +745,10 @@ export const publicProjectModel = {
       "sourceUrls": [
         "https://livemaisondor.com/",
         "https://livemaisondor.com/the-team/",
-        "https://www.livemaisondor.com/"
+        "https://www.livemaisondor.com/",
+        "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
+        "https://livemaisondor.com/contact/",
+        "https://livemaisondor.com/the-neighborhood/"
       ],
       "lookupAliases": [
         "maison-dor",

@@ -768,15 +768,16 @@
     {
       "include_on_site": true,
       "city": "West Palm Beach",
-      "municipal_or_legal_note": "Likely same as municipal 'Flagler House' 39-unit approval; exact street number, floor count, acreage, parking, and service program remain unverified.",
+      "municipal_or_legal_note": "Municipal Flagler House identity remains a planning reference. The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway. The sponsor offering and legal disclaimer identify PK Flagler House LLC as legal developer/seller. Kolter Urban and Perko Development Partners are the marketed project team. Floor count, acreage, parking and service program are outside this review.",
       "public_residence_count": 39,
       "municipal_residence_count": 39,
       "floor_count_display": null,
       "municipal_floor_count": null,
       "tower_count": 1,
       "developer": [
-        "Kolter Urban",
-        "Perko Development"
+        "PK Flagler House LLC (legal developer/seller)",
+        "Kolter Urban (marketed project team)",
+        "Perko Development Partners (marketed project team)"
       ],
       "architect": [
         "SB Architects / 10 Design"
@@ -794,7 +795,7 @@
       "construction_team": [],
       "price_display": "From $5.7M (published guidance, Jan–Sep 2026); request current pricing",
       "maintenance_display": "",
-      "delivery_display": "Late 2028 (targeted; reported)",
+      "delivery_display": "Request current delivery guidance",
       "size_range_display": "",
       "bedroom_range_display": "",
       "parking_summary": "",
@@ -803,7 +804,9 @@
       "pet_summary": "",
       "amenity_summary": "Detailed amenity program not yet verified from official public materials.",
       "service_summary": "Service program not yet verified.",
-      "residence_features": [],
+      "residence_features": [
+        "The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory."
+      ],
       "best_for": [
         "Boutique South Flagler buyers",
         "Buyers tracking smaller-scale ultra-luxury projects",
@@ -811,20 +814,23 @@
       ],
       "tradeoffs": [
         "Weakest active/early record",
-        "Exact address, floor count, unit program, amenities, services, and delivery need verification"
+        "Confirm final legal/parcel address, floor count, amenities, services and residence-specific timing; offering distinguishes 39 residential from two commercial units"
       ],
       "key_conflicts": [
-        "Building street number 3705 versus 3773 remains unresolved; public building address intentionally omits the number.",
-        "Late 2028 is a reported target, not a confirmed delivery date."
+        "The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway.",
+        "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence."
       ],
       "source_urls": [
         "https://livemaisondor.com/",
         "https://livemaisondor.com/the-team/",
-        "https://www.livemaisondor.com/"
+        "https://www.livemaisondor.com/",
+        "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
+        "https://livemaisondor.com/contact/",
+        "https://livemaisondor.com/the-neighborhood/"
       ],
       "human_review_required": true,
       "confidence_level": "medium-high",
-      "import_recommendation": "Active pre-construction sales; retain human review for unresolved building street number.",
+      "import_recommendation": "Active pre-construction sales; preserve human review and address, status and delivery schema holds.",
       "project_id": "maison-dor",
       "slug": "maison-dor",
       "display_name": "Maison d’Or",
@@ -832,9 +838,11 @@
       "page_type": "main_building_page_with_caveat",
       "status_badge": "Pre-Construction Sales",
       "development_stage": "pre_construction_sales",
-      "public_address": "South Flagler Drive, West Palm Beach, FL",
+      "public_address": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)",
       "neighborhood": "South Flagler waterfront",
-      "sales_gallery_address": "3014 S Dixie Highway, West Palm Beach, FL 33405"
+      "sales_gallery_address": "3014 S Dixie Highway, West Palm Beach, FL 33405",
+      "planning_parcel_address": "3705 South Flagler Drive (survey exhibit property/legacy reference; confirm legal parcel address)",
+      "fact_revision_date": "2026-12-06"
     },
     {
       "include_on_site": true,
