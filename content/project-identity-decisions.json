@@ -255,6 +255,7 @@
     {
       "canonicalId": "2085-n-flagler-terra-bh",
       "publicSlug": "2085-north-flagler",
+      "lastVerifiedDate": "2026-12-06",
       "corridorKey": "north-flagler",
       "publicationState": "published",
       "sourceCatalogIds": ["2085-n-flagler-terra-bh"],
@@ -265,14 +266,14 @@
         "displayName": "2085 North Flagler",
         "status": "Announced / Planning",
         "delivery": "Timing not released",
-        "residences": "281",
+        "residences": "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed",
         "price": "Not publicly released",
         "address": "2085 North Flagler Drive, West Palm Beach, FL 33407",
         "developmentStage": "announced",
         "pageType": "public_watchlist_page",
         "siteGroup": "pipeline_watchlist",
         "humanReviewRequired": true,
-        "conflicts": ["The 281-unit/31-floor data has been misattributed to the former Currie Park Towers proposal; it belongs to Terra + BH at 2085 North Flagler."]
+        "conflicts": ["Historical June reporting described 281 units in two 31-story towers. The November 12, 2026 PPRC request describes 218 units in two proposed 30-story towers. These are dated proposal versions, not an approved program or inventory."]
       }
     },
     {

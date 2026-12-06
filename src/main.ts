@@ -679,6 +679,7 @@ function conciseDelivery(value: string) {
 
 function conciseResidences(projectId: string, value: string) {
   if (!value) return "";
+  if (projectId === "2085-north-flagler") return value; // Preserve dated proposal qualification.
   if (projectId === "shorecrest") return "98-100";
   if (projectId === "banyan-tree") return "88";
   if (projectId === "south-flagler-house") return "108";
@@ -6106,6 +6107,7 @@ function compareBuyerFit(project: FeaturedProject) {
     "rybovich-marina-redevelopment": "Waterfront-district and marina pipeline context.",
     "rosewood-residences-west-palm-beach": "Early branded-residence pipeline monitoring.",
     "201-arkona-court": "Cultural-quarter planning watcher",
+    "2085-north-flagler": "Planning watcher across from Currie Park",
   };
   if (projectSpecificFit[project.id]) return projectSpecificFit[project.id];
   if (project.floorplans) return "Floor-plan-first buyer";
@@ -6145,6 +6147,12 @@ async function loadCompareSections() {
 }
 
 function canonicalCompareValue(project: FeaturedProject, field: BuildingDatabaseField) {
+  if (project.id === "2085-north-flagler") {
+    const copy = batch1ProjectCopyByProjectId.get(project.id);
+    if (field === "floor_count") return copyFactValue(copy, /^floors$/i);
+    if (field === "tower_count") return copyFactValue(copy, /^towers$/i);
+    if (field === "waterfront_status") return copyFactValue(copy, /^location$/i);
+  }
   if (field === "corridor") return project.corridor;
   if (field === "development_stage" || field === "status_badge" || field === "construction_status") return project.status;
   if (field === "completion_or_delivery") return project.delivery;

@@ -5120,13 +5120,13 @@
     "showcase": {
       "template": "editorial-showcase",
       "heroEyebrow": "North Flagler",
-      "heroBlurb": "Two planned towers. Direct Intracoastal frontage. A Currie Park watch.",
+      "heroBlurb": "Across North Flagler Drive from Currie Park. Undated concept illustration; current geometry and site boundaries are unverified.",
       "heroImage": {
         "src": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
-        "label": "2085 North Flagler Site",
-        "alt": "Labeled concept aerial of the two-tower proposal at 2085 North Flagler Drive across from Currie Park"
+        "label": "Undated concept illustration — current geometry unverified",
+        "alt": "Undated conceptual aerial illustration of two towers west of North Flagler Drive, across from Currie Park; current geometry and site boundaries unverified"
       },
-      "intro": "2085 North Flagler is tracked as an early Terra and BH Group planning proposal. Earlier reporting described 281 condominiums in two 31-story towers; those figures are a historical reported concept, not confirmed inventory. The City's November 12, 2026 PPRC agenda, page 2 (SP-26070093), describes a site-plan and special-review request, with a waiver and variances, for two proposed 30-story towers with 218 multifamily units and ground-floor commercial uses. This dated agenda description does not establish an approval, permit, construction or sales launch. The former Currie Park Towers identity remains retired and merged into this address-based record; the final program still requires confirmation.",
+      "intro": "2085 North Flagler is a Terra and BH Group planning watch across North Flagler Drive from Currie Park. The City's November 12, 2026 PPRC agenda, page 2 (PB 2041 / SP-26070093), describes a site-plan and special-review request, with a waiver and variances, for two proposed 30-story towers with 218 multifamily units and ground-floor commercial uses on approximately 1.54 acres. Earlier reporting of 281 condominiums in two 31-story towers is a historical reported concept, not confirmed inventory. The agenda does not establish an approval, permit, construction or sales launch. The former Currie Park Towers identity remains retired and merged into this address-based record; the final program still requires confirmation. Undated concept illustration; current geometry and site boundaries are unverified. It is not a verified rendering of the November 12, 2026 request.",
       "heroTags": [
         {
           "label": "Status",
@@ -5145,17 +5145,17 @@
         {
           "icon": "residence",
           "label": "Residences",
-          "value": "281 reported in proposal; primary plan to confirm"
+          "value": "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed"
         },
         {
           "icon": "stories",
           "label": "Towers",
-          "value": "2 Planned"
+          "value": "2 proposed (Nov 12, 2026 request)"
         },
         {
-          "icon": "waterfront",
-          "label": "Waterfront",
-          "value": "Intracoastal"
+          "icon": "valet",
+          "label": "Location",
+          "value": "Across from Currie Park"
         },
         {
           "icon": "status",
@@ -5167,20 +5167,9 @@
       "titleLines": [
         "2085 North Flagler"
       ],
-      "visualBreak": {
-        "src": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
-        "label": "Currie Park Context",
-        "alt": "Labeled concept aerial showing the proposed 2085 North Flagler towers and Currie Park waterfront context"
-      },
       "galleryLayout": "grid",
-      "gallery": [
-        {
-          "src": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
-          "label": "Site and Waterfront Context",
-          "alt": "Concept aerial of the planned two-tower development at 2085 North Flagler Drive"
-        }
-      ],
-      "neighborhoodHeadline": "Directly on the Intracoastal, across from Currie Park.",
+      "gallery": [],
+      "neighborhoodHeadline": "Across North Flagler Drive from Currie Park.",
       "projectTeam": [
         {
           "label": "Developers",
@@ -5193,8 +5182,8 @@
       ]
     },
     "heroHeadline": "A Two-Tower Watch Across from Currie Park",
-    "heroSubheadline": "Terra and BH Group's early waterfront proposal at 2085 North Flagler remains a planning-stage watch with no public sales program.",
-    "overview": "2085 North Flagler is tracked as an early Terra and BH Group planning proposal. Earlier reporting described 281 condominiums in two 31-story towers; those figures are a historical reported concept, not confirmed inventory. The City's November 12, 2026 PPRC agenda, page 2 (SP-26070093), describes a site-plan and special-review request, with a waiver and variances, for two proposed 30-story towers with 218 multifamily units and ground-floor commercial uses. This dated agenda description does not establish an approval, permit, construction or sales launch. The former Currie Park Towers identity remains retired and merged into this address-based record; the final program still requires confirmation.",
+    "heroSubheadline": "Terra and BH Group's planning-stage proposal across North Flagler Drive from Currie Park. No public sales program is confirmed.",
+    "overview": "2085 North Flagler is a Terra and BH Group planning watch across North Flagler Drive from Currie Park. The City's November 12, 2026 PPRC agenda, page 2 (PB 2041 / SP-26070093), describes a site-plan and special-review request, with a waiver and variances, for two proposed 30-story towers with 218 multifamily units and ground-floor commercial uses on approximately 1.54 acres. Earlier reporting of 281 condominiums in two 31-story towers is a historical reported concept, not confirmed inventory. The agenda does not establish an approval, permit, construction or sales launch. The former Currie Park Towers identity remains retired and merged into this address-based record; the final program still requires confirmation. Undated concept illustration; current geometry and site boundaries are unverified. It is not a verified rendering of the November 12, 2026 request.",
     "quickFacts": [
       {
         "label": "Address",
@@ -5206,23 +5195,23 @@
       },
       {
         "label": "Residences",
-        "value": "281 reported in proposal; primary plan to confirm"
+        "value": "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed"
       },
       {
         "label": "Towers",
-        "value": "2"
+        "value": "2 proposed (Nov 12, 2026 request)"
       },
       {
         "label": "Floors",
-        "value": "31 planned in each tower"
+        "value": "30 stories per proposed tower (Nov 12, 2026 PPRC request)"
       },
       {
         "label": "Parking",
-        "value": "362 spaces planned"
+        "value": "362 spaces in historical June 2026 reporting; current parking to confirm"
       },
       {
         "label": "Retail",
-        "value": "Approximately 4,385 square feet planned"
+        "value": "Approximately 4,385 sq ft in historical June 2026 reporting; current area unconfirmed"
       },
       {
         "label": "Delivery",
@@ -5231,48 +5220,51 @@
       {
         "label": "Pricing",
         "value": "Not publicly released"
+      },
+      {
+        "label": "Location",
+        "value": "Across North Flagler Drive from Currie Park"
       }
     ],
-    "residences": "Planning reporting describes 281 condominiums across two towers, with residences of approximately 1,065 to 4,510 square feet and an average around 1,762 square feet. Final unit mix, floor plans, bedroom counts, finishes, parking allocations, storage, and policies have not been released.",
-    "amenities": "Third- and ninth-floor amenity areas, a pool deck, rooftop amenities, and a shared waterfront platform have been reported. The complete amenity, service, wellness, marina, and association program requires confirmation.",
-    "location": "The site is at 2085 North Flagler Drive on the Intracoastal, across from Currie Park and adjacent to the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending), with access to Northwood and the broader North Flagler corridor.",
-    "localTake": "This is a true watch page, not an active-sales profile. The waterfront and Currie Park position matter, but buyers should wait for developer-confirmed plans, approvals, architecture, unit mix, pricing, delivery, and offering documents before comparing it as available inventory.",
+    "residences": "The November 12, 2026 PPRC request proposes 218 multifamily units in two 30-story towers. It is a planning request, not a final offering or available inventory. Current unit mix, floor plans, sizes, finishes, parking, storage and policies remain unconfirmed.",
+    "amenities": "Amenity details in earlier reporting describe a historical concept. The November 12 agenda does not confirm the current amenity layout, marina rights or private waterfront access; request current plans and offering documents.",
+    "location": "The site is across North Flagler Drive from Currie Park, with the Intracoastal beyond the park. It is adjacent to the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending) and near Northwood. Exact boundaries and view corridors require current project documents.",
+    "localTake": "This is a planning watch across North Flagler Drive from Currie Park. Monitor the final proposal, approvals, architecture, residence mix and any future sales announcement. Park proximity does not establish private waterfront frontage, access or protected views.",
     "seoTitle": "2085 North Flagler West Palm Beach | Project Watch",
     "metaDescription": "Review 2085 North Flagler in West Palm Beach: attributed project guidance, source notes and questions to confirm before comparing residences.",
     "badge": "Announced / Planning",
     "tags": [
       "north-flagler",
       "currie-park",
-      "waterfront",
-      "intracoastal",
       "two-tower",
       "pipeline"
     ],
-    "introHeadline": "Two planned towers at the Currie Park waterfront.",
-    "introDek": "Planning watch at 2085 North Flagler: distinguish the dated November 12, 2026 agenda request from the historical reported 281-residence, 31-story concept; neither is confirmed inventory.",
-    "brookeTake": "The site sits at one of North Flagler's most visible waterfront positions. For now, the right buyer use is monitoring: track approvals, the final development team, residence mix, construction timing, and how the project relates to the 2001 North Flagler site and Currie Park improvements.",
+    "introHeadline": "A planning watch across from Currie Park.",
+    "introDek": "November 12, 2026 planning request: two proposed 30-story towers and 218 multifamily units. Final approval, program and sales remain unconfirmed.",
+    "brookeTake": "This is a planning watch across North Flagler Drive from Currie Park. Monitor the final proposal, approvals, architecture, residence mix and any future sales announcement. Park proximity does not establish private waterfront frontage, access or protected views.",
     "bestFor": [
-      "Buyers monitoring future North Flagler waterfront supply",
-      "Buyers prioritizing Currie Park and Intracoastal frontage",
-      "Buyers who want early notice before a public sales launch"
+      "Buyers monitoring future North Flagler proposals",
+      "Buyers prioritizing Currie Park proximity",
+      "Buyers tracking planning before a public sales launch"
     ],
     "signatureFeatures": [
-      "281 planned condominiums",
-      "Two planned 31-floor towers",
-      "Direct Intracoastal frontage across from Currie Park",
-      "Approximately 4,385 square feet of planned retail"
+      "218 units requested in Nov 12, 2026 agenda; final program unconfirmed",
+      "Two proposed 30-story towers",
+      "Across North Flagler Drive from Currie Park",
+      "Ground-floor commercial requested; current dimensions unconfirmed"
     ],
-    "amenityNarrative": "Planning reporting references shared waterfront amenities, third- and ninth-floor amenity areas, a pool deck, and rooftop space. Final access, services, staffing, marina rights, fees, and association structure are not public.",
-    "residenceNarrative": "The reported plan includes 281 condominiums across two towers, with approximate sizes from 1,065 to 4,510 square feet. Final unit mix, plans, finishes, parking, storage, policies, and pricing require future project materials.",
-    "locationNarrative": "2085 North Flagler sits directly on the Intracoastal across from Currie Park, beside the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending) and close to Northwood and the developing North Flagler waterfront cluster.",
+    "amenityNarrative": "Amenity details in earlier reporting describe a historical concept. The November 12 agenda does not confirm the current amenity layout, marina rights or private waterfront access; request current plans and offering documents.",
+    "residenceNarrative": "The November 12, 2026 PPRC request proposes 218 multifamily units in two 30-story towers. It is a planning request, not a final offering or available inventory. Current unit mix, floor plans, sizes, finishes, parking, storage and policies remain unconfirmed.",
+    "locationNarrative": "The site is across North Flagler Drive from Currie Park, with the Intracoastal beyond the park. It is adjacent to the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending) and near Northwood. Exact boundaries and view corridors require current project documents.",
     "projectTeamNarrative": "Developers: Terra and BH Group. A final architect, interiors team, landscape architect, sales team, and construction team have not been publicly confirmed.",
     "sourceUrls": [
       "https://floridayimby.com/2026/06/developers-plan-two-31-story-towers-for-2085-n-flagler-dr-west-palm-beach-fl.html",
       "https://traded.co/deals/florida/development-site/sale/david-martin-of-terra-and-isaac-toledano-liat-toledano-of-bh-group-acquire-development-site-from-jeff-greene-for-100m/",
       "https://www.terragroup.com/",
       "https://www.bhgroupmiami.com/",
-      "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2"
+      "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2",
+      "https://www.hauteresidence.com/news/2085-north-flagler-drive-twin-towers-west-palm-beach/"
     ],
-    "lastCopyResearchDate": "2026-11-16"
+    "lastCopyResearchDate": "2026-12-06"
   }
 ]

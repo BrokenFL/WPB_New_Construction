@@ -1706,7 +1706,7 @@ export const canonicalProjectModel = {
       "displayName": "2085 North Flagler",
       "status": "Announced / Planning",
       "delivery": "Timing not released",
-      "residences": "281 reported in proposal; primary plan to confirm",
+      "residences": "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed",
       "price": "Not publicly released",
       "address": "2085 North Flagler Drive, West Palm Beach, FL 33407",
       "developmentStage": "announced",
@@ -1717,7 +1717,7 @@ export const canonicalProjectModel = {
       ],
       "compareDatabaseId": "2085-n-flagler-terra-bh",
       "compareDatabaseSlug": "2085-n-flagler-terra-bh",
-      "lastVerifiedDate": "2026-09-01",
+      "lastVerifiedDate": "2026-12-06",
       "aliases": [
         "2085-north-flagler",
         "/projects/2085-north-flagler/",
@@ -1730,7 +1730,7 @@ export const canonicalProjectModel = {
       "confidenceLevel": "medium",
       "conflicts": [
         "The 281-unit and 31-floor figures were previously misattributed to the former Currie Park Towers proposal; reviewed identity decisions assign them to Terra and BH Group at 2085 North Flagler.",
-        "The 281-unit/31-floor data has been misattributed to the former Currie Park Towers proposal; it belongs to Terra + BH at 2085 North Flagler."
+        "Historical June reporting described 281 units in two 31-story towers. The November 12, 2026 PPRC request describes 218 units in two proposed 30-story towers. These are dated proposal versions, not an approved program or inventory."
       ],
       "schemaBlockedFields": [],
       "gaps": [
@@ -1739,12 +1739,13 @@ export const canonicalProjectModel = {
       "sourceUrls": [
         "https://floridayimby.com/2026/06/developers-plan-two-31-story-towers-for-2085-n-flagler-dr-west-palm-beach-fl.html",
         "https://traded.co/deals/florida/development-site/sale/david-martin-of-terra-and-isaac-toledano-liat-toledano-of-bh-group-acquire-development-site-from-jeff-greene-for-100m/",
-        "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2"
+        "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2",
+        "https://www.hauteresidence.com/news/2085-north-flagler-drive-twin-towers-west-palm-beach/"
       ],
       "reviewedFields": {
         "status": "Announced / Planning",
         "delivery": "Timing not released",
-        "residences": "281 reported in proposal; primary plan to confirm",
+        "residences": "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed",
         "address": "2085 North Flagler Drive, West Palm Beach, FL 33407"
       },
       "fieldSources": {
@@ -1760,20 +1761,13 @@ export const canonicalProjectModel = {
         "deliveryYear": 9999,
         "longitude": -80.0497521,
         "latitude": 26.7317695,
-        "summary": "An early two-tower waterfront proposal by Terra and BH Group at 2085 North Flagler, tracked as a watch page across from Currie Park with no public sales program yet.",
+        "summary": "Planning watch across North Flagler Drive from Currie Park. Terra and BH Group's two-tower proposal remains subject to review; sales and timing are unconfirmed. Image: undated concept; current geometry unverified.",
         "floorplans": false,
         "pageState": "Announced / Planning / Watchlist",
         "image": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
         "heroImage": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
         "mobileImage": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
-        "galleryImages": [
-          {
-            "src": "/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
-            "kicker": "Site Watch",
-            "title": "2085 North Flagler",
-            "alt": "Labeled concept aerial of the two-tower proposal at 2085 North Flagler Drive across from Currie Park"
-          }
-        ]
+        "galleryImages": []
       }
     },
     {

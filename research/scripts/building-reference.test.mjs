@@ -14,15 +14,15 @@ const safeProjects = (await readJson("src/generated/projectSchemaSafe.json")).pr
 const rows = parse(await fs.readFile("content/wpb_new_construction_building_database_cleaned.csv", "utf8"), { columns: true });
 const privateReference = /referenceFacts|dated-reference|Sep 21 reference|year unspecified|supplied reference|Brooke supplied a table|\$175M presold|85%\+ sold|16 of 27 floors|\$200M loan/i;
 
-test("November 12 agenda context stays dated without replacing headline facts or schema holds", async () => {
+test("November 12 agenda context and scoped headline facts preserve schema holds", async () => {
   const flagler = copies.find(p => p.slug === "2085-north-flagler");
   const arkona = copies.find(p => p.slug === "201-arkona-court");
   assert.match(flagler.overview, /historical reported concept, not confirmed inventory/);
   assert.match(flagler.overview, /November 12, 2026 PPRC agenda.*SP-26070093.*two proposed 30-story towers with 218 multifamily units and ground-floor commercial/);
   assert.match(flagler.overview, /does not establish an approval, permit, construction or sales launch/);
   assert.match(flagler.overview, /Currie Park Towers identity remains retired and merged/);
-  assert.equal(flagler.quickFacts.find(f => f.label === "Residences").value, "281 reported in proposal; primary plan to confirm");
-  assert.equal(flagler.quickFacts.find(f => f.label === "Floors").value, "31 planned in each tower");
+  assert.equal(flagler.quickFacts.find(f => f.label === "Residences").value, "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed");
+  assert.equal(flagler.quickFacts.find(f => f.label === "Floors").value, "30 stories per proposed tower (Nov 12, 2026 PPRC request)");
   assert.match(arkona.overview, /November 12, 2026 PPRC agenda.*PD-26070124.*rezoning request.*16 multifamily dwelling units and a 2,310-square-foot restaurant/);
   assert.match(arkona.overview, /November agenda states no height and does not reaffirm.*historical June 25 agenda/);
   assert.match(arkona.overview, /does not identify a restaurant floor/);
@@ -40,6 +40,40 @@ test("November 12 agenda context stays dated without replacing headline facts or
     const entity = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []).find(n => n["@id"]?.endsWith("#project"));
     assert.doesNotMatch(JSON.stringify(entity), /218|2310|2,310|SP-26070093|PD-26070124|"(?:numberOfAccommodationUnits|offers|availability|completionDate)"|Development status|Delivery guidance/);
   }
+});
+
+
+test("2085 keeps proposed facts and park-side location qualified across public projections", async () => {
+  const copy = copies.find(p => p.slug === "2085-north-flagler");
+  const project = model.find(p => p.publicSlug === copy.slug);
+  assert.equal(project.residences, "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed");
+  assert.equal(project.facts.stories, "30 stories per proposed tower (Nov 12, 2026 PPRC request)");
+  assert.equal(overrides[copy.slug].residenceCount.schemaSafe, false);
+  assert.match(project.presentation.summary, /across North Flagler Drive from Currie Park/);
+  const currentCopy = JSON.stringify([
+    project.presentation.summary, copy.heroSubheadline, copy.location,
+    copy.locationNarrative, copy.signatureFeatures, copy.showcase.heroBlurb,
+    copy.showcase.neighborhoodHeadline
+  ]);
+  assert.doesNotMatch(currentCopy, /direct(?:ly)? (?:on (?:the )?)?Intracoastal|waterfront proposal/i);
+  assert.match(copy.showcase.heroBlurb, /Undated concept illustration/);
+  assert.match(copy.showcase.heroBlurb, /geometry and site boundaries are unverified/);
+  const safe = safeProjects.find(p => p.identity.slug === copy.slug).safeFields;
+  for (const field of ["residenceCount", "status", "delivery", "address"]) {
+    assert.equal(safe[field], undefined);
+  }
+  const html = await fs.readFile("dist/projects/2085-north-flagler/index.html", "utf8");
+  const visible = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
+  assert.match(visible, /218 proposed in Nov 12, 2026 PPRC request/);
+  assert.match(visible, /30 stories per proposed tower/);
+  assert.match(visible, /Undated concept illustration/);
+  const directory = await fs.readFile("dist/buildings/index.html", "utf8");
+  assert.match(directory, /Planning watch across North Flagler Drive from Currie Park/);
+  const compare = await fs.readFile("dist/compare/index.html", "utf8");
+  const row = [...compare.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)]
+    .find(m => m[1].includes("/projects/2085-north-flagler/"))?.[1];
+  assert.ok(row, "2085 Compare row");
+  assert.match(row, /Planning watcher across from Currie Park/);
 });
 
 test("Compare presentation retains Arkona's cultural-quarter scope and Apogee's unresolved count", async () => {

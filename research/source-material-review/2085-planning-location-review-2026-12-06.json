@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "publicSlug": "2085-north-flagler",
+  "canonicalId": "2085-n-flagler-terra-bh",
+  "preparedAgainst": "3392bdd083ad54f0232579928d814d23ecc79316",
+  "sourceReviewDate": "2026-12-06",
+  "appliedAt": "2026-12-06T03:38:57.669Z",
+  "agenda": {
+    "url": "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2",
+    "documentDate": "2026-11-12",
+    "page": 2,
+    "case": "PB 2041 / SP-26070093",
+    "scope": "Site-plan and special-review request with waiver and variances; no approval or inventory inferred"
+  },
+  "location": {
+    "url": "https://www.hauteresidence.com/news/2085-north-flagler-drive-twin-towers-west-palm-beach/",
+    "publicationDate": "2026-11-26",
+    "guidance": "The site is across North Flagler Drive from Currie Park, with the Intracoastal beyond the park. It is adjacent to the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending) and near Northwood. Exact boundaries and view corridors require current project documents."
+  },
+  "image": {
+    "path": "public/assets/projects/2085-north-flagler/hero/2085-north-flagler-hero-site-aerial-v01.webp",
+    "blob": "563add82db49939e78315fcb29fde532aa62e5bc",
+    "guidance": "Undated concept illustration; current geometry and site boundaries are unverified. It is not a verified rendering of the November 12, 2026 request.",
+    "registryUpdatedAt": "2026-09-03T17:40:25.465Z",
+    "dateCaveat": "Registry timestamp is pipeline metadata, not a verified illustration publication date. Original marketing attribution is not independently authenticated."
+  },
+  "note": "December 6, 2026 scoped review: headline guidance now identifies the dated November 12 PPRC request, PB 2041 / SP-26070093. Older 281/two 31-story figures remain historical June reporting. This does not establish approval, permits, construction, sales or inventory. Location is across North Flagler Drive from Currie Park; private waterfront frontage or access is not established. The retained illustration is undated and its current geometry and site boundaries are unverified. Existing identity, status, price, timing and schema holds remain. Sources: https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2 ; https://www.hauteresidence.com/news/2085-north-flagler-drive-twin-towers-west-palm-beach/",
+  "unresolved": [
+    "Final approved program",
+    "Image provenance, current geometry and legal boundaries",
+    "Private waterfront access and protected views",
+    "Approvals, permits, construction, sales, inventory, pricing, delivery and buyer terms"
+  ],
+  "preserved": [
+    "Public route and identity aliases",
+    "Retired Currie Park Towers identity",
+    "Coordinates",
+    "Schema-safe count/status/delivery/address omissions",
+    "Historical review notes and articles",
+    "Other projects"
+  ]
+}

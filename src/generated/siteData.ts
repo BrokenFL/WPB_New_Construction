@@ -4662,28 +4662,27 @@ export const projectFacts = [
     "name": "2085 North Flagler",
     "area": "North Flagler",
     "projectType": "condo-pipeline",
-    "summary": "An early two-tower waterfront proposal by Terra and BH Group at 2085 North Flagler, tracked as a watch page across from Currie Park with no public sales program yet.",
-    "lastReviewedDate": "2026-09-01",
+    "summary": "Planning watch across North Flagler Drive from Currie Park. Terra and BH Group's two-tower proposal remains subject to review; sales and timing are unconfirmed. Image: undated concept; current geometry unverified.",
+    "lastReviewedDate": "2026-12-06",
     "facts": {
       "projectAddress": "2085 North Flagler Drive, West Palm Beach, FL 33407",
       "salesGalleryAddress": "",
       "mailingAddress": "",
       "planningParcelAddress": "",
       "status": "Announced / Planning",
-      "residences": "281 reported in proposal; primary plan to confirm",
-      "stories": "31 floors each",
+      "residences": "218 proposed in Nov 12, 2026 PPRC request; final program unconfirmed",
+      "stories": "30 stories per proposed tower (Nov 12, 2026 PPRC request)",
       "completion": "Timing not released",
       "pricing": "Not publicly released",
       "team": "Terra; BH Group",
-      "amenities": "Third- and ninth-floor amenity areas, a pool deck, and rooftop amenities have been reported.",
+      "amenities": "Amenity details in earlier reporting describe a historical concept. The November 12 agenda does not confirm the current amenity layout, marina rights or private waterfront access; request current plans and offering documents.",
       "residenceFeatures": [
-        "Two waterfront condominium towers",
-        "Shared podium and amenity concept",
-        "Direct Intracoastal and Currie Park exposures",
-        "Approximately 4,385 square feet of planned retail"
+        "Two proposed towers across North Flagler Drive from Currie Park",
+        "Nov 12, 2026 request: 218 multifamily units and two proposed 30-story towers",
+        "Ground-floor commercial requested; current dimensions unconfirmed"
       ],
       "neighborhoodContext": "Currie Park / North Flagler",
-      "effectiveDate": "2026-09-01"
+      "effectiveDate": "2026-12-06"
     },
     "sources": [
       {
@@ -4694,6 +4693,9 @@ export const projectFacts = [
       },
       {
         "url": "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/2085-north-flagler-drive-twin-towers-west-palm-beach/"
       }
     ]
   },
