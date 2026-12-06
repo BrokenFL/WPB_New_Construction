@@ -1224,7 +1224,7 @@
     "repoProjectId": "berkeley",
     "heroHeadline": "Practical Luxury Near Clear Lake",
     "heroSubheadline": "The Berkeley Palm Beach offers new-construction luxury on the west edge of downtown: 193 two- to five-bedroom residences with large terraces. Review released layouts, then request current pricing before a sales-gallery visit.",
-    "overview": "The Berkeley Palm Beach is an under-construction luxury condominium on the Clear Lake edge of downtown West Palm Beach, with 193 two- to five-bedroom residences, large terraces and a family-focused amenity program. The official project site identifies the residence site as 550 S. Australian Avenue and the separate sales gallery as 500 S. Australian Avenue, Suite 910. Compare the actual layout, terrace depth and view line, then request current residence-specific terms.",
+    "overview": "The Berkeley Palm Beach is an under-construction luxury condominium on the Clear Lake edge of downtown West Palm Beach, with 193 two- to five-bedroom residences, large terraces and a family-focused amenity program. The official project site identifies the residence site as 550 S. Australian Avenue and the separate sales gallery as 500 S. Australian Avenue, Suite 910. Compare the actual layout, terrace depth and view line, then request current residence-specific terms. The project’s November 16, 2026 announcement said construction was underway and anticipated completion in 2029. It did not confirm when closings or move-ins would begin.",
     "quickFacts": [
       {
         "label": "Address",
@@ -1264,7 +1264,7 @@
       },
       {
         "label": "Delivery",
-        "value": "Confirm with sales team"
+        "value": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed"
       },
       {
         "label": "Size Range",
@@ -1285,7 +1285,7 @@
     "localTake": "The Berkeley’s case is everyday utility: large terraces and layouts, Clear Lake orientation, and access to downtown without a direct Intracoastal address. Compare usable interior area, outdoor space, parking, and the actual view from a specific line with other downtown options — then request current pricing and availability with us before the gallery visit.",
     "tradeoffs": [
       "Not direct Intracoastal waterfront.",
-      "Delivery, maintenance, and deposit structure should be verified.",
+      "Confirm residence-specific closing and move-in timing, maintenance and deposits.",
       "Address variants should be handled consistently.",
       "Residence and floor count conflicts appear across sources; use 193 residences and 25 floors."
     ],
@@ -1318,7 +1318,7 @@
       "Residences: 193",
       "Floors: 25",
       "Price Range: $2M to over $10M (official project guidance); request current pricing",
-      "Delivery: Confirm with sales team",
+      "Construction completion: 2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
       "Bedrooms: 2-5"
     ],
     "amenityNarrative": "Amenities include rooftop adult pool, family pool, private cabanas, fitness / yoga, spas, sauna, treatment rooms, private dining, chef kitchen, lounges, rooftop party room, board room, coworking, splash pad, dog run, golf simulator, outdoor theatre / event lawn, UPLIN Health concierge medical care, 24/7 concierge, valet, LIVunLtd lifestyle management, on-demand car service, and package delivery.",
@@ -1327,6 +1327,7 @@
     "buyerComparisonNotes": "Families Buyers prioritizing layout and balcony space Downtown / Clear Lake buyers Buyers who do not require direct waterfront Buyers wanting amenities with practical access Not direct Intracoastal waterfront. Delivery, maintenance, and deposit structure should be verified. Address variants should be handled consistently. Residence and floor count conflicts appear across sources; use 193 residences and 25 floors.",
     "projectTeamNarrative": "Developer: Australian Properties Group; Al Adelson; Sympatico Real Estate Design: Bernardo Fort-Brescia / Arquitectonica; Arquitectonica Interiors; EDSA landscape Sales: Douglas Elliman Development Marketing",
     "sourceNotes": [
+      "December 6, 2026 scoped review: the Berkeley project’s November 16, 2026 B&B Italia partnership announcement states construction is underway and completion is anticipated in 2029. This is a construction target, not proof of completion, a contractual delivery date, first closings or occupancy. Retain the delivery schema hold and existing address, price, unit count and status decisions. Source: https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html",
       "Confidence is high, with human review needed for delivery, fees, deposit structure, and address display preference.",
       "Not direct Intracoastal waterfront.",
       "Delivery, maintenance, and deposit structure should be verified.",
@@ -1343,16 +1344,17 @@
       "https://online.flippingbook.com/view/328083429/22/",
       "https://theberkeleypalmbeach.com/",
       "https://www.theberkeleypalmbeach.com/",
-      "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
+      "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
+      "https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html"
     ],
-    "lastCopyResearchDate": "2026-10-09",
+    "lastCopyResearchDate": "2026-12-06",
     "copyConfidence": "high",
     "pageTemplate": "editorial-showcase",
     "showcase": {
       "template": "editorial-showcase",
       "heroEyebrow": "Downtown",
       "heroBlurb": "Clear Lake Views. Palm Beach Access. West Palm Momentum.",
-      "intro": "The Berkeley in West Palm Beach combines large layouts, terraces, and Clear Lake orientation near downtown. Its appeal is practical access to work, culture, and travel rather than direct Intracoastal frontage.",
+      "intro": "The Berkeley in West Palm Beach combines large layouts, terraces, and Clear Lake orientation near downtown. Its appeal is practical access to work, culture, and travel rather than direct Intracoastal frontage. The project’s November 16, 2026 announcement said construction was underway and anticipated completion in 2029. It did not confirm when closings or move-ins would begin.",
       "heroTags": [
         {
           "label": "Status",

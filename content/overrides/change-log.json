@@ -2,6 +2,25 @@
   "version": 1,
   "entries": [
     {
+      "at": "2026-12-06T14:05:31.087Z",
+      "action": "project-fact-override",
+      "detail": {
+        "projectSlug": "berkeley",
+        "field": "deliveryTiming",
+        "priorOverride": null,
+        "value": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
+        "schemaSafe": false,
+        "sourceUrls": [
+          "https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html"
+        ],
+        "sourcePublishedDate": "2026-11-16",
+        "observedAt": "2026-12-06T14:05:31.087Z",
+        "note": "December 6, 2026 scoped review: the Berkeley project’s November 16, 2026 B&B Italia partnership announcement states construction is underway and completion is anticipated in 2029. This is a construction target, not proof of completion, a contractual delivery date, first closings or occupancy. Retain the delivery schema hold and existing address, price, unit count and status decisions. Source: https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html",
+        "reviewer": "Codex under standing building-fact maintenance authorization",
+        "record": "research/source-material-review/berkeley-construction-timing-review-2026-12-06.json"
+      }
+    },
+    {
       "at": "2026-12-06T03:38:57.669Z",
       "action": "project-fact-override",
       "detail": {

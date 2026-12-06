@@ -351,11 +351,12 @@ export const publicProjectModel = {
       "displayName": "The Berkeley Palm Beach",
       "projectType": "condo-active-sales",
       "status": "Under Construction",
-      "delivery": "Confirm with sales team",
+      "delivery": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
       "residences": "193",
       "price": "$2M to over $10M (official project guidance); request current pricing",
       "reviewedFields": {
         "status": "Under Construction",
+        "delivery": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
         "price": "$2M to over $10M (official project guidance); request current pricing",
         "address": "550 S. Australian Avenue, West Palm Beach, FL 33401 (project website)"
       },
@@ -366,7 +367,7 @@ export const publicProjectModel = {
         "planningParcelAddress": "",
         "canonicalResidenceCount": "193",
         "historicalResidenceCounts": [],
-        "expectedDeliveryCurrent": "Confirm with sales team",
+        "expectedDeliveryCurrent": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
         "priorDeliveryGuidance": [],
         "stories": "25",
         "projectTeam": [
@@ -391,12 +392,12 @@ export const publicProjectModel = {
           "Private elevator vestibule with butler’s pantry"
         ],
         "neighborhoodContext": "Clear Lake / west edge of downtown",
-        "factEffectiveDate": "2026-09-01",
+        "factEffectiveDate": "2026-12-06",
         "lastVerifiedDate": "2026-09-01",
         "sourcePriority": {
           "displayName": "canonical",
           "status": "reviewed_override",
-          "delivery": "approved_fallback",
+          "delivery": "reviewed_override",
           "residences": "canonical",
           "price": "reviewed_override",
           "address": "reviewed_override"
@@ -408,7 +409,8 @@ export const publicProjectModel = {
         "https://www.theberkeleypalmbeach.com/",
         "https://www.theberkeleypalmbeach.com/residences/",
         "https://www.theberkeleypalmbeach.com/amenities/",
-        "https://www.theberkeleypalmbeach.com/wp-content/uploads/2024/09/Berkeley_Broker_ToolKit_0924.pdf"
+        "https://www.theberkeleypalmbeach.com/wp-content/uploads/2024/09/Berkeley_Broker_ToolKit_0924.pdf",
+        "https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html"
       ],
       "lookupAliases": [
         "berkeley",

@@ -134,7 +134,7 @@
         "delivery",
         "address"
       ],
-      "conflictCount": 1,
+      "conflictCount": 0,
       "reviewFields": [
         "deliveryTiming",
         "address"

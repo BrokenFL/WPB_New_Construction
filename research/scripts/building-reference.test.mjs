@@ -587,3 +587,21 @@ test("South Flagler House completion guidance separates construction, occupancy 
   const faq = await readJson("public/data/answer-engine-faq.json");
   assert.match(JSON.stringify(faq), /South Flagler House construction completion in early 2027; occupancy and handover are unconfirmed/);
 });
+
+test("Berkeley publishes its attributed construction target without making a delivery schema claim", async () => {
+  const project = model.find(p => p.publicSlug === "berkeley");
+  const copy = copies.find(p => p.repoProjectId === project.publicSlug);
+  const guidance = "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed";
+  assert.equal(project.delivery, guidance);
+  assert.equal(copy.quickFacts.find(f => f.label === "Delivery").value, guidance);
+  assert.equal(rows.find(r => r.slug === "the-berkeley-west-palm-beach").completion_or_delivery, guidance);
+  assert.equal(overrides.berkeley.deliveryTiming.schemaSafe, false);
+  assert.equal(safeProjects.find(p => p.identity.slug === "berkeley").safeFields.delivery, undefined);
+  const html = await fs.readFile("dist/projects/berkeley/index.html", "utf8");
+  assert.match(html, /2029 anticipated construction completion/);
+  assert.match(html, /closings and move-ins unconfirmed/);
+  const docs = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+  const entity = docs.flatMap(d => d["@graph"] || []).find(n => n["@id"]?.endsWith("#project"));
+  assert.ok(entity);
+  assert.doesNotMatch(JSON.stringify(entity), /2029|Delivery guidance|completionDate|occupancyDate|"offers"|"availability"/);
+});

@@ -3908,7 +3908,7 @@ export const projectFacts = [
       "status": "Under Construction",
       "residences": "193",
       "stories": "25",
-      "completion": "Confirm with sales team",
+      "completion": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
       "pricing": "$2M to over $10M (official project guidance); request current pricing",
       "team": "Australian Properties Group; Al Adelson; Sympatico Real Estate; Bernardo Fort-Brescia / Arquitectonica; Arquitectonica Interiors; EDSA (landscape architecture)",
       "amenities": "Rooftop adult pool, family pool, private cabanas, fitness/yoga, spas, sauna, treatment rooms, private dining, chef’s kitchen, lounges, rooftop party room, board room, coworking, splash pad, dog run, golf simulator, outdoor theatre/event lawn, UPLIN Health concierge medical care.",
@@ -3925,7 +3925,7 @@ export const projectFacts = [
         "Private elevator vestibule with butler’s pantry"
       ],
       "neighborhoodContext": "Clear Lake / west edge of downtown",
-      "effectiveDate": "2026-09-01"
+      "effectiveDate": "2026-12-06"
     },
     "sources": [
       {
@@ -3945,6 +3945,9 @@ export const projectFacts = [
       },
       {
         "url": "https://www.theberkeleypalmbeach.com/wp-content/uploads/2024/09/Berkeley_Broker_ToolKit_0924.pdf"
+      },
+      {
+        "url": "https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html"
       }
     ]
   },

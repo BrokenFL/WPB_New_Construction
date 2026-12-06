@@ -411,7 +411,7 @@
       "construction_team": [],
       "price_display": "$2M to over $10M (reported; request current pricing)",
       "maintenance_display": "",
-      "delivery_display": "",
+      "delivery_display": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
       "size_range_display": "1,780–5,000 sq. ft.",
       "bedroom_range_display": "2–5 bedrooms",
       "parking_summary": "Valet and covered porte-cochère",
@@ -452,7 +452,8 @@
         "https://www.theberkeleypalmbeach.com/",
         "https://www.theberkeleypalmbeach.com/residences/",
         "https://www.theberkeleypalmbeach.com/amenities/",
-        "https://www.theberkeleypalmbeach.com/wp-content/uploads/2024/09/Berkeley_Broker_ToolKit_0924.pdf"
+        "https://www.theberkeleypalmbeach.com/wp-content/uploads/2024/09/Berkeley_Broker_ToolKit_0924.pdf",
+        "https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html"
       ],
       "human_review_required": true,
       "confidence_level": "high",
@@ -466,7 +467,8 @@
       "development_stage": "under_construction",
       "public_address": "601–621 Clearwater Park Road, West Palm Beach, FL 33401",
       "neighborhood": "Clear Lake / west edge of downtown",
-      "sales_gallery_address": "500 S. Australian Ave Suite 910, West Palm Beach, FL 33401"
+      "sales_gallery_address": "500 S. Australian Ave Suite 910, West Palm Beach, FL 33401",
+      "fact_revision_date": "2026-12-06"
     },
     {
       "include_on_site": true,

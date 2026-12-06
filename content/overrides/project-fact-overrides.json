@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:38:57.669Z",
+  "updatedAt": "2026-12-06T14:05:31.087Z",
   "projects": {
     "alba-palm-beach": {
       "address": {
@@ -219,6 +219,15 @@
         "reviewedAt": "2026-10-09T02:03:11.226Z",
         "note": "Supported qualified official-source statement; existing explicit user authorization covers schema correction. Reviewed 2026-10-09. Sources: https://www.theberkeleypalmbeach.com/ ; https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
         "schemaSafe": true
+      },
+      "deliveryTiming": {
+        "value": "2029 anticipated construction completion (Nov 16, 2026 project announcement); closings and move-ins unconfirmed",
+        "source": "manual_review",
+        "preferredFrom": "custom",
+        "reviewedBy": "Codex — Brooke-authorized source review",
+        "reviewedAt": "2026-12-06T14:05:31.087Z",
+        "note": "December 6, 2026 scoped review: the Berkeley project’s November 16, 2026 B&B Italia partnership announcement states construction is underway and completion is anticipated in 2029. This is a construction target, not proof of completion, a contractual delivery date, first closings or occupancy. Retain the delivery schema hold and existing address, price, unit count and status decisions. Source: https://www.prweb.com/releases/the-berkeley-palm-beach-becomes-the-first-luxury-residential-development-in-palm-beach-county-to-offer-premium-furniture-brand-bb-italia-design-302940120.html",
+        "schemaSafe": false
       }
     },
     "alba-reserve": {
