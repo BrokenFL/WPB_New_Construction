@@ -657,3 +657,59 @@ test("Maison offering address, developer and timing stay scoped in buyer entry p
     assert.doesNotMatch(answer, /Maison d(?:&#0?39;|&apos;|'|’| Or| Or).*?(?:late.?2028|4Q.?2028)/i);
   }
 });
+
+test("Alba Reserve resubmittal and Shorecrest marketed range preserve proposal and schema scope", async () => {
+  const alba = model.find(p => p.publicSlug === "alba-reserve");
+  const shore = model.find(p => p.publicSlug === "shorecrest");
+  const albaCopy = copies.find(p => p.repoProjectId === alba.publicSlug);
+  const shoreCopy = copies.find(p => p.repoProjectId === shore.publicSlug);
+  assert.match(alba.residences, /^71 proposed.*Nov 12, 2026.*87.*earlier/);
+  assert.match(alba.facts.stories, /^31 proposed.*Nov 12, 2026/);
+  assert.equal(alba.status, "Reported / Proposed");
+  assert.equal(alba.delivery, "Pipeline watch");
+  assert.equal(alba.presentation.deliveryYear, 0);
+  assert.equal(alba.compareDatabaseId, "");
+  assert.ok(!rows.some(r => /alba-reserve/.test(r.project_id)));
+  assert.equal(overrides[alba.publicSlug].residenceCount.schemaSafe, false);
+  assert.match(albaCopy.overview, /PB 2035.*PD-24120054/);
+  assert.match(albaCopy.overview, /not an approval, permit, sales launch or construction start/);
+  const cardSource = await fs.readFile("src/data/projectCardData.ts", "utf8");
+  const card = cardSource.split("\n").find(line => line.includes('["alba-reserve",'));
+  assert.match(card, /Timing to confirm/);
+  assert.doesNotMatch(card, /2029/);
+  assert.deepEqual(shore.facts.projectTeam.filter(s => /DS Boca/.test(s)), ["DS Boca (landscape architecture)"]);
+  assert.match(shoreCopy.quickFacts.find(f => f.label === "Bedrooms").value, /2–4 marketed.*2–3.*released plans/);
+  const row = rows.find(r => r.project_id === shore.compareDatabaseId);
+  assert.match(row.bedroom_range_display, /2–4 marketed.*2–3.*released plans/);
+  assert.match(row.landscape_architect, /DS Boca/);
+  assert.equal(shore.residences, "98 in Apr 2026 release; 100 in municipal map");
+  assert.equal(shore.facts.projectAddress, "1901 N Flagler Drive, West Palm Beach, FL 33407");
+  assert.equal(shore.delivery, "2027 anticipated completion (Apr 2026 developer target); confirm current schedule");
+  for (const project of [alba, shore]) {
+    const safe = safeProjects.find(p => p.identity.slug === project.publicSlug);
+    assert.equal(safe.safeFields.residenceCount, undefined);
+    assert.equal(safe.safeFields.address, undefined);
+    const html = await fs.readFile("dist" + project.publicRoute + "index.html", "utf8");
+    const graph = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []);
+    const entity = graph.find(n => n["@id"]?.endsWith("#project"));
+    assert.ok(entity);
+    for (const key of ["numberOfAccommodationUnits", "numberOfBedrooms", "landscapeArchitect", "offers", "availability", "address"]) assert.equal(entity[key], undefined);
+    if (project === alba) {
+      assert.equal(safe.safeFields.status, undefined);
+      assert.equal(safe.safeFields.delivery, undefined);
+      assert.match(html, /71 proposed/);
+      assert.match(html, /PD-24120054/);
+    } else {
+      assert.equal(safe.safeFields.status, shore.status);
+      assert.equal(safe.safeFields.delivery, shore.delivery);
+      assert.match(html, /DS Boca \(landscape architecture\)/);
+      assert.match(html, /two- to four-bedroom.*reviewed released plans.*two and three bedrooms/i);
+    }
+  }
+  const { readTsArray } = await import("./article-market-note-utils.mjs");
+  const sourcePlans = readTsArray(await fs.readFile("src/data/floorplanPlanPages.ts", "utf8"), "floorplanPlanPages").filter(p => p.projectId === "shorecrest");
+  const servedPlans = readTsArray(await fs.readFile("src/generated/siteData.ts", "utf8"), "floorplanPlanPages").filter(p => p.projectId === "shorecrest");
+  assert.equal(sourcePlans.length, 4);
+  assert.deepEqual(servedPlans, sourcePlans);
+  assert.ok(servedPlans.every(p => ["2", "3"].includes(p.bedrooms)));
+});

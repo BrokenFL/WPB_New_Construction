@@ -174,7 +174,7 @@ export const canonicalProjectModel = {
       ],
       "compareDatabaseId": "shorecrest-wpb",
       "compareDatabaseSlug": "shorecrest-west-palm-beach",
-      "lastVerifiedDate": "2026-09-01",
+      "lastVerifiedDate": "2026-12-06",
       "aliases": [
         "shorecrest",
         "/projects/shorecrest/",
@@ -223,7 +223,7 @@ export const canonicalProjectModel = {
         "deliveryYear": 0,
         "longitude": -80.05012,
         "latitude": 26.72985,
-        "summary": "Shorecrest is a Related Ross waterfront condominium on North Flagler, with two- and three-bedroom residences, private terraces and a rooftop amenity program. Roger Ferris + Partners designed the architecture and Rottet Studio the interiors. Start with the released layouts, then compare the specific outlook, terrace and service terms with Olara and Ritz-Carlton.",
+        "summary": "Shorecrest is a Related Ross waterfront condominium on North Flagler, with private terraces and a rooftop amenity program. The sponsor markets two- to four-bedroom residences; reviewed released plans cover two and three bedrooms. Confirm any four-bedroom plan and current availability. Roger Ferris + Partners designed the architecture and Rottet Studio the interiors. Start with the released layouts, then compare the specific outlook, terrace and service terms with Olara and Ritz-Carlton.",
         "floorplans": true,
         "pageState": "Active / Sales / Under Construction",
         "image": "/projects/shorecrest/media/user-provided-shorecrest-card.jpg",
@@ -908,7 +908,7 @@ export const canonicalProjectModel = {
       "displayName": "Alba Reserve",
       "status": "Reported / Proposed",
       "delivery": "Pipeline watch",
-      "residences": "87 in municipal proposal; revised count to confirm",
+      "residences": "71 proposed in Nov 12, 2026 PPRC resubmittal; 87 in earlier municipal concept",
       "price": "Not released",
       "address": "4720 N Flagler Drive, West Palm Beach, FL",
       "developmentStage": "reported_proposed_watchlist",
@@ -919,7 +919,7 @@ export const canonicalProjectModel = {
       ],
       "compareDatabaseId": "",
       "compareDatabaseSlug": "",
-      "lastVerifiedDate": "2026-09-01",
+      "lastVerifiedDate": "2026-12-06",
       "aliases": [
         "alba-reserve",
         "/projects/alba-reserve/"
@@ -930,16 +930,18 @@ export const canonicalProjectModel = {
       "confidenceLevel": "low-medium",
       "conflicts": [
         "Potential confusion with 5400 N Flagler / Mandarin Oriental; Agent 2 recommends do not merge.",
-        "31 stories vs earlier 30-story concept references."
+        "31 stories vs earlier 30-story concept references.",
+        "November 12 resubmittal proposes 71 units; earlier municipal proposal/map listed 87. No final program or approval inferred."
       ],
       "schemaBlockedFields": [],
       "gaps": [],
       "sourceUrls": [
         "https://www.blueroadgroup.com/",
-        "https://floridayimby.com/"
+        "https://floridayimby.com/",
+        "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2"
       ],
       "reviewedFields": {
-        "residences": "87 in municipal proposal; revised count to confirm"
+        "residences": "71 proposed in Nov 12, 2026 PPRC resubmittal; 87 in earlier municipal concept"
       },
       "fieldSources": {
         "displayName": "canonical",
@@ -951,10 +953,10 @@ export const canonicalProjectModel = {
       },
       "presentation": {
         "rank": 13,
-        "deliveryYear": 2029,
+        "deliveryYear": 0,
         "longitude": -80.051,
         "latitude": 26.7535,
-        "summary": "A reported/proposed North Flagler watchlist project at 4720 N Flagler Drive, kept separate from Mandarin Oriental unless official sources prove otherwise.",
+        "summary": "Alba Reserve is a North Flagler watchlist proposal. The Nov 12, 2026 City PPRC resubmittal describes 71 units and 31 stories; earlier municipal material listed 87. This is not an approval or sales launch.",
         "floorplans": false,
         "pageState": "Pipeline / Announced / Watchlist",
         "image": "/projects/alba-reserve/media/card.jpg",

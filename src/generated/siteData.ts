@@ -3798,8 +3798,8 @@ export const projectFacts = [
     "name": "Shorecrest",
     "area": "North Flagler",
     "projectType": "condo-active-sales",
-    "summary": "Shorecrest is a Related Ross waterfront condominium on North Flagler, with two- and three-bedroom residences, private terraces and a rooftop amenity program. Roger Ferris + Partners designed the architecture and Rottet Studio the interiors. Start with the released layouts, then compare the specific outlook, terrace and service terms with Olara and Ritz-Carlton.",
-    "lastReviewedDate": "2026-09-01",
+    "summary": "Shorecrest is a Related Ross waterfront condominium on North Flagler, with private terraces and a rooftop amenity program. The sponsor markets two- to four-bedroom residences; reviewed released plans cover two and three bedrooms. Confirm any four-bedroom plan and current availability. Roger Ferris + Partners designed the architecture and Rottet Studio the interiors. Start with the released layouts, then compare the specific outlook, terrace and service terms with Olara and Ritz-Carlton.",
+    "lastReviewedDate": "2026-12-06",
     "facts": {
       "projectAddress": "1901 N Flagler Drive, West Palm Beach, FL 33407",
       "salesGalleryAddress": "616 Hibiscus Street, West Palm Beach, FL 33401",
@@ -3808,17 +3808,17 @@ export const projectFacts = [
       "status": "Under Construction",
       "residences": "98 in Apr 2026 release; 100 in municipal map",
       "stories": "27–28 reported; confirm current plans",
-      "completion": "2027 anticipated completion (Apr 2026 project sponsor target); confirm current schedule",
-      "pricing": "From $3.5M (Apr 2026 project sponsor guidance); request current pricing",
-      "team": "Related Ross; Roger Ferris + Partners; Rottet Studio",
+      "completion": "2027 anticipated completion (Apr 2026 developer target); confirm current schedule",
+      "pricing": "From $3.5M (Apr 2026 developer guidance); request current pricing",
+      "team": "Related Ross; Roger Ferris + Partners; Rottet Studio; DS Boca (landscape architecture)",
       "amenities": "The official amenity program includes a rooftop pool, fitness, yoga and Pilates spaces, spa facilities, a golf simulator, private dining and work spaces. Related Life and concierge services are described separately; confirm which services are included and which are charged individually.",
       "residenceFeatures": [
         "Private terraces",
-        "Reviewed floorplans show 2- and 3-bedroom homes",
+        "The sponsor markets two- to four-bedroom residences; reviewed released plans cover two and three bedrooms. The marketed range does not establish a released four-bedroom plan or current availability.",
         "Modern waterfront layouts"
       ],
       "neighborhoodContext": "North Flagler waterfront",
-      "effectiveDate": "2026-09-01"
+      "effectiveDate": "2026-12-06"
     },
     "sources": [
       {
@@ -4273,23 +4273,25 @@ export const projectFacts = [
     "name": "Alba Reserve",
     "area": "North Flagler",
     "projectType": "condo-pipeline",
-    "summary": "A reported/proposed North Flagler watchlist project at 4720 N Flagler Drive, kept separate from Mandarin Oriental unless official sources prove otherwise.",
-    "lastReviewedDate": "2026-09-01",
+    "summary": "Alba Reserve is a North Flagler watchlist proposal. The Nov 12, 2026 City PPRC resubmittal describes 71 units and 31 stories; earlier municipal material listed 87. This is not an approval or sales launch.",
+    "lastReviewedDate": "2026-12-06",
     "facts": {
       "projectAddress": "4720 N Flagler Drive, West Palm Beach, FL",
       "salesGalleryAddress": "",
       "mailingAddress": "",
       "planningParcelAddress": "",
       "status": "Reported / Proposed",
-      "residences": "87 in municipal proposal; revised count to confirm",
-      "stories": "31",
+      "residences": "71 proposed in Nov 12, 2026 PPRC resubmittal; 87 in earlier municipal concept",
+      "stories": "31 proposed in Nov 12, 2026 PPRC resubmittal",
       "completion": "Pipeline watch",
       "pricing": "Not released",
       "team": "BGI Companies; Blue Road Group; Spina O’Rourke + Partners; Carlos Ott",
       "amenities": "Not verified; watchlist/project proposal stage.",
-      "residenceFeatures": [],
+      "residenceFeatures": [
+        "The City's November 12, 2026 PPRC pre-application agenda, page 2, item 4 (PB 2035 / PD-24120054), describes the applicant's resubmitted rezoning request at 4720 N Flagler Drive as a proposed 71-unit, 31-story multifamily condominium. Earlier municipal material listed 87 units. This is a technical resubmittal, not an approval, permit, sales launch or construction start; it does not establish final or available inventory."
+      ],
       "neighborhoodContext": "North Flagler waterfront",
-      "effectiveDate": "2026-09-01"
+      "effectiveDate": "2026-12-06"
     },
     "sources": [
       {
@@ -4297,6 +4299,9 @@ export const projectFacts = [
       },
       {
         "url": "https://floridayimby.com/"
+      },
+      {
+        "url": "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2"
       }
     ]
   },

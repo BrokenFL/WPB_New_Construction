@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:10:44.643Z",
+  "updatedAt": "2026-12-06T22:37:51.633Z",
   "projects": {
     "alba-palm-beach": {
       "address": {
@@ -232,12 +232,12 @@
     },
     "alba-reserve": {
       "residenceCount": {
-        "value": "87 in municipal proposal; revised count to confirm",
+        "value": "71 proposed in Nov 12, 2026 PPRC resubmittal; 87 in earlier municipal concept",
         "source": "manual_review",
         "preferredFrom": "custom",
-        "reviewedBy": "Codex — Brooke-authorized official-source review",
-        "reviewedAt": "2026-10-09T01:23:53.816Z",
-        "note": "City map lists 87/31 stories/In Review at 4720 N Flagler; older developer material mixes Waldorf and Alba naming. Revised 71/May 2026 denial recommendation appears in secondary/transcript material, not a reviewed final municipal decision. Preserve proposal distinction; no rename or final denial claim. Retrieved 2026-10-09; an undated page or the city bulk-update timestamp is not a project event date. Sources: https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0 ; https://blueroad.us/portfolio-items/waldorf-astoria-residences/",
+        "reviewedBy": "Codex under standing building-fact maintenance authorization",
+        "reviewedAt": "2026-12-06T22:37:51.633Z",
+        "note": "2026-12-06 scoped municipal-source review. The City's November 12, 2026 PPRC pre-application agenda, page 2, item 4 (PB 2035 / PD-24120054), describes the applicant's resubmitted rezoning request at 4720 N Flagler Drive as a proposed 71-unit, 31-story multifamily condominium. Earlier municipal material listed 87 units. This is a technical resubmittal, not an approval, permit, sales launch or construction start; it does not establish final or available inventory. Retain the count schema hold and separate identity from Alba Palm Beach/Mandarin Oriental. Source: https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2",
         "schemaSafe": false
       }
     },

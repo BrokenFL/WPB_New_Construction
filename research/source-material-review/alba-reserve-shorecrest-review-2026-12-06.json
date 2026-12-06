@@ -1,0 +1,49 @@
+{
+  "projects": [
+    "alba-reserve",
+    "shorecrest"
+  ],
+  "observedDate": "2026-12-06",
+  "appliedAt": "2026-12-06T22:37:51.633Z",
+  "sources": [
+    {
+      "url": "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2",
+      "documentDate": "2026-11-12",
+      "sourcePublishedDate": null,
+      "page": 2,
+      "item": 4,
+      "case": "PB 2035 / PD-24120054",
+      "sha256": "a86b854d6b8cd2c891848a20466c513028e06e820666deec67349a3a3f0f77c9",
+      "basis": "Official PDF retrieved directly and text on page 2 verified on December 6, 2026.",
+      "scope": "Applicant technical resubmittal, not an approval or inventory"
+    },
+    {
+      "url": "https://www.shorecrestwpb.com/team",
+      "sourcePublishedDate": null,
+      "checkedDate": "2026-12-06",
+      "claim": "The sponsor team page credits DS Boca (Design Studio Boca) as landscape architect."
+    },
+    {
+      "url": "https://www.shorecrestwpb.com/residences",
+      "sourcePublishedDate": null,
+      "checkedDate": "2026-12-06",
+      "claim": "The sponsor markets two- to four-bedroom residences; reviewed released plans cover two and three bedrooms. The marketed range does not establish a released four-bedroom plan or current availability."
+    }
+  ],
+  "findings": [
+    "The City's November 12, 2026 PPRC pre-application agenda, page 2, item 4 (PB 2035 / PD-24120054), describes the applicant's resubmitted rezoning request at 4720 N Flagler Drive as a proposed 71-unit, 31-story multifamily condominium. Earlier municipal material listed 87 units. This is a technical resubmittal, not an approval, permit, sales launch or construction start; it does not establish final or available inventory.",
+    "The sponsor markets two- to four-bedroom residences; reviewed released plans cover two and three bedrooms. The marketed range does not establish a released four-bedroom plan or current availability.",
+    "The sponsor team page credits DS Boca (Design Studio Boca) as landscape architect."
+  ],
+  "preserved": [
+    "Alba Reserve proposal status, historical 87, identities and no Compare row",
+    "All schema permissions; no new numeric count or bedroom/landscape fields",
+    "Shorecrest 98/100, 1865/1901, gallery, dated 2027 target and schedule holds",
+    "Released plans, dimensions, prices, unit-specific fees, completed Alba Palm Beach and all other projects",
+    "Historical articles; infrastructure and schedules"
+  ],
+  "unresolved": [
+    "Final Alba Reserve program, municipal outcome, sales/construction and timing",
+    "Shorecrest current four-bedroom plans/availability, offering count, addresses, residence-specific closing and fees"
+  ]
+}

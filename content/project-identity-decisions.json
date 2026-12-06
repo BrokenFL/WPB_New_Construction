@@ -31,6 +31,7 @@
     {
       "canonicalId": "shorecrest",
       "publicSlug": "shorecrest",
+      "lastVerifiedDate": "2026-12-06",
       "corridorKey": "north-flagler",
       "publicationState": "published",
       "sourceCatalogIds": ["shorecrest"],
@@ -134,6 +135,7 @@
     {
       "canonicalId": "alba-reserve",
       "publicSlug": "alba-reserve",
+      "lastVerifiedDate": "2026-12-06",
       "corridorKey": "north-flagler",
       "publicationState": "published",
       "sourceCatalogIds": ["alba-reserve"]

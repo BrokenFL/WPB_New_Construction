@@ -218,7 +218,7 @@
         "Rottet Studio"
       ],
       "landscape_architect": [
-        "Design Studio Boca"
+        "DS Boca"
       ],
       "brand_partner": [],
       "sales_team": [
@@ -229,7 +229,7 @@
       "maintenance_display": "Request current association budget",
       "delivery_display": "Request current delivery guidance",
       "size_range_display": "2,015–2,835 interior sq. ft.",
-      "bedroom_range_display": "2–3 bedrooms",
+      "bedroom_range_display": "2–4 marketed; 2–3 in reviewed released plans; confirm current availability",
       "parking_summary": "Municipal/planning reporting references a five-story podium with 204 parking spaces; consumer-facing parking details need verification",
       "ev_summary": "",
       "storage_summary": "Tenant climate-controlled storage",
@@ -238,7 +238,7 @@
       "service_summary": "Concierge and resident services are marketed; verify included services and separate charges in the current offering.",
       "residence_features": [
         "Private terraces",
-        "Reviewed floorplans show 2- and 3-bedroom homes",
+        "The sponsor markets two- to four-bedroom residences; reviewed released plans cover two and three bedrooms. The marketed range does not establish a released four-bedroom plan or current availability.",
         "Modern waterfront layouts"
       ],
       "best_for": [
@@ -298,7 +298,8 @@
           "The former official /floorplans URL returned 404 during this review. Existing approved local layout references remain available; no new plan is approved or altered.",
           "HOA budget, deposits, parking allocation, pet/rental restrictions and optional service charges require the current offering documents."
         ]
-      }
+      },
+      "fact_revision_date": "2026-12-06"
     },
     {
       "include_on_site": true,
@@ -1056,10 +1057,10 @@
     {
       "include_on_site": true,
       "city": "West Palm Beach",
-      "municipal_or_legal_note": "Do not merge with Mandarin Oriental / 5400 N Flagler unless official sources prove a merger. Treat as separate reported/proposed watchlist project.",
-      "public_residence_count": 87,
+      "municipal_or_legal_note": "Do not merge with Mandarin Oriental / 5400 N Flagler unless official sources prove a merger. Treat as separate reported/proposed watchlist project. The City's November 12, 2026 PPRC pre-application agenda, page 2, item 4 (PB 2035 / PD-24120054), describes the applicant's resubmitted rezoning request at 4720 N Flagler Drive as a proposed 71-unit, 31-story multifamily condominium. Earlier municipal material listed 87 units. This is a technical resubmittal, not an approval, permit, sales launch or construction start; it does not establish final or available inventory. The retained municipal_residence_count of 87 is historical map/proposal context, not the current resubmittal or an approved total.",
+      "public_residence_count": "71 proposed in Nov 12, 2026 PPRC resubmittal; 87 in earlier municipal concept",
       "municipal_residence_count": 87,
-      "floor_count_display": 31,
+      "floor_count_display": "31 proposed in Nov 12, 2026 PPRC resubmittal",
       "municipal_floor_count": null,
       "tower_count": 1,
       "developer": [
@@ -1088,7 +1089,9 @@
       "pet_summary": "",
       "amenity_summary": "Not verified; watchlist/project proposal stage.",
       "service_summary": "Not verified.",
-      "residence_features": [],
+      "residence_features": [
+        "The City's November 12, 2026 PPRC pre-application agenda, page 2, item 4 (PB 2035 / PD-24120054), describes the applicant's resubmitted rezoning request at 4720 N Flagler Drive as a proposed 71-unit, 31-story multifamily condominium. Earlier municipal material listed 87 units. This is a technical resubmittal, not an approval, permit, sales launch or construction start; it does not establish final or available inventory."
+      ],
       "best_for": [
         "Pipeline tracking",
         "North Flagler development watchers",
@@ -1101,11 +1104,13 @@
       ],
       "key_conflicts": [
         "Potential confusion with 5400 N Flagler / Mandarin Oriental; Agent 2 recommends do not merge.",
-        "31 stories vs earlier 30-story concept references."
+        "31 stories vs earlier 30-story concept references.",
+        "November 12 resubmittal proposes 71 units; earlier municipal proposal/map listed 87. No final program or approval inferred."
       ],
       "source_urls": [
         "https://www.blueroadgroup.com/",
-        "https://floridayimby.com/"
+        "https://floridayimby.com/",
+        "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2026-pprc-agendas/pprc-pre-app-agenda-november-12-2026.pdf#page=2"
       ],
       "human_review_required": true,
       "confidence_level": "low-medium",
@@ -1118,7 +1123,8 @@
       "status_badge": "Reported / Proposed",
       "development_stage": "reported_proposed_watchlist",
       "public_address": "4720 N Flagler Drive, West Palm Beach, FL",
-      "neighborhood": "North Flagler waterfront"
+      "neighborhood": "North Flagler waterfront",
+      "fact_revision_date": "2026-12-06"
     },
     {
       "include_on_site": true,

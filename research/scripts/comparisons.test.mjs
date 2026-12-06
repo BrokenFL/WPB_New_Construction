@@ -66,7 +66,7 @@ test('restricted developer destinations retain cited provenance without forbidde
  for(const key of ['flagler','trio']){
   const html=renderComparison(key);
   assert.doesNotMatch(html,/href="https?:\/\/(?:www\.)?(?:shorecrestwpb|relatedross|southflaglerhouse)\.com/);
-  assert.match(html,/<cite>Shorecrest: two- and three-bedroom residences<\/cite>/);
+  assert.match(html,/<cite>Shorecrest: sponsor-marketed two- to four-bedroom residences<\/cite>/);
   const citations=comparisonSchema(key)['@graph'].find(n=>n['@type']==='WebPage').citation;
   assert.ok(citations.includes('https://www.shorecrestwpb.com/residences'));
   assert.ok(html.includes('href="/projects/shorecrest/"'));
