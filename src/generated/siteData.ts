@@ -4596,7 +4596,7 @@ export const projectFacts = [
     "name": "Apogee Residences",
     "area": "North Flagler",
     "projectType": "condo-pipeline",
-    "summary": "A waterfront proposal at 4906 North Flagler Drive: 39 residences in the prior review versus 46 in the City map. The final offering program remains unresolved; sales and timing remain unreleased.",
+    "summary": "Apogee at 4906 North Flagler Drive has a City-approved 2025 planning program of 39 units. The earlier application and divergent City map show 46; sales and timing remain unconfirmed.",
     "lastReviewedDate": "2026-09-01",
     "facts": {
       "projectAddress": "4906 North Flagler Drive, West Palm Beach, FL 33407",
@@ -4604,7 +4604,7 @@ export const projectFacts = [
       "mailingAddress": "",
       "planningParcelAddress": "",
       "status": "Approved / Announced",
-      "residences": "39 in prior review; 46 in municipal map",
+      "residences": "39 units in City-approved 2025 planning program; final offering unconfirmed",
       "stories": "21 stories / 235 ft in Sep 29, 2025 city agenda; current plan to confirm",
       "completion": "Timing not released",
       "pricing": "Not publicly released",
@@ -4616,9 +4616,21 @@ export const projectFacts = [
         "Private elevator access reported in earlier planning coverage; verify current plans"
       ],
       "neighborhoodContext": "North End / North Flagler",
-      "effectiveDate": "2026-10-10"
+      "effectiveDate": "2026-12-07"
     },
     "sources": [
+      {
+        "url": "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=17"
+      },
+      {
+        "url": "https://www.wpb.org/files/assets/city/v/2/development-services/documents/developer-outreach/developers-outreach-12-9-25-remediated.pdf#page=35"
+      },
+      {
+        "url": "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/pprc-2022-2023-agendas/2023-pprc-agendas/20230713-pprc-agenda.pdf#page=2"
+      },
+      {
+        "url": "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
+      },
       {
         "url": "https://ulustudio.com/apogee/"
       },

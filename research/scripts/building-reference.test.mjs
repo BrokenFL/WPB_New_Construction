@@ -76,17 +76,19 @@ test("2085 keeps proposed facts and park-side location qualified across public p
   assert.match(row, /Planning watcher across from Currie Park/);
 });
 
-test("Compare presentation retains Arkona's cultural-quarter scope and Apogee's unresolved count", async () => {
+test("Compare presentation retains Arkona's cultural-quarter scope and Apogee's approved planning count", async () => {
   const apogee = model.find(p => p.publicSlug === "apogee-residences-wpb");
-  assert.match(apogee.presentation.summary, /39 residences in the prior review versus 46 in the City map/);
-  assert.match(apogee.presentation.summary, /final offering program remains unresolved/);
-  assert.equal(overrides[apogee.publicSlug].residenceCount.value, "39 in prior review; 46 in municipal map");
+  assert.match(apogee.presentation.summary, /City-approved 2025 planning program of 39 units/);
+  assert.match(apogee.presentation.summary, /earlier application and divergent City map show 46/);
+  assert.equal(overrides[apogee.publicSlug].residenceCount.value, "39 units in City-approved 2025 planning program; final offering unconfirmed");
   assert.equal(overrides[apogee.publicSlug].residenceCount.schemaSafe, false);
+  assert.match(overrides[apogee.publicSlug].residenceCount.note, /Ordinance 5125-25 and Resolution 51-25/);
+  assert.ok((await fs.readFile("src/main.ts", "utf8")).includes('if (projectId === "apogee-residences-wpb") return value;'));
   const compare = await fs.readFile("dist/compare/index.html", "utf8");
   const row = slug => [...compare.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].find(m => m[1].includes(`/projects/${slug}/`))?.[1];
   assert.match(row("201-arkona-court"), /Cultural-quarter planning watcher/);
   assert.doesNotMatch(row("201-arkona-court"), /Waterfront buyer/);
-  assert.match(row(apogee.publicSlug), /39 residences in the prior review versus 46 in the City map/);
+  assert.match(row(apogee.publicSlug), /City-approved 2025 planning program of 39 units/);
   for (const slug of ["201-arkona-court", apogee.publicSlug]) {
     const safe = safeProjects.find(p => p.identity.slug === slug).safeFields;
     assert.equal(safe.residenceCount, undefined);

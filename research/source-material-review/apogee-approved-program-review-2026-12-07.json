@@ -1,0 +1,30 @@
+{
+  "projectSlug": "apogee-residences-wpb",
+  "reviewedAt": "2026-12-07T22:08:56.668Z",
+  "approvedProgram": {
+    "units": 39,
+    "approvedDate": "2025-03-31",
+    "ordinance": "5125-25",
+    "resolution": "51-25",
+    "cityPassFail": "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=17",
+    "cityRetrospective": "https://www.wpb.org/files/assets/city/v/2/development-services/documents/developer-outreach/developers-outreach-12-9-25-remediated.pdf#page=35"
+  },
+  "earlierApplication": {
+    "units": 46,
+    "date": "2023-07-13",
+    "source": "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/pprc-2022-2023-agendas/2023-pprc-agendas/20230713-pprc-agenda.pdf#page=2"
+  },
+  "divergentMap": {
+    "units": 46,
+    "source": "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
+  },
+  "scope": "The City approved the Apogee rezoning and development regulations on March 31, 2025 (Ordinance 5125-25 and Resolution 51-25). The item describes 39 units, as does the City’s December 9, 2025 developer-outreach deck. The July 13, 2023 application described 46 units, which also appear in a divergent City map record. The 39-unit planning approval is not a marketed count, inventory, a building permit, or a construction start.",
+  "held": [
+    "Demolition permit issuance (not independently verified)",
+    "Tower permit and construction",
+    "Final offering count and inventory",
+    "Pricing and timing",
+    "Architect attribution and current height"
+  ],
+  "schemaSafe": false
+}

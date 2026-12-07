@@ -1609,8 +1609,8 @@
     {
       "include_on_site": true,
       "city": "West Palm Beach",
-      "municipal_or_legal_note": "Apogee is a North Flagler waterfront planning watch at 4906 North Flagler Drive. The city map lists 46 units, against 39 in the prior review. A September 29, 2025 city agenda describes 21 stories and 235 feet; that dated context does not establish today’s final design. Architect attribution remains unresolved between prior Sieger Suarez reporting and ULU’s Arquitectonica schematic credits.",
-      "public_residence_count": 39,
+      "municipal_or_legal_note": "Apogee is a North Flagler waterfront planning watch at 4906 North Flagler Drive. The City approved the Apogee rezoning and development regulations on March 31, 2025 (Ordinance 5125-25 and Resolution 51-25). The item describes 39 units, as does the City’s December 9, 2025 developer-outreach deck. The July 13, 2023 application described 46 units, which also appear in a divergent City map record. The 39-unit planning approval is not a marketed count, inventory, a building permit, or a construction start. A September 29, 2025 City agenda describes 21 stories and 235 feet; that dated context does not establish today’s final design. Architect attribution remains unresolved between prior Sieger Suarez reporting and ULU’s Arquitectonica schematic credits.",
+      "public_residence_count": "39 units in City-approved 2025 planning program; final offering unconfirmed",
       "municipal_residence_count": null,
       "floor_count_display": "21 stories / 235 ft in Sep 29, 2025 city agenda; current plan to confirm",
       "municipal_floor_count": null,
@@ -1650,9 +1650,13 @@
         "Public sales, pricing, delivery, floor plans, fees, policies, and the complete amenity program have not been released"
       ],
       "key_conflicts": [
-        "Prior review names Sieger Suarez and 39 units; ULU’s undated schematic credits name Arquitectonica, and the city map lists 46 units. September 29, 2025 municipal height context is not proof of the current final plan."
+        "The July 2023 application and divergent City map show 46 units; the March 2025 approval and December 2025 City deck describe 39. Current design, architect and final offering remain unconfirmed."
       ],
       "source_urls": [
+        "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=17",
+        "https://www.wpb.org/files/assets/city/v/2/development-services/documents/developer-outreach/developers-outreach-12-9-25-remediated.pdf#page=35",
+        "https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/pprc-2022-2023-agendas/2023-pprc-agendas/20230713-pprc-agenda.pdf#page=2",
+        "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
         "https://ulustudio.com/apogee/",
         "https://www.wpb.org/files/assets/city/v/2/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-09-sep-pfa/pf-city-commission-agenda_9_29_25.pdf",
         "https://www.oftmw.com/firm/related-group/",
@@ -1660,7 +1664,7 @@
       ],
       "human_review_required": true,
       "confidence_level": "high",
-      "import_recommendation": "Publish as a North Flagler watch page while retaining the prior plan conflict and excluding residence count from schema until Brooke resolves it.",
+      "import_recommendation": "Preserve public watch status and qualified approved planning count; omit numerical residence count from schema.",
       "project_id": "apogee-residences-wpb",
       "slug": "apogee-residences-wpb",
       "display_name": "Apogee Residences",
@@ -1671,7 +1675,7 @@
       "public_address": "4906 North Flagler Drive, West Palm Beach, FL 33407",
       "neighborhood": "North End / North Flagler",
       "missing_or_unconfirmed": "Sales launch, pricing, delivery, floor plans, maintenance, final amenity program, and offering documents",
-      "fact_revision_date": "2026-10-10"
+      "fact_revision_date": "2026-12-07"
     },
     {
       "include_on_site": true,
