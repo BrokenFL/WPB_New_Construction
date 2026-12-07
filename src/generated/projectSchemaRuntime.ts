@@ -170,7 +170,7 @@ export const generatedProjectSchemaFacts = [
       "route": "/projects/edgeworth/",
       "url": "https://www.wpbnewconstruction.com/projects/edgeworth/",
       "corridor": "South Flagler",
-      "status": "Priority List Open / Preconstruction",
+      "status": "Preconstruction sales by private appointment (per sponsor)",
       "residenceCount": "184 marketed residences"
     }
   },

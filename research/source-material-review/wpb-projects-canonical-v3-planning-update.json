@@ -888,27 +888,31 @@
         "Buyers tracking Related Ross projects"
       ],
       "tradeoffs": [
-        "Announced-stage data only",
+        "Sponsor markets preconstruction residences by private appointment; construction commencement not verified.",
         "Pricing, delivery, floorplans, amenity details, and municipal approvals remain unverified"
       ],
       "key_conflicts": [
-        "Keep one combined Edgeworth project record; do not split into north/south towers unless official marketing does."
+        "Keep one combined Edgeworth project record; do not split into north/south towers unless official marketing does.",
+        "Sponsor sources differ on counts (168, 182, 184) and targets (2029, 2030); no reconciled total or delivery commitment."
       ],
       "source_urls": [
-        "https://www.relatedross.com/"
+        "https://www.relatedross.com/",
+        "https://www.edgeworthwpb.com/",
+        "https://www.relatedross.com/our-company/properties/edgeworth"
       ],
       "human_review_required": true,
       "confidence_level": "medium",
-      "import_recommendation": "Import as a pipeline page, one combined project; monitor official launch materials.",
+      "import_recommendation": "One combined preconstruction sales profile. Confirm appointments and residence terms; do not infer construction or delivery.",
       "project_id": "edgeworth",
       "slug": "edgeworth",
       "display_name": "Edgeworth",
-      "site_group": "pipeline_watchlist",
-      "page_type": "pipeline_building_page",
-      "status_badge": "Announced / Pipeline",
-      "development_stage": "announced_pipeline",
+      "site_group": "active_under_construction",
+      "page_type": "main_building_page_with_caveat",
+      "status_badge": "Preconstruction sales by private appointment (per sponsor)",
+      "development_stage": "pre_construction_sales",
       "public_address": "1155 S Flagler Drive, West Palm Beach, FL",
-      "neighborhood": "South Flagler waterfront"
+      "neighborhood": "South Flagler waterfront",
+      "sales_gallery_address": "616 Hibiscus St, West Palm Beach, FL 33401"
     },
     {
       "include_on_site": true,

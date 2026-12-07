@@ -778,20 +778,20 @@ export const publicProjectModel = {
       "corridorKey": "south-flagler",
       "corridor": "South Flagler",
       "displayName": "Edgeworth",
-      "projectType": "condo-pipeline",
-      "status": "Priority List Open / Preconstruction",
+      "projectType": "condo-active-sales",
+      "status": "Preconstruction sales by private appointment (per sponsor)",
       "delivery": "Request current delivery guidance",
       "residences": "184 marketed residences",
       "price": "From $5.5M (official project guidance); request current pricing",
       "reviewedFields": {
-        "status": "Priority List Open / Preconstruction",
+        "status": "Preconstruction sales by private appointment (per sponsor)",
         "delivery": "Request current delivery guidance",
         "residences": "184 marketed residences",
         "price": "From $5.5M (official project guidance); request current pricing"
       },
       "facts": {
         "projectAddress": "1155 S Flagler Drive, West Palm Beach, FL",
-        "salesGalleryAddress": "",
+        "salesGalleryAddress": "616 Hibiscus St, West Palm Beach, FL 33401",
         "mailingAddress": "",
         "planningParcelAddress": "",
         "canonicalResidenceCount": "184 marketed residences",
@@ -822,7 +822,9 @@ export const publicProjectModel = {
         }
       },
       "sourceUrls": [
-        "https://www.relatedross.com/"
+        "https://www.relatedross.com/",
+        "https://www.edgeworthwpb.com/",
+        "https://www.relatedross.com/our-company/properties/edgeworth"
       ],
       "lookupAliases": [
         "edgeworth",
@@ -837,9 +839,9 @@ export const publicProjectModel = {
         "deliveryYear": 2029,
         "longitude": -80.0514,
         "latitude": 26.6992,
-        "summary": "A combined South Flagler pipeline project at 1155 S Flagler Drive, tracked as one Edgeworth entry until official materials require a tower split.",
+        "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment. Its separately listed sales gallery is at 616 Hibiscus Street. Confirm residence-specific terms and timing.",
         "floorplans": false,
-        "pageState": "Pipeline / Announced / Watchlist",
+        "pageState": "Active / Pre-Construction Sales",
         "image": "/projects/edgeworth-north/media/card.webp",
         "heroImage": "",
         "mobileImage": "",

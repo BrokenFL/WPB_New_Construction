@@ -118,12 +118,12 @@
     },
     "edgeworth": {
       "status": {
-        "value": "Priority List Open / Preconstruction",
+        "value": "Preconstruction sales by private appointment (per sponsor)",
         "source": "manual_review",
         "preferredFrom": "custom",
         "reviewedBy": "Codex — Brooke-authorized full schema review",
-        "reviewedAt": "2026-10-09T02:03:11.226Z",
-        "note": "Supported qualified official-source statement; existing explicit user authorization covers schema correction. Reviewed 2026-10-09. Sources: https://www.edgeworthwpb.com/",
+        "reviewedAt": "2026-12-07T14:00:00Z",
+        "note": "The project website advertises private appointments and Related Ross lists For Sale. Sales marketing does not establish unit availability, project approvals or construction commencement. The sponsor separately lists the gallery at 616 Hibiscus St, West Palm Beach, FL 33401. Delivery and residence-count conflicts remain unresolved. Sources: https://www.edgeworthwpb.com/ ; https://www.relatedross.com/our-company/properties/edgeworth",
         "schemaSafe": true
       },
       "residenceCount": {

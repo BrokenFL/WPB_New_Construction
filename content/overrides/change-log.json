@@ -2,6 +2,33 @@
   "version": 1,
   "entries": [
     {
+      "at": "2026-12-07T14:00:00Z",
+      "action": "project-fact-override",
+      "detail": {
+        "projectSlug": "edgeworth",
+        "field": "status",
+        "priorOverride": {
+          "value": "Priority List Open / Preconstruction",
+          "source": "manual_review",
+          "preferredFrom": "custom",
+          "reviewedBy": "Codex — Brooke-authorized full schema review",
+          "reviewedAt": "2026-10-09T02:03:11.226Z",
+          "note": "Supported qualified official-source statement; existing explicit user authorization covers schema correction. Reviewed 2026-10-09. Sources: https://www.edgeworthwpb.com/",
+          "schemaSafe": true
+        },
+        "value": "Preconstruction sales by private appointment (per sponsor)",
+        "schemaSafe": true,
+        "observedDate": "2026-12-07",
+        "sourcePublishedDate": null,
+        "sourceUrls": [
+          "https://www.edgeworthwpb.com/",
+          "https://www.relatedross.com/our-company/properties/edgeworth"
+        ],
+        "note": "The project website advertises private appointments and Related Ross lists For Sale. Sales marketing does not establish unit availability, project approvals or construction commencement. The sponsor separately lists the gallery at 616 Hibiscus St, West Palm Beach, FL 33401. Delivery and residence-count conflicts remain unresolved.",
+        "record": "research/source-material-review/edgeworth-sales-gallery-review-2026-12-07.json"
+      }
+    },
+    {
       "at": "2026-12-06T22:37:51.633Z",
       "action": "project-fact-override",
       "detail": {

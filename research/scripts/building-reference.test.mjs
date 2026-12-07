@@ -298,7 +298,7 @@ test("official Edgeworth facts replace stale data and table-only mutable fields 
   const p = slug => model.find(p => p.publicSlug === slug);
   assert.equal(p("edgeworth").residences, "184 marketed residences");
   assert.match(p("edgeworth").price, /From \$5\.5M/);
-  assert.equal(p("edgeworth").status, "Priority List Open / Preconstruction");
+  assert.equal(p("edgeworth").status, "Preconstruction sales by private appointment (per sponsor)");
   const points = rows.find(r => r.project_id === "edgeworth-wpb").strongest_compare_points;
   assert.match(points, /184 marketed residences/);
   assert.doesNotMatch(points, /168|one.to.five|\$2\.5M|\$35\.5M/i);
@@ -712,4 +712,19 @@ test("Alba Reserve resubmittal and Shorecrest marketed range preserve proposal a
   assert.equal(sourcePlans.length, 4);
   assert.deepEqual(servedPlans, sourcePlans);
   assert.ok(servedPlans.every(p => ["2", "3"].includes(p.bedrooms)));
+});
+
+test("Edgeworth separates its sales gallery from the project and preserves schema holds", async () => {
+  const project = model.find(p => p.publicSlug === "edgeworth");
+  assert.equal(project.projectType, "condo-active-sales");
+  assert.equal(project.facts.projectAddress, "1155 S Flagler Drive, West Palm Beach, FL");
+  assert.equal(project.facts.salesGalleryAddress, "616 Hibiscus St, West Palm Beach, FL 33401");
+  assert.equal(project.delivery, "Request current delivery guidance");
+  const html = await fs.readFile("dist/projects/edgeworth/index.html", "utf8");
+  assert.match(html, /616 Hibiscus St/);
+  const entity = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []).find(n => n["@id"]?.endsWith("#project"));
+  assert.ok(entity);
+  const schema = JSON.stringify(entity);
+  assert.match(schema, /Preconstruction sales by private appointment \(per sponsor\)/);
+  assert.doesNotMatch(schema, /616 Hibiscus|numberOfAccommodationUnits|"offers"|"availability"|completionDate|Delivery guidance/);
 });

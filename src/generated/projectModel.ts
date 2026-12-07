@@ -693,14 +693,14 @@ export const canonicalProjectModel = {
       "corridor": "South Flagler",
       "publicationState": "published",
       "displayName": "Edgeworth",
-      "status": "Priority List Open / Preconstruction",
+      "status": "Preconstruction sales by private appointment (per sponsor)",
       "delivery": "Request current delivery guidance",
       "residences": "184 marketed residences",
       "price": "From $5.5M (official project guidance); request current pricing",
       "address": "1155 S Flagler Drive, West Palm Beach, FL",
-      "developmentStage": "announced_pipeline",
-      "pageType": "pipeline_building_page",
-      "siteGroup": "pipeline_watchlist",
+      "developmentStage": "pre_construction_sales",
+      "pageType": "main_building_page_with_caveat",
+      "siteGroup": "active_under_construction",
       "sourceCatalogIds": [
         "edgeworth-north",
         "edgeworth-south"
@@ -724,15 +724,18 @@ export const canonicalProjectModel = {
       "humanReviewRequired": true,
       "confidenceLevel": "medium",
       "conflicts": [
-        "Keep one combined Edgeworth project record; do not split into north/south towers unless official marketing does."
+        "Keep one combined Edgeworth project record; do not split into north/south towers unless official marketing does.",
+        "Sponsor sources differ on counts (168, 182, 184) and targets (2029, 2030); no reconciled total or delivery commitment."
       ],
       "schemaBlockedFields": [],
       "gaps": [],
       "sourceUrls": [
-        "https://www.relatedross.com/"
+        "https://www.relatedross.com/",
+        "https://www.edgeworthwpb.com/",
+        "https://www.relatedross.com/our-company/properties/edgeworth"
       ],
       "reviewedFields": {
-        "status": "Priority List Open / Preconstruction",
+        "status": "Preconstruction sales by private appointment (per sponsor)",
         "delivery": "Request current delivery guidance",
         "residences": "184 marketed residences",
         "price": "From $5.5M (official project guidance); request current pricing"
@@ -750,9 +753,9 @@ export const canonicalProjectModel = {
         "deliveryYear": 2029,
         "longitude": -80.0514,
         "latitude": 26.6992,
-        "summary": "A combined South Flagler pipeline project at 1155 S Flagler Drive, tracked as one Edgeworth entry until official materials require a tower split.",
+        "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment. Its separately listed sales gallery is at 616 Hibiscus Street. Confirm residence-specific terms and timing.",
         "floorplans": false,
-        "pageState": "Pipeline / Announced / Watchlist",
+        "pageState": "Active / Pre-Construction Sales",
         "image": "/projects/edgeworth-north/media/card.webp",
         "heroImage": "",
         "mobileImage": "",

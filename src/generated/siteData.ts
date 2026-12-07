@@ -4166,15 +4166,15 @@ export const projectFacts = [
     "projectId": "edgeworth",
     "name": "Edgeworth",
     "area": "South Flagler",
-    "projectType": "condo-pipeline",
-    "summary": "A combined South Flagler pipeline project at 1155 S Flagler Drive, tracked as one Edgeworth entry until official materials require a tower split.",
+    "projectType": "condo-active-sales",
+    "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment. Its separately listed sales gallery is at 616 Hibiscus Street. Confirm residence-specific terms and timing.",
     "lastReviewedDate": "2026-09-01",
     "facts": {
       "projectAddress": "1155 S Flagler Drive, West Palm Beach, FL",
-      "salesGalleryAddress": "",
+      "salesGalleryAddress": "616 Hibiscus St, West Palm Beach, FL 33401",
       "mailingAddress": "",
       "planningParcelAddress": "",
-      "status": "Priority List Open / Preconstruction",
+      "status": "Preconstruction sales by private appointment (per sponsor)",
       "residences": "184 marketed residences",
       "stories": "28",
       "completion": "Request current delivery guidance",
@@ -4191,6 +4191,12 @@ export const projectFacts = [
     "sources": [
       {
         "url": "https://www.relatedross.com/"
+      },
+      {
+        "url": "https://www.edgeworthwpb.com/"
+      },
+      {
+        "url": "https://www.relatedross.com/our-company/properties/edgeworth"
       }
     ]
   },
