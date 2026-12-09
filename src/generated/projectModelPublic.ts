@@ -780,13 +780,13 @@ export const publicProjectModel = {
       "displayName": "Edgeworth",
       "projectType": "condo-active-sales",
       "status": "Preconstruction sales by private appointment (per sponsor)",
-      "delivery": "Request current delivery guidance",
-      "residences": "184 marketed residences",
+      "delivery": "2030 sponsor completion target; closing and move-in dates unconfirmed",
+      "residences": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
       "price": "From $5.5M (official project guidance); request current pricing",
       "reviewedFields": {
         "status": "Preconstruction sales by private appointment (per sponsor)",
-        "delivery": "Request current delivery guidance",
-        "residences": "184 marketed residences",
+        "delivery": "2030 sponsor completion target; closing and move-in dates unconfirmed",
+        "residences": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
         "price": "From $5.5M (official project guidance); request current pricing"
       },
       "facts": {
@@ -794,15 +794,16 @@ export const publicProjectModel = {
         "salesGalleryAddress": "616 Hibiscus St, West Palm Beach, FL 33401",
         "mailingAddress": "",
         "planningParcelAddress": "",
-        "canonicalResidenceCount": "184 marketed residences",
+        "canonicalResidenceCount": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
         "historicalResidenceCounts": [],
-        "expectedDeliveryCurrent": "Request current delivery guidance",
+        "expectedDeliveryCurrent": "2030 sponsor completion target; closing and move-in dates unconfirmed",
         "priorDeliveryGuidance": [],
         "stories": "28",
         "projectTeam": [
           "Related Ross",
           "Kohn Pedersen Fox",
-          "MAWD | March and White Design"
+          "MAWD | March and White Design (residence interiors)",
+          "Tara Bernerd & Partners (lobby and amenity interiors)"
         ],
         "amenitySummary": "Launch reporting references more than 90,000 sq. ft. of indoor/outdoor amenities; detailed amenity program not yet verified.",
         "residenceFeatures": [
@@ -824,7 +825,8 @@ export const publicProjectModel = {
       "sourceUrls": [
         "https://www.relatedross.com/",
         "https://www.edgeworthwpb.com/",
-        "https://www.relatedross.com/our-company/properties/edgeworth"
+        "https://www.relatedross.com/our-company/properties/edgeworth",
+        "https://www.edgeworthwpb.com/design"
       ],
       "lookupAliases": [
         "edgeworth",
@@ -836,10 +838,10 @@ export const publicProjectModel = {
       "compareDatabaseSlug": "edgeworth-west-palm-beach",
       "presentation": {
         "rank": 11,
-        "deliveryYear": 2029,
+        "deliveryYear": 2030,
         "longitude": -80.0514,
         "latitude": 26.6992,
-        "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment. Its separately listed sales gallery is at 616 Hibiscus Street. Confirm residence-specific terms and timing.",
+        "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment, with a 2030 completion target. The sales gallery is at 616 Hibiscus Street. Confirm residence-specific closing and move-in timing.",
         "floorplans": false,
         "pageState": "Active / Pre-Construction Sales",
         "image": "/projects/edgeworth-north/media/card.webp",

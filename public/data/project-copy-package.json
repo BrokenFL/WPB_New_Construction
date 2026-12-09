@@ -2562,7 +2562,7 @@
         "label": "Waterfront Exterior",
         "alt": "Edgeworth West Palm Beach two-tower waterfront exterior rendering on South Flagler Drive"
       },
-      "intro": "Edgeworth in West Palm Beach brings Related Ross’s next generation of ultra-luxury waterfront living to South Flagler Drive, with two 28-story towers, 184 marketed residences, expansive terraces, private elevator access, and sweeping views of the Intracoastal and Atlantic Ocean. Designed by Kohn Pedersen Fox with interiors by MAWD, the project pairs Riviera-inspired design with more than 90,000 square feet of wellness, lifestyle, and social amenities.",
+      "intro": "Edgeworth is Related Ross’s planned two-tower waterfront development on South Flagler Drive. Kohn Pedersen Fox leads architecture, MAWD designs the residence interiors, and Tara Bernerd & Partners designs the lobby and amenity interiors. Related Ross targets 2030 completion; closings and move-ins are not confirmed.",
       "heroTags": [
         {
           "label": "Status",
@@ -2682,8 +2682,12 @@
           "value": "Kohn Pedersen Fox"
         },
         {
-          "label": "Interior Designer",
+          "label": "Residence interiors",
           "value": "MAWD | March and White Design"
+        },
+        {
+          "label": "Lobby and amenity interiors",
+          "value": "Tara Bernerd & Partners"
         }
       ],
       "titleLines": [
@@ -2692,7 +2696,7 @@
     },
     "heroHeadline": "Related Ross’s Next South Flagler Waterfront Address",
     "heroSubheadline": "Edgeworth pairs two sculptural waterfront towers with Riviera-inspired residences, private elevator access, and more than 90,000 square feet of amenities on South Flagler Drive.",
-    "overview": "Edgeworth in West Palm Beach brings Related Ross’s next generation of ultra-luxury waterfront living to South Flagler Drive, with two 28-story towers, 184 marketed residences, expansive terraces, private elevator access, and sweeping views of the Intracoastal and Atlantic Ocean. Designed by Kohn Pedersen Fox with interiors by MAWD, the project pairs Riviera-inspired design with more than 90,000 square feet of wellness, lifestyle, and social amenities.",
+    "overview": "Edgeworth is Related Ross’s planned two-tower waterfront development on South Flagler Drive. Kohn Pedersen Fox leads architecture, MAWD designs the residence interiors, and Tara Bernerd & Partners designs the lobby and amenity interiors. Related Ross targets 2030 completion; closings and move-ins are not confirmed.",
     "quickFacts": [
       {
         "label": "Address",
@@ -2712,11 +2716,11 @@
       },
       {
         "label": "Design",
-        "value": "Kohn Pedersen Fox; MAWD interiors"
+        "value": "Kohn Pedersen Fox (architecture); MAWD (residence interiors); Tara Bernerd & Partners (lobby and amenity interiors)"
       },
       {
         "label": "Residences",
-        "value": "184 marketed residences"
+        "value": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed"
       },
       {
         "label": "Floors",
@@ -2732,7 +2736,7 @@
       },
       {
         "label": "Delivery",
-        "value": "Request current delivery guidance"
+        "value": "2030 sponsor completion target; closing and move-in dates unconfirmed"
       },
       {
         "label": "Bedrooms",
@@ -2766,17 +2770,17 @@
       "Buyers seeking a larger amenity platform"
     ],
     "signatureFeatures": [
-      "Residences: 184 marketed residences",
+      "Residences: 184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
       "Floors: 28",
       "Towers: 2",
       "Price Range: From $5.5M (official project guidance); request current pricing",
-      "Delivery: Request current delivery guidance",
+      "Delivery: 2030 sponsor completion target; closing and move-in dates unconfirmed",
       "Bedrooms: 2–4"
     ],
     "amenityNarrative": "Edgeworth will offer more than 90,000 square feet of indoor and outdoor amenities with a strong emphasis on wellness, alongside curated social and lifestyle spaces.",
     "residenceNarrative": "The official project website presents two- to four-bedroom residences with starting guidance of $5.5M. Request current residence-specific pricing, release details and the complete plan packet.",
     "locationNarrative": "Edgeworth is planned for 1155 South Flagler Drive beside South Flagler House in West Palm Beach’s premier waterfront residential corridor. Related Ross lists the sales gallery separately at 616 Hibiscus St, West Palm Beach, FL 33401.",
-    "projectTeamNarrative": "Developer: Related Ross. Architect: Kohn Pedersen Fox. Interior Designer: MAWD | March and White Design.",
+    "projectTeamNarrative": "Developer: Related Ross. Kohn Pedersen Fox (architecture); MAWD (residence interiors); Tara Bernerd & Partners (lobby and amenity interiors).",
     "sourceUrls": [
       "https://www.edgeworthwpb.com/",
       "https://www.relatedross.com/press-releases/2026-03-16/related-ross-debuts-edgeworth-new-ultra-luxury-condominium-along",

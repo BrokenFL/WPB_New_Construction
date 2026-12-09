@@ -4167,7 +4167,7 @@ export const projectFacts = [
     "name": "Edgeworth",
     "area": "South Flagler",
     "projectType": "condo-active-sales",
-    "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment. Its separately listed sales gallery is at 616 Hibiscus Street. Confirm residence-specific terms and timing.",
+    "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment, with a 2030 completion target. The sales gallery is at 616 Hibiscus Street. Confirm residence-specific closing and move-in timing.",
     "lastReviewedDate": "2026-09-01",
     "facts": {
       "projectAddress": "1155 S Flagler Drive, West Palm Beach, FL",
@@ -4175,11 +4175,11 @@ export const projectFacts = [
       "mailingAddress": "",
       "planningParcelAddress": "",
       "status": "Preconstruction sales by private appointment (per sponsor)",
-      "residences": "184 marketed residences",
+      "residences": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
       "stories": "28",
-      "completion": "Request current delivery guidance",
+      "completion": "2030 sponsor completion target; closing and move-in dates unconfirmed",
       "pricing": "From $5.5M (official project guidance); request current pricing",
-      "team": "Related Ross; Kohn Pedersen Fox; MAWD | March and White Design",
+      "team": "Related Ross; Kohn Pedersen Fox; MAWD | March and White Design (residence interiors); Tara Bernerd & Partners (lobby and amenity interiors)",
       "amenities": "Launch reporting references more than 90,000 sq. ft. of indoor/outdoor amenities; detailed amenity program not yet verified.",
       "residenceFeatures": [
         "Private elevator access reported",
@@ -4197,6 +4197,9 @@ export const projectFacts = [
       },
       {
         "url": "https://www.relatedross.com/our-company/properties/edgeworth"
+      },
+      {
+        "url": "https://www.edgeworthwpb.com/design"
       }
     ]
   },

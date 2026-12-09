@@ -681,6 +681,7 @@ function conciseResidences(projectId: string, value: string) {
   if (!value) return "";
   if (projectId === "2085-north-flagler") return value; // Preserve dated proposal qualification.
   if (projectId === "apogee-residences-wpb") return value; // Preserve approved-planning and offering qualification.
+  if (projectId === "edgeworth") return value; // Preserve the different sponsor residence counts.
   if (projectId === "shorecrest") return "98-100";
   if (projectId === "banyan-tree") return "88";
   if (projectId === "south-flagler-house") return "108";

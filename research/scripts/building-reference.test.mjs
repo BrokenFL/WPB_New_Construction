@@ -298,7 +298,7 @@ test("built pages omit private comparisons while retaining safe JSON-LD and SEO 
 
 test("official Edgeworth facts replace stale data and table-only mutable fields remain held", () => {
   const p = slug => model.find(p => p.publicSlug === slug);
-  assert.equal(p("edgeworth").residences, "184 marketed residences");
+  assert.match(p("edgeworth").residences, /184 marketed residences.*182 units.*unconfirmed/);
   assert.match(p("edgeworth").price, /From \$5\.5M/);
   assert.equal(p("edgeworth").status, "Preconstruction sales by private appointment (per sponsor)");
   const points = rows.find(r => r.project_id === "edgeworth-wpb").strongest_compare_points;
@@ -356,7 +356,7 @@ test("municipal program differences stay qualified across all public summary sur
     const row = rows.find(r => r.project_id === project.compareDatabaseId);
     if (row) assert.equal(row.residence_count, project.residences, `${project.publicSlug}: Compare count scope`);
   }
-  for (const slug of ["maison-dor","edgeworth","201-arkona-court","the-sound-west-palm-beach"]) {
+  for (const slug of ["maison-dor","201-arkona-court","the-sound-west-palm-beach"]) {
     assert.doesNotMatch(model.find(p=>p.publicSlug===slug).delivery, /20\d{2}/, `${slug}: unsupported delivery target`);
   }
   for (const slug of ["berkeley","nora-house","maison-dor"]) {
@@ -721,14 +721,19 @@ test("Edgeworth separates its sales gallery from the project and preserves schem
   assert.equal(project.projectType, "condo-active-sales");
   assert.equal(project.facts.projectAddress, "1155 S Flagler Drive, West Palm Beach, FL");
   assert.equal(project.facts.salesGalleryAddress, "616 Hibiscus St, West Palm Beach, FL 33401");
-  assert.equal(project.delivery, "Request current delivery guidance");
+  assert.match(project.delivery, /2030 sponsor completion target.*unconfirmed/);
   const html = await fs.readFile("dist/projects/edgeworth/index.html", "utf8");
+  assert.match(html, /184 marketed residences.*182 units/);
+  assert.match(html, /Tara Bernerd/);
+  const showcase = copies.find(p => p.repoProjectId === "edgeworth").showcase;
+  assert.match(showcase.intro, /2030.*not confirmed/);
+  assert.ok(showcase.projectTeam.some(p => p.label === "Lobby and amenity interiors" && p.value === "Tara Bernerd & Partners"));
   assert.match(html, /616 Hibiscus St/);
   const entity = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []).find(n => n["@id"]?.endsWith("#project"));
   assert.ok(entity);
   const schema = JSON.stringify(entity);
   assert.match(schema, /Preconstruction sales by private appointment \(per sponsor\)/);
-  assert.doesNotMatch(schema, /616 Hibiscus|numberOfAccommodationUnits|"offers"|"availability"|completionDate|Delivery guidance/);
+  assert.doesNotMatch(schema, /616 Hibiscus|numberOfAccommodationUnits|"offers"|"availability"|completionDate|Delivery guidance|Offering guidance|184 marketed|182 units/);
 });
 
 test("La Clara distinguishes project address from county unit lookup on public surfaces", async () => {

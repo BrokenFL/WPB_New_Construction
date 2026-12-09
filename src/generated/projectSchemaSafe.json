@@ -272,18 +272,19 @@
         "url": "https://www.wpbnewconstruction.com/projects/edgeworth/",
         "corridor": "South Flagler",
         "status": "Preconstruction sales by private appointment (per sponsor)",
-        "residenceCount": "184 marketed residences",
         "compareDatabaseId": "edgeworth-wpb",
         "compareDatabaseSlug": "edgeworth-west-palm-beach",
         "sourceCatalogId": "edgeworth-north"
       },
       "omittedFields": [
         "delivery",
+        "residenceCount",
         "address"
       ],
       "conflictCount": 2,
       "reviewFields": [
         "deliveryTiming",
+        "residenceCount",
         "address"
       ]
     },

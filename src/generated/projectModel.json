@@ -692,8 +692,8 @@
       "publicationState": "published",
       "displayName": "Edgeworth",
       "status": "Preconstruction sales by private appointment (per sponsor)",
-      "delivery": "Request current delivery guidance",
-      "residences": "184 marketed residences",
+      "delivery": "2030 sponsor completion target; closing and move-in dates unconfirmed",
+      "residences": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
       "price": "From $5.5M (official project guidance); request current pricing",
       "address": "1155 S Flagler Drive, West Palm Beach, FL",
       "developmentStage": "pre_construction_sales",
@@ -723,19 +723,22 @@
       "confidenceLevel": "medium",
       "conflicts": [
         "Keep one combined Edgeworth project record; do not split into north/south towers unless official marketing does.",
-        "Sponsor sources differ on counts (168, 182, 184) and targets (2029, 2030); no reconciled total or delivery commitment."
+        "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
+        "Older files referenced 168 residences and 2029; those figures are historical, not current guidance.",
+        "Current sponsors point to 2030; residence-specific closings and move-in dates are unconfirmed."
       ],
       "schemaBlockedFields": [],
       "gaps": [],
       "sourceUrls": [
         "https://www.relatedross.com/",
         "https://www.edgeworthwpb.com/",
-        "https://www.relatedross.com/our-company/properties/edgeworth"
+        "https://www.relatedross.com/our-company/properties/edgeworth",
+        "https://www.edgeworthwpb.com/design"
       ],
       "reviewedFields": {
         "status": "Preconstruction sales by private appointment (per sponsor)",
-        "delivery": "Request current delivery guidance",
-        "residences": "184 marketed residences",
+        "delivery": "2030 sponsor completion target; closing and move-in dates unconfirmed",
+        "residences": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
         "price": "From $5.5M (official project guidance); request current pricing"
       },
       "fieldSources": {
@@ -748,10 +751,10 @@
       },
       "presentation": {
         "rank": 11,
-        "deliveryYear": 2029,
+        "deliveryYear": 2030,
         "longitude": -80.0514,
         "latitude": 26.6992,
-        "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment. Its separately listed sales gallery is at 616 Hibiscus Street. Confirm residence-specific terms and timing.",
+        "summary": "Related Ross markets Edgeworth at 1155 S Flagler Drive by private appointment, with a 2030 completion target. The sales gallery is at 616 Hibiscus Street. Confirm residence-specific closing and move-in timing.",
         "floorplans": false,
         "pageState": "Active / Pre-Construction Sales",
         "image": "/projects/edgeworth-north/media/card.webp",

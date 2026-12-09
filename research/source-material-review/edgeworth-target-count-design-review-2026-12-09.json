@@ -1,0 +1,38 @@
+{
+  "project": "edgeworth",
+  "observedAt": "2026-12-09T22:14:00Z",
+  "sources": [
+    "https://www.edgeworthwpb.com/",
+    "https://www.relatedross.com/our-company/properties/edgeworth",
+    "https://www.edgeworthwpb.com/design"
+  ],
+  "sourcePublicationDates": "Undated pages; observation is not a project event date.",
+  "delivery": "2030 sponsor completion target; closing and move-in dates unconfirmed",
+  "residenceCount": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
+  "priorOverrides": {
+    "deliveryTiming": {
+      "value": "Request current delivery guidance",
+      "source": "manual_review",
+      "preferredFrom": "custom",
+      "reviewedBy": "Codex — Brooke-authorized official-source review",
+      "reviewedAt": "2026-10-09T01:23:53.816Z",
+      "note": "Prior 2029 projection was not independently verified on the current official site. Hold the unsupported target while retaining the primary priority-list/preconstruction status. Retrieved 2026-10-09; an undated page or the city bulk-update timestamp is not a project event date. Sources: https://www.edgeworthwpb.com/",
+      "schemaSafe": false
+    },
+    "residenceCount": {
+      "value": "184 marketed residences",
+      "source": "manual_review",
+      "preferredFrom": "custom",
+      "reviewedBy": "Codex — Brooke-authorized full schema review",
+      "reviewedAt": "2026-10-09T02:03:11.226Z",
+      "note": "Supported qualified official-source statement; existing explicit user authorization covers schema correction. Reviewed 2026-10-09. Sources: https://www.edgeworthwpb.com/",
+      "schemaSafe": true
+    }
+  },
+  "designRoles": "Kohn Pedersen Fox (architecture); MAWD (residence interiors); Tara Bernerd & Partners (lobby and amenity interiors)",
+  "holds": [
+    "No confirmed construction start, closing or occupancy date.",
+    "No reconciled offering or municipal unit total from these pages.",
+    "No new schema count, delivery, address, or offers. No changes to sales and pricing."
+  ]
+}

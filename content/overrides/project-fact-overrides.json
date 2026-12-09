@@ -127,13 +127,13 @@
         "schemaSafe": true
       },
       "residenceCount": {
-        "value": "184 marketed residences",
+        "value": "184 marketed residences on the project site; 182 units on the Related Ross corporate page; final offering total unconfirmed",
         "source": "manual_review",
         "preferredFrom": "custom",
         "reviewedBy": "Codex — Brooke-authorized full schema review",
-        "reviewedAt": "2026-10-09T02:03:11.226Z",
-        "note": "Supported qualified official-source statement; existing explicit user authorization covers schema correction. Reviewed 2026-10-09. Sources: https://www.edgeworthwpb.com/",
-        "schemaSafe": true
+        "reviewedAt": "2026-12-09T22:14:00Z",
+        "note": "Reviewed December 9, 2026: the project homepage and Related Ross corporate page both point to 2030, a sponsor target rather than a confirmed closing date. The homepage markets 184 residences and the corporate page lists 182 units; the final offering count is not confirmed. The official design page distinguishes MAWD's residence interiors from Tara Bernerd & Partners' lobby and amenity interiors. Sources: https://www.edgeworthwpb.com/ ; https://www.relatedross.com/our-company/properties/edgeworth ; https://www.edgeworthwpb.com/design",
+        "schemaSafe": false
       },
       "priceDisplay": {
         "value": "From $5.5M (official project guidance); request current pricing",
@@ -145,12 +145,12 @@
         "schemaSafe": false
       },
       "deliveryTiming": {
-        "value": "Request current delivery guidance",
+        "value": "2030 sponsor completion target; closing and move-in dates unconfirmed",
         "source": "manual_review",
         "preferredFrom": "custom",
         "reviewedBy": "Codex — Brooke-authorized official-source review",
-        "reviewedAt": "2026-10-09T01:23:53.816Z",
-        "note": "Prior 2029 projection was not independently verified on the current official site. Hold the unsupported target while retaining the primary priority-list/preconstruction status. Retrieved 2026-10-09; an undated page or the city bulk-update timestamp is not a project event date. Sources: https://www.edgeworthwpb.com/",
+        "reviewedAt": "2026-12-09T22:14:00Z",
+        "note": "Reviewed December 9, 2026: the project homepage and Related Ross corporate page both point to 2030, a sponsor target rather than a confirmed closing date. The homepage markets 184 residences and the corporate page lists 182 units; the final offering count is not confirmed. The official design page distinguishes MAWD's residence interiors from Tara Bernerd & Partners' lobby and amenity interiors. Sources: https://www.edgeworthwpb.com/ ; https://www.relatedross.com/our-company/properties/edgeworth ; https://www.edgeworthwpb.com/design",
         "schemaSafe": false
       }
     },
