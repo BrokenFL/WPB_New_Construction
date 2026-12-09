@@ -1209,7 +1209,7 @@
     {
       "include_on_site": true,
       "city": "West Palm Beach",
-      "municipal_or_legal_note": "Municipal list may show 84 units; Stantec/marketing sources support 83 residences.",
+      "municipal_or_legal_note": "Municipal list may show 84 units; Stantec/marketing sources support 83 residences. The City lists the project at 1515 South Flagler Drive. County condominium records list residences at 200 Arkona Court in 1515 Flagler Condo. Use 200 Arkona Court and the unit number to find listings or county records.",
       "public_residence_count": 83,
       "municipal_residence_count": 84,
       "floor_count_display": 25,
@@ -1252,7 +1252,10 @@
       ],
       "source_urls": [
         "https://www.laclararesales.com/",
-        "https://acppubs.com/DXC/article/03EFF514-stantec-celebrates-groundbreaking-of-la-clara-luxury-condominium-in-west-palm-beach-florida"
+        "https://acppubs.com/DXC/article/03EFF514-stantec-celebrates-groundbreaking-of-la-clara-luxury-condominium-in-west-palm-beach-florida",
+        "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=23",
+        "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910002304",
+        "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910000402"
       ],
       "human_review_required": true,
       "confidence_level": "medium",
@@ -1265,7 +1268,8 @@
       "status_badge": "Completed Comp",
       "development_stage": "completed_recent_comp",
       "public_address": "1515 S Flagler Drive, West Palm Beach, FL",
-      "neighborhood": "South Flagler waterfront"
+      "neighborhood": "South Flagler waterfront",
+      "fact_revision_date": "2026-12-09"
     },
     {
       "include_on_site": true,

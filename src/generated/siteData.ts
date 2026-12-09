@@ -4369,7 +4369,7 @@ export const projectFacts = [
     "name": "La Clara",
     "area": "South Flagler",
     "projectType": "completed-comparable",
-    "summary": "A completed South Flagler luxury comp at 1515 S Flagler Drive for benchmarking finished waterfront product and resale alternatives.",
+    "summary": "A completed South Flagler luxury comp at 1515 S Flagler Drive for benchmarking finished waterfront product and resale alternatives. County records list residences at 200 Arkona Court.",
     "lastReviewedDate": "2026-09-01",
     "facts": {
       "projectAddress": "1515 S Flagler Drive, West Palm Beach, FL",
@@ -4385,7 +4385,7 @@ export const projectFacts = [
       "amenities": "Amenity/service list still needs refresh from resale/association sources.",
       "residenceFeatures": [],
       "neighborhoodContext": "South Flagler waterfront",
-      "effectiveDate": "2026-09-01"
+      "effectiveDate": "2026-12-09"
     },
     "sources": [
       {
@@ -4393,6 +4393,15 @@ export const projectFacts = [
       },
       {
         "url": "https://acppubs.com/DXC/article/03EFF514-stantec-celebrates-groundbreaking-of-la-clara-luxury-condominium-in-west-palm-beach-florida"
+      },
+      {
+        "url": "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=23"
+      },
+      {
+        "url": "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910002304"
+      },
+      {
+        "url": "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910000402"
       }
     ]
   },

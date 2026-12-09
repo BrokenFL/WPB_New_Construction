@@ -1181,7 +1181,7 @@ export const publicProjectModel = {
         "amenitySummary": "Amenity/service list still needs refresh from resale/association sources.",
         "residenceFeatures": [],
         "neighborhoodContext": "South Flagler waterfront",
-        "factEffectiveDate": "2026-09-01",
+        "factEffectiveDate": "2026-12-09",
         "lastVerifiedDate": "2026-09-01",
         "sourcePriority": {
           "displayName": "canonical",
@@ -1194,7 +1194,10 @@ export const publicProjectModel = {
       },
       "sourceUrls": [
         "https://www.laclararesales.com/",
-        "https://acppubs.com/DXC/article/03EFF514-stantec-celebrates-groundbreaking-of-la-clara-luxury-condominium-in-west-palm-beach-florida"
+        "https://acppubs.com/DXC/article/03EFF514-stantec-celebrates-groundbreaking-of-la-clara-luxury-condominium-in-west-palm-beach-florida",
+        "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=23",
+        "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910002304",
+        "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910000402"
       ],
       "lookupAliases": [
         "la-clara",
@@ -1209,7 +1212,7 @@ export const publicProjectModel = {
         "deliveryYear": 2023,
         "longitude": -80.0511,
         "latitude": 26.6993,
-        "summary": "A completed South Flagler luxury comp at 1515 S Flagler Drive for benchmarking finished waterfront product and resale alternatives.",
+        "summary": "A completed South Flagler luxury comp at 1515 S Flagler Drive for benchmarking finished waterfront product and resale alternatives. County records list residences at 200 Arkona Court.",
         "floorplans": true,
         "pageState": "Completed Luxury Comp",
         "image": "/projects/la-clara/media/la-clara-hero-4x3.jpg",

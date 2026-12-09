@@ -730,3 +730,23 @@ test("Edgeworth separates its sales gallery from the project and preserves schem
   assert.match(schema, /Preconstruction sales by private appointment \(per sponsor\)/);
   assert.doesNotMatch(schema, /616 Hibiscus|numberOfAccommodationUnits|"offers"|"availability"|completionDate|Delivery guidance/);
 });
+
+test("La Clara distinguishes project address from county unit lookup on public surfaces", async () => {
+  const project = model.find(p => p.publicSlug === "la-clara");
+  const copy = copies.find(p => p.repoProjectId === "la-clara");
+  assert.match(copy.quickFacts.find(f => f.label === "Address").value, /^1515 S Flagler Drive/);
+  assert.match(project.presentation.summary, /200 Arkona Court/);
+  assert.equal(copy.quickFacts.find(f => f.label === "County residence address").value, "200 Arkona Court, West Palm Beach, FL 33401");
+  assert.match(copy.locationNarrative, /County condominium records list residences at 200 Arkona Court in 1515 Flagler Condo/);
+  const row = rows.find(p => p.project_id === "la-clara-wpb");
+  assert.equal(row.public_address, "200 Arkona Court, West Palm Beach, FL 33401");
+  assert.match(row.source_notes_public, /Use 200 Arkona Court and the unit number/);
+  const html = await fs.readFile("dist/projects/la-clara/index.html", "utf8");
+  assert.match(html, /1515 S(?:outh)? Flagler Drive/);
+  assert.match(html, /200 Arkona Court/);
+  const entity = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])["@graph"] || []).find(node => node["@id"]?.endsWith("#project"));
+  assert.ok(entity);
+  assert.equal(entity.address, undefined);
+  assert.equal(entity.numberOfAccommodationUnits, undefined);
+  assert.equal(entity.offers, undefined);
+});

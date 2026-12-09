@@ -1,0 +1,24 @@
+{
+  "projectSlug": "la-clara",
+  "reviewedDate": "2026-12-09",
+  "projectAddress": "1515 S Flagler Drive, West Palm Beach, FL",
+  "countyResidenceAddress": "200 Arkona Court, West Palm Beach, FL 33401",
+  "countyCondominiumName": "1515 Flagler Condo",
+  "sources": [
+    {
+      "url": "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=23",
+      "publishedDate": "2025-03-31",
+      "role": "City project-address reference"
+    },
+    {
+      "url": "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910002304",
+      "role": "County Property Appraiser situs example for unit 2304"
+    },
+    {
+      "url": "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910000402",
+      "role": "County Property Appraiser situs example for unit 402"
+    }
+  ],
+  "note": "The City lists the project at 1515 South Flagler Drive. County condominium records list residences at 200 Arkona Court in 1515 Flagler Condo. Use 200 Arkona Court and the unit number to find listings or county records.",
+  "schemaDecision": "Retain existing building streetAddress omission. City project reference and verified unit record address have distinct roles; no change to geo or identity."
+}

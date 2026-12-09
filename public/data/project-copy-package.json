@@ -4280,6 +4280,10 @@
         "value": "1515 S Flagler Drive, West Palm Beach, FL"
       },
       {
+        "label": "County residence address",
+        "value": "200 Arkona Court, West Palm Beach, FL 33401"
+      },
+      {
         "label": "Status",
         "value": "Completed Comp"
       },
@@ -4318,7 +4322,7 @@
     ],
     "residences": "La Clara includes one- to three-bedroom waterfront residences with floor-to-ceiling glass, spacious terraces, and refined indoor-outdoor living. Approved plans show representative two-bedroom, two-bedroom-plus-den, and three-bedroom layouts with generous terraces.",
     "amenities": "Amenities include a lap pool, fitness center, yoga studio, spa, wine room, chef's kitchen, club lounge, concierge, valet, pet spa, private dining, and landscaped waterfront spaces.",
-    "location": "La Clara is located at 1515 South Flagler Drive in West Palm Beach, with Intracoastal frontage and Palm Beach Island directly across the water.",
+    "location": "La Clara is located at 1515 South Flagler Drive in West Palm Beach, with Intracoastal frontage and Palm Beach Island directly across the water. The City lists the project at 1515 South Flagler Drive. County condominium records list residences at 200 Arkona Court in 1515 Flagler Condo. Use 200 Arkona Court and the unit number to find listings or county records.",
     "localTake": "La Clara is one of the proven South Flagler options because it is already built. Buyers can judge the views, finishes, building feel, and resale activity in real time. It is more understated than some newer branded projects, but the location, water views, and completed status are the point.",
     "seoTitle": "La Clara West Palm Beach | Completed South Flagler Condos",
     "metaDescription": "Review La Clara in West Palm Beach: attributed project guidance, source notes and questions to confirm before comparing residences.",
@@ -4349,16 +4353,19 @@
     ],
     "amenityNarrative": "La Clara offers resort-style completed-building amenities, including a lap pool, fitness center, yoga studio, spa, wine room, chef's kitchen, club lounge, concierge, valet, and pet spa.",
     "residenceNarrative": "La Clara includes one- to three-bedroom waterfront residences with floor-to-ceiling glass, spacious terraces, and refined indoor-outdoor living.",
-    "locationNarrative": "La Clara is located at 1515 South Flagler Drive with Intracoastal frontage and Palm Beach Island directly across the water.",
+    "locationNarrative": "La Clara is located at 1515 South Flagler Drive with Intracoastal frontage and Palm Beach Island directly across the water. The City lists the project at 1515 South Flagler Drive. County condominium records list residences at 200 Arkona Court in 1515 Flagler Condo. Use 200 Arkona Court and the unit number to find listings or county records.",
     "projectTeamNarrative": "Developer: Great Gulf. Architect: Hariri Pontarini Architects. Project Architect: Stantec.",
     "sourceUrls": [
       "https://www.stantec.com/en/news/2023/stantec-celebrates-opening-of-la-clara-luxury-condominium-in-west-palm-beach",
       "https://www.fsresidential.com/florida/news-events/press-releases/firstservice-residential-selected-by-la-clara/",
       "https://laclarapalmbeach.com/",
       "https://www.stantec.com/en/news/2023/stantec-designed-la-clara-condominiums-open-west-palm-beach-florida",
-      "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
+      "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
+      "https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2025-pass-fail-agendas-pfa/2025-03-mar-pfa/pf_03_31_25-city-commission-agenda.pdf#page=23",
+      "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910002304",
+      "https://pbcpao.gov/Property/RenderPrintSum?parcelId=74434327910000402"
     ],
-    "lastCopyResearchDate": "2026-10-09"
+    "lastCopyResearchDate": "2026-12-09"
   },
   {
     "slug": "olin-palm-beach",
