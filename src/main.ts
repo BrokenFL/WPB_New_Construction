@@ -6149,6 +6149,10 @@ async function loadCompareSections() {
 }
 
 function canonicalCompareValue(project: FeaturedProject, field: BuildingDatabaseField) {
+  if (field === "construction_status") {
+    const milestone = copyFactValue(batch1ProjectCopyByProjectId.get(project.id), /^Construction Status$/i);
+    if (milestone) return milestone;
+  }
   if (project.id === "2085-north-flagler") {
     const copy = batch1ProjectCopyByProjectId.get(project.id);
     if (field === "floor_count") return copyFactValue(copy, /^floors$/i);
@@ -6194,6 +6198,10 @@ function compareBuildingValue(project: FeaturedProject, field: BuildingDatabaseF
 }
 
 function compareReviewedOverride(project: FeaturedProject, field: BuildingDatabaseField) {
+  if (field === "construction_status") {
+    const milestone = copyFactValue(batch1ProjectCopyByProjectId.get(project.id), /^Construction Status$/i);
+    if (milestone) return milestone;
+  }
   const fieldMap: Partial<Record<BuildingDatabaseField, ProjectModelField>> = {
     development_stage: "status", status_badge: "status", completion_or_delivery: "delivery",
     price_display: "price", residence_count: "residences", public_address: "address",

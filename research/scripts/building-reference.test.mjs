@@ -643,9 +643,16 @@ test("Maison offering address, developer and timing stay scoped in buyer entry p
   assert.match(template.status.construction, /sample purchase agreement.*December 31, 2028/);
   const guide = projectBuyerGuide(template, copy);
   assert.match(guide.opening, /PK Flagler House LLC.*legal developer\/seller/);
+  assert.match(guide.status.marketing, /^Pre-Construction Sales/);
+  assert.match(guide.status.construction, /^Groundbreaking confirmed/);
+  assert.equal(row.construction_status, canonical.construction_status);
+  assert.equal(canonical.construction_status_source.source_date, "2026-12-10");
+  assert.equal(canonical.construction_status_source.event_date, null);
+  assert.match(template.status.construction, /held its groundbreaking that week/);
   const html = await fs.readFile("dist/projects/maison-dor/index.html", "utf8");
   assert.match(html, /Approximately 3773 South Flagler Drive/);
   assert.match(html, /survey retains 3705 South Flagler Drive as the property reference/i);
+  assert.match(html, /Groundbreaking confirmed/);
   assert.match(html, /39 residential and two commercial/);
   assert.match(html, /Section 7/);
   assert.doesNotMatch(html, /(?:delivery|completion)(?: targeted)?(?: for| in)? late.?2028|PK Flagler LLC/i);

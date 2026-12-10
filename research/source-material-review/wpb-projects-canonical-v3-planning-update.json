@@ -843,7 +843,13 @@
       "neighborhood": "South Flagler waterfront",
       "sales_gallery_address": "3014 S Dixie Highway, West Palm Beach, FL 33405",
       "planning_parcel_address": "3705 South Flagler Drive (survey exhibit property/legacy reference; confirm legal parcel address)",
-      "fact_revision_date": "2026-12-06"
+      "fact_revision_date": "2026-12-10",
+      "construction_status": "Groundbreaking confirmed (City newsletter, Dec. 10, 2026)",
+      "construction_status_source": {
+        "name": "West Palm Beach Mayor’s Insider, Dec. 10, 2026",
+        "source_date": "2026-12-10",
+        "event_date": null
+      }
     },
     {
       "include_on_site": true,

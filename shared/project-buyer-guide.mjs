@@ -4,6 +4,7 @@ export function projectBuyerGuide(record, copy) {
   if (!copy?.overview || !Array.isArray(copy.quickFacts)) return record;
   const fact = (...labels) => copy.quickFacts.find(item => labels.includes(item.label))?.value;
   const status = fact("Status");
+  const constructionStatus = fact("Construction Status");
   const delivery = fact("Delivery");
   const price = fact("Price Range", "Pricing");
   const address = fact("Address");
@@ -32,7 +33,7 @@ export function projectBuyerGuide(record, copy) {
     location: address ? `Project address guidance: ${address}. Confirm the property, parcel and sales-gallery addresses in current project documents before arranging a visit.` : record.location,
     status: {
       marketing: [status, price].filter(Boolean).join(". "),
-      construction: [status, delivery].filter(Boolean).join(". "),
+      construction: [constructionStatus || status, delivery].filter(Boolean).join(". "),
       availability: "Request current residence-specific availability, pricing and contract terms. Marketing guidance and project counts do not establish available inventory.",
     },
     verifiedFacts: copy.quickFacts

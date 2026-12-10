@@ -408,7 +408,7 @@ export const publicBuildingDatabaseItems: PublicBuildingDatabaseItem[] = [
     "floor_count": "19",
     "building_type": "Boutique ultra-luxury waterfront condominium.",
     "completion_or_delivery": "Request current delivery guidance",
-    "construction_status": "Pre-Construction Sales",
+    "construction_status": "Groundbreaking confirmed (City newsletter, Dec. 10, 2026)",
     "price_display": "From $5.7M (official project guidance); request current pricing",
     "price_range_min": "$5.7M",
     "price_range_max": "$39.7M (penthouse ask, Aug 2026)",
