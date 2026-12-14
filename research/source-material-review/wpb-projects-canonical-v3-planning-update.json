@@ -819,7 +819,8 @@
       ],
       "key_conflicts": [
         "The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway.",
-        "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence."
+        "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence.",
+        "PK Flagler House LLC reports that a foundation permit was issued and lists construction commencement in November 2026. The developer targets topping out in Q4 2027 and the start of delivery and closings in Q4 2028. Separately, the City’s December 10, 2026 bulletin reports a groundbreaking ceremony that week. The exact ceremony date and subsequent construction milestones have not been independently verified."
       ],
       "source_urls": [
         "https://livemaisondor.com/",
@@ -827,7 +828,8 @@
         "https://www.livemaisondor.com/",
         "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
         "https://livemaisondor.com/contact/",
-        "https://livemaisondor.com/the-neighborhood/"
+        "https://livemaisondor.com/the-neighborhood/",
+        "https://www.3773southflagler.com/"
       ],
       "human_review_required": true,
       "confidence_level": "medium-high",
@@ -843,12 +845,23 @@
       "neighborhood": "South Flagler waterfront",
       "sales_gallery_address": "3014 S Dixie Highway, West Palm Beach, FL 33405",
       "planning_parcel_address": "3705 South Flagler Drive (survey exhibit property/legacy reference; confirm legal parcel address)",
-      "fact_revision_date": "2026-12-10",
-      "construction_status": "Groundbreaking confirmed (City newsletter, Dec. 10, 2026)",
+      "fact_revision_date": "2026-12-14",
+      "construction_status": "Groundbreaking confirmed by City bulletin; foundation permit issued per developer",
       "construction_status_source": {
         "name": "West Palm Beach Mayor’s Insider, Dec. 10, 2026",
         "source_date": "2026-12-10",
         "event_date": null
+      },
+      "developer_timeline": {
+        "source_name": "PK Flagler House LLC project timeline",
+        "source_url": "https://www.3773southflagler.com/",
+        "source_date": null,
+        "checked_date": "2026-12-14",
+        "foundation_permit": "Issued per developer, not independently verified in City permit records",
+        "groundbreaking_and_construction_commencement": "November 2026 per developer",
+        "target_topping_out": "Q4 2027",
+        "target_delivery_and_closings_start": "Q4 2028",
+        "exact_event_date": null
       }
     },
     {

@@ -4121,7 +4121,7 @@ export const projectFacts = [
     "name": "Maison d’Or",
     "area": "South Flagler",
     "projectType": "condo-active-sales",
-    "summary": "A 39-residence South Flagler condominium in pre-construction sales, with released plans and published pricing guidance from $5.7M. The city confirmed groundbreaking in its Dec. 10, 2026 newsletter. Request current delivery guidance and residence-specific terms.",
+    "summary": "A 39-residence South Flagler condominium in pre-construction sales, with released plans and published pricing guidance from $5.7M. The City confirmed a groundbreaking ceremony that week in its December 10, 2026 bulletin. The developer separately reports November 2026 construction commencement and foundation permit issuance. Request current delivery guidance and residence-specific terms.",
     "lastReviewedDate": "2026-12-06",
     "facts": {
       "projectAddress": "Approximately 3773 South Flagler Drive, West Palm Beach, FL 33405 (sponsor offering)",
@@ -4139,7 +4139,7 @@ export const projectFacts = [
         "The offering describes 39 residential and two commercial units; commercial units are not additional residences or available inventory."
       ],
       "neighborhoodContext": "South Flagler waterfront",
-      "effectiveDate": "2026-12-10"
+      "effectiveDate": "2026-12-14"
     },
     "sources": [
       {
@@ -4159,6 +4159,9 @@ export const projectFacts = [
       },
       {
         "url": "https://livemaisondor.com/the-neighborhood/"
+      },
+      {
+        "url": "https://www.3773southflagler.com/"
       }
     ]
   },

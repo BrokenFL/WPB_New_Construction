@@ -648,7 +648,11 @@ test("Maison offering address, developer and timing stay scoped in buyer entry p
   assert.equal(row.construction_status, canonical.construction_status);
   assert.equal(canonical.construction_status_source.source_date, "2026-12-10");
   assert.equal(canonical.construction_status_source.event_date, null);
-  assert.match(template.status.construction, /held its groundbreaking that week/);
+  assert.match(template.status.construction, /City’s December 10, 2026 bulletin reports a groundbreaking ceremony that week/);
+  assert.match(template.status.construction, /PK Flagler House LLC reports that a foundation permit was issued.*November 2026/);
+  assert.match(template.status.construction, /Q4 2027.*Q4 2028/);
+  assert.ok(template.sources.some(s => s.url === "https://www.3773southflagler.com/"));
+  assert.equal(canonical.developer_timeline.exact_event_date, null);
   const html = await fs.readFile("dist/projects/maison-dor/index.html", "utf8");
   assert.match(html, /Approximately 3773 South Flagler Drive/);
   assert.match(html, /survey retains 3705 South Flagler Drive as the property reference/i);

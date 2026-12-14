@@ -646,7 +646,8 @@ export const canonicalProjectModel = {
       "confidenceLevel": "medium-high",
       "conflicts": [
         "The offering describes the new condominium at approximately 3773 South Flagler Drive; its survey exhibit retains 3705 as a property/legacy reference. The contact page says Avenue. These source scopes do not establish a final parcel/permit address. The separate sales gallery is 3014 S Dixie Highway.",
-        "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence."
+        "The July 2026 sponsor offering’s sample purchase agreement (Section 7) estimates substantial completion around December 31, 2028, subject to extensions. It is not a guaranteed delivery, closing, or move-in date. Confirm the estimate and terms in the current agreement for the specific residence.",
+        "PK Flagler House LLC reports that a foundation permit was issued and lists construction commencement in November 2026. The developer targets topping out in Q4 2027 and the start of delivery and closings in Q4 2028. Separately, the City’s December 10, 2026 bulletin reports a groundbreaking ceremony that week. The exact ceremony date and subsequent construction milestones have not been independently verified."
       ],
       "schemaBlockedFields": [],
       "gaps": [],
@@ -656,7 +657,8 @@ export const canonicalProjectModel = {
         "https://www.livemaisondor.com/",
         "https://livemaisondor.com/wp-content/uploads/2026/06/Maison-dOr-Condominium-Documents-07.01.26-Bookmarks.pdf",
         "https://livemaisondor.com/contact/",
-        "https://livemaisondor.com/the-neighborhood/"
+        "https://livemaisondor.com/the-neighborhood/",
+        "https://www.3773southflagler.com/"
       ],
       "reviewedFields": {
         "delivery": "Request current delivery guidance",
@@ -676,7 +678,7 @@ export const canonicalProjectModel = {
         "deliveryYear": 0,
         "longitude": -80.04927,
         "latitude": 26.67787,
-        "summary": "A 39-residence South Flagler condominium in pre-construction sales, with released plans and published pricing guidance from $5.7M. The city confirmed groundbreaking in its Dec. 10, 2026 newsletter. Request current delivery guidance and residence-specific terms.",
+        "summary": "A 39-residence South Flagler condominium in pre-construction sales, with released plans and published pricing guidance from $5.7M. The City confirmed a groundbreaking ceremony that week in its December 10, 2026 bulletin. The developer separately reports November 2026 construction commencement and foundation permit issuance. Request current delivery guidance and residence-specific terms.",
         "floorplans": true,
         "pageState": "Active / Pre-Construction Sales",
         "image": "/projects/maison-dor/media/card.jpg",
