@@ -3687,14 +3687,14 @@ export const projectFacts = [
     "name": "Alba Palm Beach",
     "area": "North Flagler",
     "projectType": "completed-comparable",
-    "summary": "Alba is a completed boutique North Flagler waterfront building, with completion announced by the project sponsor June 25, 2026. Confirm current project sponsor and resale options, residence-specific occupancy and pricing; the project sponsor’s inquiry path does not verify available inventory.",
+    "summary": "Alba is a completed boutique North Flagler waterfront building, with completion announced by the developer June 25, 2026. Confirm current developer and resale options, residence-specific occupancy and pricing; the developer’s inquiry path does not verify available inventory.",
     "lastReviewedDate": "2026-09-23",
     "facts": {
       "projectAddress": "4714 N. Flagler Drive, West Palm Beach, FL 33407",
-      "salesGalleryAddress": "250 North Olive Avenue, West Palm Beach, FL 33401",
+      "salesGalleryAddress": "",
       "mailingAddress": "",
       "planningParcelAddress": "",
-      "status": "Completed (project sponsor-reported); confirm occupancy",
+      "status": "Completed (developer-reported); confirm occupancy",
       "residences": "55",
       "stories": "22",
       "completion": "Completion announced June 2026; confirm residence-specific occupancy",
@@ -3724,6 +3724,12 @@ export const projectFacts = [
       },
       {
         "url": "https://www.miamiresidence.com/preconstruction/alba-palm-beach.htm"
+      },
+      {
+        "url": "https://www.albapalmbeach.com/schedule-a-private-tour"
+      },
+      {
+        "url": "https://www.albapalmbeach.com/press/alba-palm-beach-exclusive-waterfront-residences-with-private-chevre-gourmet-market"
       },
       {
         "url": "https://www.albapalmbeach.com/vision"

@@ -9567,6 +9567,9 @@ function renderEditorialShowcaseProjectPage(project: FeaturedProject, copyPackag
   const salesGalleryAddress = ["maison-dor", "alba-palm-beach"].includes(project.id)
     ? copyFactValue(copyPackage, /^sales gallery$/i)
     : "";
+  const residenceTourNote = project.id === "alba-palm-beach"
+    ? copyFactValue(copyPackage, /^private residence tours$/i)
+    : "";
   const heroTagSource = (
     showcase?.heroTags?.length
       ? showcase.heroTags
@@ -9668,6 +9671,7 @@ function renderEditorialShowcaseProjectPage(project: FeaturedProject, copyPackag
           </aside>
           <p class="berkeley-map-address">${publicText(copyFactValue(copyPackage, /^address$/i, project.address))}</p>
           ${salesGalleryAddress ? `<p class="berkeley-map-address">Sales gallery: ${publicText(salesGalleryAddress)}</p>` : ""}
+          ${residenceTourNote ? `<p class="berkeley-map-address">Private residence tours: ${publicText(residenceTourNote)}</p>` : ""}
           <a href="${corridorDirectoryPath(project.corridorKey)}">View corridor buildings <span aria-hidden="true">→</span></a>
         </div>
       </section>

@@ -24,7 +24,7 @@ export const publicProjectModel = {
       },
       "facts": {
         "projectAddress": "4714 N. Flagler Drive, West Palm Beach, FL 33407",
-        "salesGalleryAddress": "250 North Olive Avenue, West Palm Beach, FL 33401",
+        "salesGalleryAddress": "",
         "mailingAddress": "",
         "planningParcelAddress": "",
         "canonicalResidenceCount": "55",
@@ -65,6 +65,8 @@ export const publicProjectModel = {
         "https://www.albapalmbeach.com/",
         "https://www.albapalmbeach.com/press/alba-palm-beach-completed-along-west-palm-beachs-billionaires-corridor-waterfront-at-95-sold",
         "https://www.miamiresidence.com/preconstruction/alba-palm-beach.htm",
+        "https://www.albapalmbeach.com/schedule-a-private-tour",
+        "https://www.albapalmbeach.com/press/alba-palm-beach-exclusive-waterfront-residences-with-private-chevre-gourmet-market",
         "https://www.albapalmbeach.com/vision",
         "https://d3v3ow8236o554.cloudfront.net/alba-brochure.pdf",
         "https://www.compass.com/homedetails/4714-N-Flagler-Dr-Unit-1003-West-Palm-Beach-FL-33407/1CCKSL_pid/"

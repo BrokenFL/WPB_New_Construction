@@ -125,7 +125,7 @@ try{
       assert.doesNotMatch(body,/\b(?:3705|3773)\b/,'neither disputed street number is public');
      }
      if(route.id==='alba-palm-beach'){
-      assert.match(body,/Sales Gallery:?\s+250 North Olive Avenue/i,'separate 250 North Olive Avenue gallery is visibly labeled');
+      assert.match(body,/Private residence tours:?\s+4714 N\. Flagler Drive, by appointment/i,'on-site Alba tours are visibly labeled');
       assert.match(body,/(?:developer|project sponsor).*immediate occupancy/i,'occupancy remains attributed to the developer or project sponsor');
       assert.match(body,/Unit 1003 sale does not establish availability across the building/i,'one recorded sale remains residence-specific');
       assert.doesNotMatch(body,/\b(?:all|every)\s+(?:55\s+)?(?:homes|units|residences)\s+(?:are\s+)?(?:ready|available|closing|closed)\b|\bbuilding[- ]wide\s+closings?\b/i);

@@ -4,15 +4,15 @@
     "repoProjectId": "alba-palm-beach",
     "heroHeadline": "Completed Boutique Waterfront Living on North Flagler",
     "heroSubheadline": "Alba Palm Beach is a completed 55-residence waterfront condominium on North Flagler Drive — a smaller-scale alternative to West Palm Beach's larger luxury towers, with private day docks and generous terraces.",
-    "overview": "Alba Palm Beach in West Palm Beach is a 55-residence boutique waterfront condominium whose completion was announced on the official project site at 4714 N. Flagler Drive, developed by BGI Companies with Blue Road and designed by Spina O'Rourke + Partners. Residences run two to four bedrooms (1,778–4,237 sq ft, plus townhomes) with 9- to 10-foot ceilings, Italkraft kitchens, Sub-Zero and Wolf appliances, floor-to-ceiling hurricane glass, and summer kitchens on deep terraces — with water views from every residence. The 25,500 sq ft full-floor amenity level includes sunrise and sunset pools, a TechnoGym fitness center, yoga and Pilates studios, a multisport simulator, spa and sauna, private dining with per-owner wine storage, a pet spa, a home theater, and a cafe, plus on-site health services through Mount Sinai. Private gated entry and dock with boat-slip access round out the waterfront program. Request current developer availability and resale listings, with residence-specific pricing and ownership terms.",
+    "overview": "Alba Palm Beach in West Palm Beach is a 55-residence boutique waterfront condominium whose completion was announced on the official project site at 4714 N. Flagler Drive, developed by BGI Companies with Blue Road and designed by Spina O'Rourke + Partners. Residences run two to four bedrooms (1,778–4,237 sq ft, plus townhomes) with 9- to 10-foot ceilings, Italkraft kitchens, Sub-Zero and Wolf appliances, floor-to-ceiling hurricane glass, and summer kitchens on deep terraces — with water views from every residence. The 25,500 sq ft full-floor amenity level includes sunrise and sunset pools, a TechnoGym fitness center, yoga and Pilates studios, a multisport simulator, spa and sauna, private dining with per-owner wine storage, a pet spa, a home theater, and a cafe, plus on-site health services through Mount Sinai. Private gated entry and dock with boat-slip access round out the waterfront program. Request current developer availability and resale listings, with residence-specific pricing and ownership terms. The developer offers private residence tours by appointment at 4714 N. Flagler Drive. Confirm where to meet before visiting.",
     "quickFacts": [
       {
         "label": "Address",
         "value": "4714 N. Flagler Drive, West Palm Beach, FL 33407"
       },
       {
-        "label": "Sales Gallery",
-        "value": "250 North Olive Avenue, West Palm Beach, FL 33401"
+        "label": "Private residence tours",
+        "value": "4714 N. Flagler Drive, by appointment. Confirm where to meet before visiting."
       },
       {
         "label": "Status",
@@ -277,12 +277,14 @@
     "sourceNotes": [
       "The developer homepage advertised immediate occupancy and starting guidance just under $3M on 2026-09-23; no CO/TCO was inspected.",
       "Compass property history shows Unit 1003 sold on 2026-06-01 for $2,450,000, Beaches MLS R11070220. This individual sale does not establish broader closing or availability status.",
-      "ONE Sotheby's International Realty was announced as the exclusive in-house sales and marketing brokerage. The sales gallery is at 250 North Olive Avenue, separate from the building.",
+      "ONE Sotheby's International Realty was announced as the exclusive in-house sales and marketing brokerage. January 2026 sponsor publicity listed the sales gallery at 250 North Olive Avenue; the December 16 check confirmed the sponsor directs private residence tours to 4714 N. Flagler Drive. Current showroom operation and meeting location for any specific appointment should be confirmed. https://www.albapalmbeach.com/schedule-a-private-tour",
       "2026-10-08 surface-consistency review: align these summary fields with existing reviewed shared facts; this is not fresh current inventory or a newly verified approval. See docs/BUILDING_SCHEMA_REVIEW_2026_10_08.md.",
       "2026-10-09 field-specific official-source audit. These summary fields distinguish marketing offerings, municipal programs and dated targets; unresolved totals/approval/identity remain held from schema. See docs/BUILDING_OFFICIAL_SOURCE_AUDIT_2026_10_09.md.",
       "2026-10-10 scoped source check: June 25 completion announcement is a developer report, not an individual occupancy guarantee. Current inquiries and advertised pricing do not establish available units. https://www.albapalmbeach.com/ ; https://www.albapalmbeach.com/press/alba-palm-beach-completed-along-west-palm-beachs-billionaires-corridor-waterfront-at-95-sold"
     ],
     "sourceUrls": [
+      "https://www.albapalmbeach.com/schedule-a-private-tour",
+      "https://www.albapalmbeach.com/press/alba-palm-beach-exclusive-waterfront-residences-with-private-chevre-gourmet-market",
       "https://www.albapalmbeach.com/",
       "https://www.albapalmbeach.com/press/alba-palm-beach-completed-along-west-palm-beachs-billionaires-corridor-waterfront-at-95-sold",
       "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0"
