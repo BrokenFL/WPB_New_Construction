@@ -1024,7 +1024,7 @@ const buyerIntentAnswerPages: BuyerIntentAnswerPage[] = [
     question: "Which branded residences are coming to West Palm Beach?",
     description: "Compare marketed West Palm Beach branded residences and the 2001 North Flagler site’s BH Group-described Rosewood project, with independent brand confirmation pending.",
     bluf:
-      "Four marketed branded residence projects are in play: The Ritz-Carlton Residences (138 residences, under construction, Q2 2028 BH Group target), Mr. C Residences (146 residences, under construction), Banyan Tree Residences (88 residences, sales open), Mandarin Oriental Residences (87 residences; see its qualified pricing and delivery guidance), plus the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending; municipal 90-unit program). Brand buyers should compare service structure, delivery certainty, and corridor before falling for the name.",
+      "Four marketed branded residence projects are in play: The Ritz-Carlton Residences (138 residences, under construction, Q2 2028 BH Group target), Mr. C Residences (146 residences, under construction), Banyan Tree Residences (88 residences, sales open), Mandarin Oriental Residences (87 residences; see its qualified pricing and delivery guidance), plus the 2001 North Flagler site (Rosewood Residences per BH Group; independent brand confirmation pending; sales underway per BH Group). Brand buyers should compare service structure, delivery certainty, and corridor before falling for the name.",
     explanation:
       "A brand on the building is a service and positioning promise, not a guarantee of delivery timing or resale performance. Compare each project's construction status, residence count, published pricing guidance, corridor, and what the brand actually operates — then verify fees, availability, and contract terms in current documents.",
     projectIds: ["ritz-carlton-wpb", "rosewood-residences-west-palm-beach", "mandarin-oriental", "mr-c", "banyan-tree"],
@@ -1988,15 +1988,15 @@ const projectPageDrafts: Record<string, ProjectPageDraft> = {
     kicker: "North Flagler Planning Watch",
     title: "2001 North Flagler (Rosewood Residences per BH Group)",
     intro:
-      "The 2001 North Flagler site is tracked as a planning watch that BH Group explicitly describes as Rosewood Residences. Independent Rosewood brand confirmation, current offering, construction stage and residence terms remain to confirm.",
+      "BH Group describes 90 condominiums averaging approximately 3,300 square feet at 2001 N. Flagler Drive and lists the project as currently selling. Independent confirmation from Rosewood, public offering terms, pricing, inventory and construction stage remain unverified.",
     image: rosewoodRenderHero,
     imageAlt: "Concept rendering associated with the 2001 North Flagler site; Rosewood Residences per BH Group; independent brand confirmation pending.",
-    stage: "Proposed / pending approvals",
+    stage: "Sales underway per BH Group; public offering details unverified",
     locationCopy:
       "BH Group identifies the Rosewood project at 2001 North Flagler Drive near Olara, Shorecrest and The Ritz-Carlton Residences. Its sponsor-described program remains separate from independent brand confirmation, current sales materials and construction stage.",
     facts: [
       { label: "Address", value: "2001 N Flagler Dr" },
-      { label: "Status", value: "Proposed / pending approvals" },
+      { label: "Status", value: "Sales underway per BH Group; public offering details unverified" },
       { label: "Stories", value: "27 proposed" },
       { label: "Residences", value: "90 proposed" },
       { label: "Bedrooms", value: "Not released" },
@@ -2014,7 +2014,7 @@ const projectPageDrafts: Record<string, ProjectPageDraft> = {
     highlights: [
       { label: "Planning Signal", value: "27 stories", note: "Current public materials support a proposed 27-story tower." },
       { label: "Supply Watch", value: "90 residences", note: "BH Group describes 90 condominiums at this site; independent brand confirmation and current offering remain to confirm." },
-      { label: "Unknowns", value: "Pricing / timing", note: "No official public pricing, floorplans, completion date, or sales launch was found." },
+      { label: "Unknowns", value: "Pricing / timing", note: "Public pricing, floorplans, completion date and construction stage remain unverified." },
     ],
     gallery: [
       {
@@ -8769,6 +8769,7 @@ export function renderProjectMissingInfoPanel(project: FeaturedProject) {
 }
 
 function buyerVerificationCopy(project: FeaturedProject) {
+  if (project.id === "rosewood-residences-west-palm-beach") return "BH Group reports sales underway. Confirm public offering terms, residence plans, specific pricing and availability, and construction and delivery timing before relying on them.";
   if (project.projectType === "rental") return "Public development materials are the baseline. We check current rents, concessions, availability, policies, and move-in terms against the latest leasing materials.";
   if (project.projectType === "completed-comparable") return "For this completed building, confirm current developer and resale options and check residence-specific occupancy, condition, pricing, fees, assessments and seller terms.";
   if (project.projectType === "condo-pipeline" || project.projectType === "mixed-use") return "The public concept is the baseline. Approval, sales launch, residence plans, pricing, and delivery need current official confirmation before they can guide a purchase.";

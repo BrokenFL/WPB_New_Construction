@@ -799,6 +799,7 @@ function renderProjectRoute(route, payload, slug) {
 }
 
 function buyerVerificationForStatic(project) {
+  if (project.projectId === "rosewood-residences-west-palm-beach") return "BH Group reports sales underway. Confirm public offering terms, residence plans, specific pricing and availability, and construction and delivery timing before relying on them.";
   if (project.projectId === "olin-palm-beach") return "OKO Group listed pre-construction sales in September 2026. Verify current residence pricing, availability, plans, delivery and contract terms before relying on a buyer comparison.";
   if (project.projectType === "rental") return "Public development materials are the baseline. We check current rents, concessions, availability, policies, and move-in terms against the latest leasing materials.";
   if (project.projectType === "office") return "Public plans describe the project. Available space, asking terms, parking, and tenant improvements require current leasing materials.";
@@ -880,9 +881,9 @@ function staticProjectPresentation(project, floorplans) {
   if (project.projectType === "condo-pipeline" || project.projectType === "mixed-use") return {
     ...common,
     identityLabel: project.projectType === "mixed-use" ? "mixed-use development guide" : "condominium pipeline guide",
-    bottomLine: `${project.name} is tracked as a ${location} ${project.projectType === "mixed-use" ? "mixed-use development" : "condominium pipeline project"}. Use current public status and planning signals for context, not as a promise of a sales launch, pricing, or availability.`,
+    bottomLine: project.projectId === "rosewood-residences-west-palm-beach" ? "BH Group reports sales underway at 2001 North Flagler. The current public offering and construction stage remain unverified." : `${project.name} is tracked as a ${location} ${project.projectType === "mixed-use" ? "mixed-use development" : "condominium pipeline project"}. Use current public status and planning signals for context, not as a promise of a sales launch, pricing, or availability.`,
     offeringHeading: project.projectType === "mixed-use" ? "Development program and status" : "Pipeline status and future residences",
-    offeringCopy: hasFloorplans ? `${floorplans.count} canonical plans are tracked, but public status, launch timing, pricing, and availability still require current confirmation.` : "No complete public floorplan packet is confirmed. Track current approvals, program, sponsor signals, launch timing, and status before treating this as available inventory.",
+    offeringCopy: project.projectId === "rosewood-residences-west-palm-beach" ? "No complete public floor-plan packet is confirmed. Request current offering materials and confirm residence-specific availability." : hasFloorplans ? `${floorplans.count} canonical plans are tracked, but public status, launch timing, pricing, and availability still require current confirmation.` : "No complete public floorplan packet is confirmed. Track current approvals, program, sponsor signals, launch timing, and status before treating this as available inventory.",
     inquiryHeading: "Project updates",
     inquiryCopy: "Request current status, planning, launch, and public-material updates.",
     ctaLabel: `Get updates on ${project.name}`,
@@ -1000,8 +1001,8 @@ function renderPipelineWatchlistStaticNote(project) {
     return `
       <section>
         <h2>Pipeline watchlist context</h2>
-        <p>Rosewood Residences West Palm Beach is tracked as a proposed North Flagler branded-residence project at 2001 North Flagler Drive, not as a launched public sales offering. The current planning record and reporting point to a 27-story, 90-residence tower with Related Group and BH Group as project sponsors, Arquitectonica as architect, Rosewood branding, 185 parking spaces, more than 13,000 square feet of reported indoor amenities, and a fifth-floor pool deck.</p>
-        <p>Pricing, formal sales launch, complete floorplans, delivery timing, final approval status, construction team, and publishable official media still need current confirmation. Buyers should use this page as early corridor intelligence and compare it separately from active North Flagler projects with current packets.</p>
+        <p>BH Group identifies the project at 2001 North Flagler Drive as Rosewood Residences and lists it as currently selling. Public offering details and construction stage remain unverified. The current planning record and reporting point to a 27-story, 90-residence tower with Related Group and BH Group as project sponsors, Arquitectonica as architect, Rosewood branding, 185 parking spaces, more than 13,000 square feet of reported indoor amenities, and a fifth-floor pool deck.</p>
+        <p>Pricing, public offering terms, complete floorplans, delivery timing, final approval status, construction team, and publishable official media still need current confirmation. Buyers should use this page as early corridor intelligence and compare it separately from active North Flagler projects with current packets.</p>
       </section>
     `;
   }

@@ -1401,13 +1401,13 @@ export const publicProjectModel = {
       "corridor": "North Flagler",
       "displayName": "2001 North Flagler (Rosewood Residences per BH Group)",
       "projectType": "condo-pipeline",
-      "status": "Pipeline / Rosewood per BH Group; brand confirmation pending",
+      "status": "Sales underway per BH Group; public offering details unverified",
       "delivery": "Timing not released",
       "residences": "90 condominiums per BH Group; current offering to confirm",
       "price": "Not released",
       "reviewedFields": {
         "displayName": "2001 North Flagler (Rosewood Residences per BH Group)",
-        "status": "Pipeline / Rosewood per BH Group; brand confirmation pending",
+        "status": "Sales underway per BH Group; public offering details unverified",
         "delivery": "Timing not released",
         "residences": "90 condominiums per BH Group; current offering to confirm"
       },
@@ -1429,7 +1429,7 @@ export const publicProjectModel = {
         "amenitySummary": "Reported plan includes more than 13,000 sq. ft. of indoor amenities and a fifth-floor pool deck.",
         "residenceFeatures": [],
         "neighborhoodContext": "North Flagler waterfront",
-        "factEffectiveDate": "2026-11-05",
+        "factEffectiveDate": "2026-12-18",
         "lastVerifiedDate": "2026-09-01",
         "sourcePriority": {
           "displayName": "reviewed_override",
@@ -1442,7 +1442,9 @@ export const publicProjectModel = {
       },
       "sourceUrls": [
         "https://relatedgroup.com/luxury-condominium/",
-        "https://www.bhgroupmiami.com/projects/rosewood-residences/"
+        "https://www.bhgroupmiami.com/projects/rosewood-residences/",
+        "https://www.bhgroupmiami.com/properties/",
+        "https://www.bisnow.com/news/south-florida/multifamily/terra-related-group-bh-west-palm-luxury-condos"
       ],
       "lookupAliases": [
         "rosewood-residences-west-palm-beach",
@@ -1455,9 +1457,9 @@ export const publicProjectModel = {
         "deliveryYear": 2029,
         "longitude": -80.05005,
         "latitude": 26.73135,
-        "summary": "BH Group describes Rosewood Residences at 2001 N. Flagler Drive with 90 condominiums averaging approximately 3,300 sq ft. Independent brand confirmation and current offering, timing and construction stage remain to confirm.",
+        "summary": "BH Group describes 90 condominiums averaging approximately 3,300 square feet at 2001 N. Flagler Drive and lists the project as currently selling. Independent confirmation from Rosewood, public offering terms, pricing, inventory and construction stage remain unverified.",
         "floorplans": false,
-        "pageState": "Pipeline / Rosewood per BH Group; brand confirmation pending",
+        "pageState": "Sales underway per BH Group; public offering details unverified",
         "image": "/projects/rosewood/media/user-provided-rosewood-render-01.jpg",
         "heroImage": "/projects/rosewood/media/user-provided-rosewood-render-01.jpg",
         "mobileImage": "/projects/rosewood/media/user-provided-rosewood-render-02.jpg",

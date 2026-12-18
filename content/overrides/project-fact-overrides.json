@@ -366,12 +366,12 @@
     },
     "rosewood-residences-west-palm-beach": {
       "status": {
-        "value": "Pipeline / Rosewood per BH Group; brand confirmation pending",
+        "value": "Sales underway per BH Group; public offering details unverified",
         "source": "manual_review",
         "preferredFrom": "custom",
-        "reviewedBy": "Codex — source review under Brooke's November 5 maintenance instruction",
-        "reviewedAt": "2026-11-05T23:27:37.094Z",
-        "note": "BH Group explicitly identifies Rosewood Residences at 2001 N. Flagler Drive, describing 90 condominiums averaging 3,300 sq ft. Sponsor description checked November 5, 2026; independent Rosewood brand confirmation, offering documents, inventory, pricing, launch and construction stage remain unconfirmed. Undated source: event/publication dates unknown. Preserve status schema hold. Sources: https://www.bhgroupmiami.com/projects/rosewood-residences/",
+        "reviewedBy": "Codex under authorized building-fact maintenance",
+        "reviewedAt": "2026-12-18T14:00:00Z",
+        "note": "BH Group’s portfolio lists 2001 North Flagler as currently selling, checked December 18, 2026. In a December 2 Bisnow report, Related Group’s Jon Paul Pérez said Rosewood had launched. Neither source establishes a public release date, individual availability, independent brand endorsement, or construction start. Sources: https://www.bhgroupmiami.com/properties/ ; https://www.bisnow.com/news/south-florida/multifamily/terra-related-group-bh-west-palm-luxury-condos",
         "schemaSafe": false
       },
       "deliveryTiming": {

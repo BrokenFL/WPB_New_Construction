@@ -177,8 +177,8 @@ test("November source review replaces stale reviewed guidance while preserving s
   assert.match(overrides["ritz-carlton-wpb"].deliveryTiming.value, /Q2 2028 BH Group expected completion.*confirm/);
   assert.equal(safeProjects.find(p=>p.identity.slug==="ritz-carlton-wpb").safeFields.delivery, overrides["ritz-carlton-wpb"].deliveryTiming.value);
   const rosewood=copies.find(p=>p.repoProjectId==="rosewood");
-  assert.match(rosewood.overview,/BH Group.*2001 N\. Flagler.*90.*3,300/);
-  assert.match(rosewood.overview,/independent confirmation from Rosewood.*sales launch.*inventory.*construction stage/);
+  assert.match(rosewood.overview,/BH Group.*90.*3,300.*2001 N\. Flagler/);
+  assert.match(rosewood.overview,/currently selling.*Independent confirmation from Rosewood.*inventory.*construction stage/);
   const arkona=model.find(p=>p.publicSlug==="201-arkona-court");
   assert.match(arkona.residences,/16 multifamily.*June 25, 2026 pre-application.*current program to confirm/);
   assert.match(arkona.facts.stories,/25-story mixed-use proposal.*June 25, 2026/);
@@ -231,6 +231,7 @@ test("partial municipal decisions and conflicting design or brand records retain
   assert.match(apogee.facts.projectTeam.join(" "), /unresolved.*Sieger Suarez.*Arquitectonica/);
   const rosewood = model.find(p => p.publicSlug === "rosewood-residences-west-palm-beach");
   assert.match(rosewood.displayName, /Rosewood Residences per BH Group/);
+  assert.match(JSON.stringify(rosewood), /Sales underway per BH Group; public offering details unverified/);
   assert.match(rows.find(r => r.project_id === rosewood.compareDatabaseId).display_name, /per BH Group/);
   assert.equal(safeProjects.find(p => p.identity.slug === rosewood.publicSlug).safeFields.status, undefined);
 });

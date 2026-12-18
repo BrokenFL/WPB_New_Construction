@@ -3766,8 +3766,8 @@
     "schemaType": "Place",
     "schemaEntityName": "2001 North Flagler site (Rosewood Residences per BH Group)",
     "heroHeadline": "2001 North Flagler (Rosewood Residences per BH Group)",
-    "heroSubheadline": "BH Group identifies Rosewood Residences at 2001 N. Flagler Drive in West Palm Beach and describes 90 condominiums averaging approximately 3,300 square feet. This is a sponsor description, checked November 5, 2026; independent confirmation from Rosewood, offering documents, sales launch, pricing, inventory and construction stage remain to confirm.",
-    "overview": "BH Group identifies Rosewood Residences at 2001 N. Flagler Drive in West Palm Beach and describes 90 condominiums averaging approximately 3,300 square feet. This is a sponsor description, checked November 5, 2026; independent confirmation from Rosewood, offering documents, sales launch, pricing, inventory and construction stage remain to confirm.",
+    "heroSubheadline": "BH Group describes 90 condominiums averaging approximately 3,300 square feet at 2001 N. Flagler Drive and lists the project as currently selling. Independent confirmation from Rosewood, public offering terms, pricing, inventory and construction stage remain unverified.",
+    "overview": "BH Group describes 90 condominiums averaging approximately 3,300 square feet at 2001 N. Flagler Drive and lists the project as currently selling. Independent confirmation from Rosewood, public offering terms, pricing, inventory and construction stage remain unverified.",
     "quickFacts": [
       {
         "label": "Address",
@@ -3775,7 +3775,11 @@
       },
       {
         "label": "Status",
-        "value": "Pipeline / Rosewood per BH Group; brand confirmation pending"
+        "value": "Sales underway per BH Group; public offering details unverified"
+      },
+      {
+        "label": "Construction Status",
+        "value": "Construction stage unverified"
       },
       {
         "label": "Developer",
@@ -3824,7 +3828,7 @@
     "localTake": "BH Group now explicitly links the Rosewood project to this site. Keep independent brand confirmation, construction stage and current offering terms separate from that sponsor description.",
     "seoTitle": "2001 North Flagler, West Palm Beach | Rosewood per BH Group",
     "metaDescription": "BH Group describes Rosewood Residences at 2001 North Flagler. Review sponsor guidance, independent brand confirmation and current offering questions.",
-    "badge": "Pipeline / Rosewood per BH Group; brand confirmation pending",
+    "badge": "Sales underway per BH Group; public offering details unverified",
     "tags": [
       "north-flagler",
       "waterfront",
@@ -3837,7 +3841,7 @@
       "human-review-required"
     ],
     "introHeadline": "2001 North Flagler (Rosewood Residences per BH Group)",
-    "introDek": "BH Group identifies Rosewood Residences at 2001 N. Flagler Drive in West Palm Beach and describes 90 condominiums averaging approximately 3,300 square feet. This is a sponsor description, checked November 5, 2026; independent confirmation from Rosewood, offering documents, sales launch, pricing, inventory and construction stage remain to confirm.",
+    "introDek": "BH Group describes 90 condominiums averaging approximately 3,300 square feet at 2001 N. Flagler Drive and lists the project as currently selling. Independent confirmation from Rosewood, public offering terms, pricing, inventory and construction stage remain unverified.",
     "brookeTake": "BH Group now explicitly links the Rosewood project to this site. Keep independent brand confirmation, construction stage and current offering terms separate from that sponsor description.",
     "bestFor": [
       "Buyers monitoring the reported brand association",
@@ -3861,9 +3865,11 @@
     "sourceUrls": [
       "https://services1.arcgis.com/RTiKiFNGzgAobBzy/arcgis/rest/services/Citywide_Projects_For_Dash_Board/FeatureServer/0",
       "https://relatedgroup.com/luxury-condominium/",
-      "https://www.bhgroupmiami.com/projects/rosewood-residences/"
+      "https://www.bhgroupmiami.com/projects/rosewood-residences/",
+      "https://www.bhgroupmiami.com/properties/",
+      "https://www.bisnow.com/news/south-florida/multifamily/terra-related-group-bh-west-palm-luxury-condos"
     ],
-    "lastCopyResearchDate": "2026-11-05"
+    "lastCopyResearchDate": "2026-12-18"
   },
   {
     "slug": "forte-on-flagler",
